@@ -1,0 +1,50 @@
+{
+  "id": "nukabira-station",
+  "name": "糠平駅",
+  "kana": "ぬかびらえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "上士幌町",
+  "coordinates": {
+    "lat": 43.36542,
+    "lng": 143.19833,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "1987-03-23",
+  "summary": "国鉄士幌線の駅。1987年に路線の廃止とともになくなった。",
+  "currentStatus": "今のようすは、出典では確認できていません。",
+  "nowShort": "確認できていない",
+  "timeline": [
+    {
+      "date": "1939-11-18",
+      "label": "十勝三股まで延びて途中の駅になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "糠平駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/糠平駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

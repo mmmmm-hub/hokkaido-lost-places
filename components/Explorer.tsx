@@ -1,17 +1,18 @@
 "use client";
 
-import { ChevronRight, LocateFixed, Map as MapIcon, Navigation, SearchX, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, Navigation, SearchX, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CATEGORIES, CATEGORY_ORDER, type CategoryId } from "@/lib/categories";
-import { closedDecades, EMPTY_FILTERS, filterPlaces, filtersToQuery, municipalityCounts, parseFilters, sortPlaces, type Filters } from "@/lib/filter";
+import { closedDecades, EMPTY_FILTERS, filterPlaces, filtersToQuery, parseFilters, sortPlaces, type Filters } from "@/lib/filter";
 import { distanceKm, formatDistance, type LatLng } from "@/lib/geo";
 import { REGIONS, REGION_IDS, type RegionId } from "@/lib/regions";
 import { yearsText, type PlaceSummary } from "@/lib/view";
 import { CategoryMark } from "./CategoryMark";
 import { Photo } from "./Photo";
 import { MapView } from "./MapView";
+import { MunicipalityPicker } from "./MunicipalityPicker";
 import { SearchBox } from "./SearchBox";
 import { Sheet } from "./Sheet";
 import styles from "./Explorer.module.css";
@@ -41,11 +42,10 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
 
   const visible = useMemo(() => {
     const list = filterPlaces(places, filters);
-    if (!here) return sortPlaces(list, "name");
+    if (!here) return sortPlaces(list, "popular");
     return [...list].sort((a, b) => distanceKm(here, a.coordinates) - distanceKm(here, b.coordinates));
   }, [places, filters, here]);
 
-  const munis = useMemo(() => municipalityCounts(places), [places]);
   const decades = useMemo(() => closedDecades(places), [places]);
   const extra = (filters.regions.length ? 1 : 0) + (filters.closedDecade !== null ? 1 : 0);
 
@@ -106,6 +106,10 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
         <SearchBox places={places} onPlace={(id) => go(EMPTY_FILTERS, id)} onMunicipality={(muni) => go({ ...EMPTY_FILTERS, muni }, null)} />
       </div>
       <div className={styles.chips}>
+        <Link href="/ask" className="chip">
+          <MessageCircle size={18} aria-hidden="true" />
+          相談
+        </Link>
         {CATEGORY_ORDER.map((c) => (
           <label key={c} className="chip">
             <input type="checkbox" checked={filters.categories.includes(c)} onChange={() => toggle(c)} />
@@ -162,7 +166,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
                   <span className={styles.cardText}>
                     <span className={styles.cardName}>{p.name}</span>
                     <span className={`${styles.cardMeta} t-num`}>({yearsText(p)})</span>
-                    <span className={styles.cardNow}>{p.now}</span>
+                    <span className={styles.cardNow}>{p.municipality}</span>
                     {here ? <span className={styles.cardMeta}>ここから{formatDistance(distanceKm(here, p.coordinates))}</span> : null}
                     <span className={styles.more}>
                       詳しく見る
@@ -190,26 +194,16 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
       </div>
 
       <Sheet open={panel === "muni"} title="市町村から探す" onClose={() => setPanel(null)}>
-        <ul className={styles.muniList}>
-          {[{ name: "", count: places.length }, ...munis].map((m) => (
-            <li key={m.name}>
-              <button
-                type="button"
-                className={`btn btn-secondary ${styles.muni}`}
-                aria-pressed={filters.muni === m.name}
-                onClick={() => {
-                  setHere(null);
-                  setNotice(null);
-                  go({ ...EMPTY_FILTERS, muni: m.name }, null);
-                  setPanel(null);
-                }}
-              >
-                {m.name || "すべて"}
-                <span className="t-num">{m.count}件</span>
-              </button>
-            </li>
-          ))}
-        </ul>
+        <MunicipalityPicker
+          places={places}
+          selected={filters.muni}
+          onSelect={(muni) => {
+            setHere(null);
+            setNotice(null);
+            go({ ...EMPTY_FILTERS, muni }, null);
+            setPanel(null);
+          }}
+        />
       </Sheet>
 
       <Sheet open={panel === "filter"} title="絞り込み" onClose={() => setPanel(null)}>

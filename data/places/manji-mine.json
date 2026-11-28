@@ -1,0 +1,50 @@
+{
+  "id": "manji-mine",
+  "name": "万字炭鉱",
+  "kana": "まんじたんこう",
+  "aliases": [],
+  "category": "mine",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.13392,
+    "lng": 141.99117,
+    "precision": "approximate"
+  },
+  "opened": "1905",
+  "closed": "1976",
+  "summary": "北炭の炭鉱。1950年代には地区に5000人以上が暮らした。1976年の台風による出水で主力の坑道が水没し、閉山した。",
+  "currentStatus": "人口は大きく減り、2016年の時点で地区は77人。人がいなくなった町もある。",
+  "nowShort": "地区の人口は77人(2016年)",
+  "timeline": [
+    {
+      "date": "1905",
+      "label": "開山",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1976",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "万字炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/万字炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北炭"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

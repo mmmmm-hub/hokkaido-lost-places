@@ -1,0 +1,50 @@
+{
+  "id": "setana-station",
+  "name": "瀬棚駅",
+  "kana": "せたなえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "せたな町",
+  "coordinates": {
+    "lat": 42.44822,
+    "lng": 139.85253,
+    "precision": "exact"
+  },
+  "opened": "1932-11-01",
+  "closed": "1987-03-16",
+  "summary": "瀬棚線の終点の駅。1987年に路線の廃止とともになくなった。",
+  "currentStatus": "駅の構内は福祉施設の敷地になり、駅跡の記念碑がある。",
+  "nowShort": "記念碑がある",
+  "timeline": [
+    {
+      "date": "1932-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "瀬棚駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/瀬棚駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "瀬棚線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

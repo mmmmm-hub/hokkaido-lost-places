@@ -1,0 +1,50 @@
+{
+  "id": "nakasatsunai-station",
+  "name": "中札内駅",
+  "kana": "なかさつないえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "中札内村",
+  "coordinates": {
+    "lat": 42.69578,
+    "lng": 143.13383,
+    "precision": "exact"
+  },
+  "opened": "1929-11-02",
+  "closed": "1987-02-02",
+  "summary": "国鉄広尾線の駅。帯広からの開通とともに開業し、1987年に路線の廃止とともになくなった。",
+  "currentStatus": "跡地は鉄道記念公園になり、ホームと貨車が保存されている。",
+  "nowShort": "鉄道記念公園",
+  "timeline": [
+    {
+      "date": "1929-11-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中札内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中札内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

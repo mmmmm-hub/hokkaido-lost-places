@@ -1,0 +1,57 @@
+{
+  "id": "yubari-honcho-station",
+  "name": "夕張本町駅",
+  "kana": "ゆうばりほんちょうえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.05619,
+    "lng": 141.97286,
+    "precision": "exact"
+  },
+  "opened": "1926-10-14",
+  "closed": "1971-11-15",
+  "summary": "夕張鉄道の駅。1963年に夕張市民会館の1階に移った。1971年に廃止された。",
+  "currentStatus": "市民会館と一体の建物は駅の廃止後も使われた。2019年の時点で解体のめどは立っていないとされる。",
+  "nowShort": "市民会館の建物が残る(2019年)",
+  "timeline": [
+    {
+      "date": "1926-10-14",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1963-10-10",
+      "label": "夕張市民会館の1階に移る",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-11-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "夕張本町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/夕張本町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

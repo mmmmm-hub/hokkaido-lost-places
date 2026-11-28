@@ -140,9 +140,9 @@ export function nearbyPlaces(target: Place, places: Place[], limit = 5, maxKm = 
 
 /* ---------- 並べ替え ---------- */
 
-export type SortKey = "closed-desc" | "closed-asc" | "name";
+export type SortKey = "popular" | "closed-desc" | "closed-asc" | "name";
 
-export function sortPlaces<T extends Pick<Place, "name" | "kana" | "closed">>(places: T[], key: SortKey): T[] {
+export function sortPlaces<T extends Pick<Place, "name" | "kana" | "closed"> & { views?: number }>(places: T[], key: SortKey): T[] {
   const copy = [...places];
   const byName = (a: T, b: T) => (a.kana ?? a.name).localeCompare(b.kana ?? b.name, "ja");
   // 閉鎖年が分からない場所は、どちらの並びでも最後に置く
@@ -155,6 +155,7 @@ export function sortPlaces<T extends Pick<Place, "name" | "kana" | "closed">>(pl
     return (ya - yb) * dir || byName(a, b);
   };
   if (key === "name") copy.sort(byName);
+  if (key === "popular") copy.sort((a, b) => (b.views ?? 0) - (a.views ?? 0) || byName(a, b));
   if (key === "closed-asc") copy.sort(byClosed(1));
   if (key === "closed-desc") copy.sort(byClosed(-1));
   return copy;

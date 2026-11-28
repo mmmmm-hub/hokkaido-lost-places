@@ -1,0 +1,50 @@
+{
+  "id": "iwanai-station",
+  "name": "岩内駅",
+  "kana": "いわないえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "岩内町",
+  "coordinates": {
+    "lat": 42.98336,
+    "lng": 140.51633,
+    "precision": "exact"
+  },
+  "opened": "1912-11-01",
+  "closed": "1985-07-01",
+  "summary": "岩内線の終点の駅。1985年に路線の廃止とともになくなった。",
+  "currentStatus": "駅の跡には道の駅いわないができた。",
+  "nowShort": "道の駅いわない",
+  "timeline": [
+    {
+      "date": "1912-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "岩内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/岩内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "岩内線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

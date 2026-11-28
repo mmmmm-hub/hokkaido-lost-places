@@ -1,0 +1,43 @@
+{
+  "id": "shimokawa-mine",
+  "name": "下川鉱山",
+  "kana": "しもかわこうざん",
+  "aliases": [],
+  "category": "mine",
+  "region": "kamikawa",
+  "municipality": "下川町",
+  "coordinates": {
+    "lat": 44.24475,
+    "lng": 142.68181,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1983",
+  "summary": "下川町にあった銅などの鉱山。1983年に休山式が行われ、まちの学校や郵便局、バス路線もなくなった。",
+  "currentStatus": "今のようすは、出典では確認できていません。",
+  "nowShort": "確認できていない",
+  "timeline": [
+    {
+      "date": "1983",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "下川鉱山 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/下川鉱山",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "銅"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kamisunagawa-station",
+  "name": "上砂川駅",
+  "kana": "かみすながわえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "上砂川町",
+  "coordinates": {
+    "lat": 43.47989,
+    "lng": 141.99025,
+    "precision": "exact"
+  },
+  "opened": "1926-08-01",
+  "closed": "1994-05-16",
+  "summary": "函館本線の上砂川支線の終点の駅。炭鉱の専用線から始まった。1994年に支線の廃止とともになくなった。",
+  "currentStatus": "ホームと客車などが保存されている。",
+  "nowShort": "ホームと車両が保存",
+  "timeline": [
+    {
+      "date": "1926-08-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1994-05-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上砂川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上砂川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線(上砂川支線)"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

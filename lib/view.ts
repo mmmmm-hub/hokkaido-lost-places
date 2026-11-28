@@ -23,6 +23,8 @@ export interface PlaceSummary {
   photo?: Place["photo"];
   tags: string[];
   hasDispute: boolean;
+  /** 人気順に使う閲覧数(data/popularity.json)。ない場合は 0 */
+  views?: number;
 }
 
 export function toSummary(p: Place): PlaceSummary {

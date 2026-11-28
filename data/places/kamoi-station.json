@@ -1,0 +1,43 @@
+{
+  "id": "kamoi-station",
+  "name": "神威駅",
+  "kana": "かもいえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "歌志内市",
+  "coordinates": {
+    "lat": 43.50764,
+    "lng": 142.02131,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "1988-04-25",
+  "summary": "炭鉱のまちを走った歌志内線の駅。1988年に路線の廃止とともになくなった。",
+  "currentStatus": "2021年に、当時のデザインを再現した駅名標が駅の跡に置かれた。",
+  "nowShort": "再現した駅名標がある",
+  "timeline": [
+    {
+      "date": "1988-04-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "神威駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/神威駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "歌志内線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

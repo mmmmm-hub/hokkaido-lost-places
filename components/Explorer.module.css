@@ -179,22 +179,6 @@
   justify-content: space-between;
 }
 
-.muniList {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--s-1);
-}
-
-.muniList .muni {
-  width: 100%;
-  justify-content: space-between;
-}
-
-.muni[aria-pressed="true"] {
-  background: var(--c-orange);
-  color: #ffffff;
-}
-
 @media (min-width: 900px) {
   .explorer {
     grid-template-columns: minmax(0, 1fr) 380px;

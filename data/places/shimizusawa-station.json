@@ -1,0 +1,50 @@
+{
+  "id": "shimizusawa-station",
+  "name": "清水沢駅",
+  "kana": "しみずさわえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 42.99827,
+    "lng": 142.00729,
+    "precision": "exact"
+  },
+  "opened": "1897-02-16",
+  "closed": "2019-04-01",
+  "summary": "石勝線夕張支線の駅。大夕張の鉄道や炭鉱の専用線も集まる駅だった。2019年に夕張支線の廃止とともになくなった。",
+  "currentStatus": "駅舎は2022年11月からの工事で解体されることになった。",
+  "nowShort": "駅舎は解体の工事へ",
+  "timeline": [
+    {
+      "date": "1897-02-16",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "清水沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/清水沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石勝線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

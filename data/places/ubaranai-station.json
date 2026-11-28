@@ -1,0 +1,50 @@
+{
+  "id": "ubaranai-station",
+  "name": "卯原内駅",
+  "kana": "うばらないえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.01389,
+    "lng": 144.11139,
+    "precision": "exact"
+  },
+  "opened": "1935-10-10",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1987年に路線の全線廃止とともになくなった。",
+  "currentStatus": "駅の近くに網走市鉄道記念館があり、湧網線の資料を展示している。線路の跡は自転車道に使われた。",
+  "nowShort": "鉄道記念館がある",
+  "timeline": [
+    {
+      "date": "1935-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "卯原内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/卯原内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

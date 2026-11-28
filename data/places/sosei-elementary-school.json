@@ -1,0 +1,50 @@
+{
+  "id": "sosei-elementary-school",
+  "name": "札幌市立創成小学校",
+  "kana": "さっぽろしりつそうせいしょうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05547,
+    "lng": 141.34836,
+    "precision": "exact"
+  },
+  "opened": "1871",
+  "closed": "2004-03-29",
+  "summary": "札幌市中央区にあった小学校。1871年の資生館を起源とする、札幌でもっとも古い歴史をもつ学校とされた。2004年に閉校した。",
+  "currentStatus": "4校が統合して資生館小学校になった。跡地には記念碑がある。",
+  "nowShort": "資生館小学校の敷地に記念碑",
+  "timeline": [
+    {
+      "date": "1871",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004-03-29",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌市立創成小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌市立創成小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札幌市中央区"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

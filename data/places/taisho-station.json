@@ -1,0 +1,57 @@
+{
+  "id": "taisho-station",
+  "name": "大正駅",
+  "kana": "たいしょうえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.79194,
+    "lng": 143.16611,
+    "precision": "exact"
+  },
+  "opened": "1929-09-02",
+  "closed": "1987-02-02",
+  "summary": "国鉄広尾線の駅。「幸震(こうしん)駅」として開業した。1987年に路線の廃止とともになくなった。",
+  "currentStatus": "保存されていた駅舎は1997年に解体され、「大正ふれあい広場」という公園になった。",
+  "nowShort": "大正ふれあい広場",
+  "timeline": [
+    {
+      "date": "1929-09-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1997",
+      "label": "駅舎が解体される",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大正駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大正駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

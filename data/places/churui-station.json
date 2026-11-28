@@ -1,0 +1,43 @@
+{
+  "id": "churui-station",
+  "name": "忠類駅",
+  "kana": "ちゅうるいえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "幕別町",
+  "coordinates": {
+    "lat": 42.56467,
+    "lng": 143.30053,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "1987-02-02",
+  "summary": "国鉄広尾線の駅。1987年に路線の廃止とともになくなった。",
+  "currentStatus": "駅舎、ホーム、レール、駅名標などが当時の姿に直して保存されている。",
+  "nowShort": "駅舎が保存されている",
+  "timeline": [
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "忠類駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/忠類駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,9 @@
+name = "hokkaido-lost-places-ask"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# 1つの接続元につき1分10回まで
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }

@@ -1,0 +1,50 @@
+{
+  "id": "showa-mine",
+  "name": "昭和炭鉱",
+  "kana": "しょうわたんこう",
+  "aliases": [],
+  "category": "mine",
+  "region": "sorachi",
+  "municipality": "沼田町",
+  "coordinates": {
+    "lat": 43.9864,
+    "lng": 141.9481,
+    "precision": "approximate"
+  },
+  "opened": "1930-01",
+  "closed": "1969-04-30",
+  "summary": "沼田町にあった明治鉱業の炭鉱。最盛期には4000人ほどの集落ができた。1969年に閉山した。",
+  "currentStatus": "閉山後、まちは無人になった。今は別の場所で露天掘りが行われている。",
+  "nowShort": "まちは無人になった",
+  "timeline": [
+    {
+      "date": "1930-01",
+      "label": "開山",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-04-30",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "昭和炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/昭和炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌炭田"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

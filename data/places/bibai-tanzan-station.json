@@ -1,0 +1,69 @@
+{
+  "id": "bibai-tanzan-station",
+  "name": "美唄炭山駅",
+  "kana": "びばいたんざんえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.32194,
+    "lng": 141.95308,
+    "precision": "exact"
+  },
+  "opened": "1914-11-05",
+  "closed": "1972-05-31",
+  "summary": "三菱鉱業の美唄鉄道の駅。「沼貝駅」として開業した。1972年に鉄道の廃止とともになくなった。",
+  "currentStatus": "今のようすは、出典では確認できていません。",
+  "nowShort": "確認できていない",
+  "timeline": [
+    {
+      "date": "1914-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-05-31",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美唄炭山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美唄炭山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [
+    {
+      "field": "closed",
+      "note": "同じ記事の中で、廃止の日が5月31日と6月1日の2通りある(最後の営業日と廃止日の違いの可能性がある)。",
+      "values": [
+        {
+          "value": "1972-05-31",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "value": "1972-06-01",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "美唄鉄道"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

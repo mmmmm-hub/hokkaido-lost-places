@@ -1,0 +1,50 @@
+{
+  "id": "ochiai-station",
+  "name": "落合駅",
+  "kana": "おちあいえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "南富良野町",
+  "coordinates": {
+    "lat": 43.12505,
+    "lng": 142.66897,
+    "precision": "exact"
+  },
+  "opened": "1901-09-03",
+  "closed": "2024-04-01",
+  "summary": "根室本線の駅。終着駅として開業した。2024年に富良野〜新得間が廃止されてなくなった。",
+  "currentStatus": "今のようすは、出典では確認できていません。",
+  "nowShort": "確認できていない",
+  "timeline": [
+    {
+      "date": "1901-09-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "落合駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/落合駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

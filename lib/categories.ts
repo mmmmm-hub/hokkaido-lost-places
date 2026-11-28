@@ -34,7 +34,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
   },
   mine: {
     id: "mine",
-    label: "炭鉱",
+    label: "炭鉱・鉱山",
     openedVerb: "開坑",
     closedVerb: "閉山",
     duplicateRadiusKm: 5,

@@ -1,0 +1,50 @@
+{
+  "id": "manji-tanzan-station",
+  "name": "万字炭山駅",
+  "kana": "まんじたんざんえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.13564,
+    "lng": 141.99047,
+    "precision": "exact"
+  },
+  "opened": "1914-11-11",
+  "closed": "1985-04-01",
+  "summary": "万字炭鉱のまちにあった万字線の終点の駅。1985年に路線の廃止とともになくなった。",
+  "currentStatus": "駅の跡には、駅名標をかたどった記念碑が建っている。",
+  "nowShort": "記念碑がある",
+  "timeline": [
+    {
+      "date": "1914-11-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "万字炭山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/万字炭山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "万字線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

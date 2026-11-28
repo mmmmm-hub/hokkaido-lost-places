@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PlaceList } from "@/components/PlaceList";
 import { loadPlaces } from "@/lib/data";
+import { withViews } from "@/lib/popularity";
 import { toSummary } from "@/lib/view";
 import { ExplorerSkeleton } from "../loading";
 
 export const metadata: Metadata = { title: "一覧" };
 
 export default function PlacesPage() {
-  const places = loadPlaces().map(toSummary);
+  const places = loadPlaces().map(toSummary).map(withViews);
   return (
     <div className="container page">
       <div className="stack-1">

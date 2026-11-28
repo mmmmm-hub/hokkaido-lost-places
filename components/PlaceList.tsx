@@ -13,6 +13,7 @@ import { useFilters } from "./useFilters";
 import styles from "./PlaceList.module.css";
 
 const SORTS: Array<{ value: SortKey; label: string }> = [
+  { value: "popular", label: "人気順" },
   { value: "closed-desc", label: "閉鎖が新しい順" },
   { value: "closed-asc", label: "閉鎖が古い順" },
   { value: "name", label: "名前の順" },
@@ -20,7 +21,7 @@ const SORTS: Array<{ value: SortKey; label: string }> = [
 
 export function PlaceList({ places }: { places: PlaceSummary[] }) {
   const [filters, setFilters, reset] = useFilters();
-  const [sort, setSort] = useState<SortKey>("closed-desc");
+  const [sort, setSort] = useState<SortKey>("popular");
   // 入力中は URL を書き換えず、確定(Enter・フォーカスを外す)で反映する
   const [query, setQuery] = useState(filters.q);
 
@@ -97,6 +98,7 @@ export function PlaceList({ places }: { places: PlaceSummary[] }) {
             </select>
           </label>
         </div>
+        {sort === "popular" ? <p className="t-muted">人気順は、ウィキペディアの記事が読まれた回数(直近1年)です。</p> : null}
         {shown.length === 0 ? (
           <EmptyState
             icon={<SearchX size={32} strokeWidth={1.5} />}

@@ -1,0 +1,50 @@
+{
+  "id": "suttsu-station",
+  "name": "寿都駅",
+  "kana": "すっつえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "寿都町",
+  "coordinates": {
+    "lat": 42.79106,
+    "lng": 140.22931,
+    "precision": "exact"
+  },
+  "opened": "1920-10-24",
+  "closed": "1972-05-11",
+  "summary": "私鉄の寿都鉄道の駅。1972年に鉄道の廃止とともになくなった。",
+  "currentStatus": "駅の跡地は寿都町役場になっている。",
+  "nowShort": "町役場が建つ",
+  "timeline": [
+    {
+      "date": "1920-10-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-05-11",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "寿都駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/寿都駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "寿都鉄道"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

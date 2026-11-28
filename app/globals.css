@@ -630,3 +630,20 @@ h3 {
     padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom));
   }
 }
+
+.icon-btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+a.chip {
+  text-decoration: none;
+}

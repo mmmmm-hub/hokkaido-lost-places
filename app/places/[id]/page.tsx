@@ -1,4 +1,4 @@
-import { ArrowLeft, ChevronRight, ExternalLink, Flag, Link2, Map as MapIcon } from "lucide-react";
+import { ArrowLeft, ChevronRight, ExternalLink, Link2 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -14,7 +14,7 @@ import { nearbyPlaces } from "@/lib/filter";
 import { formatDistance } from "@/lib/geo";
 import type { Place } from "@/lib/schema";
 import { SITE } from "@/lib/site";
-import { FIELD_LABELS, disputeConclusion, disputeValueText, leadText, locationText, nowText, periodText, toSummary, yearsText } from "@/lib/view";
+import { FIELD_LABELS, disputeConclusion, disputeValueText, locationText, periodText, toSummary, yearsText } from "@/lib/view";
 import styles from "./page.module.css";
 
 export function generateStaticParams() {
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const p = getPlace(id);
   if (!p) return { title: "見つかりません" };
-  return { title: p.name, description: leadText(p) };
+  return { title: p.name, description: p.summary };
 }
 
 function sourceNumber(place: Place, id: string) {
@@ -56,12 +56,14 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
         </Link>
 
         <header className="stack-1">
-          <h1 className={styles.name}>{place.name}</h1>
+          <div className={styles.titleRow}>
+            <h1 className={styles.name}>{place.name}</h1>
+            <FavoriteButton id={place.id} />
+          </div>
           {place.kana ? <p>({place.kana})</p> : null}
           <div className={styles.chips}>
             <CategoryBadge category={place.category} />
             <span className="badge t-num">{yearsText(place)}</span>
-            <span className="badge">現在：{nowText(place)}</span>
           </div>
         </header>
 
@@ -71,11 +73,10 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           <h2 id="summary-title" className="section-heading">
             概要
           </h2>
-          <p className={styles.lead}>{leadText(place)}</p>
           <p className="prose">{place.summary}</p>
-          <p className="prose">{place.currentStatus}</p>
-          <p className="t-muted t-num">{periodText(place)}</p>
-          <p className="t-muted">{locationText(place)}</p>
+          <p className="t-muted t-num">
+            {periodText(place)} ・ {locationText(place)}
+          </p>
         </section>
 
         {place.disputes.length ? (
@@ -125,8 +126,8 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
                 >
                   <p className={styles.date}>
                     <span className="t-num">{formatJa(e.date)}</span>
-                    <a href={`#source-${e.sourceIds[0]}`} className={styles.ref}>
-                      出典{n}
+                    <a href={`#source-${e.sourceIds[0]}`} className={styles.ref} aria-label={`出典${n}`}>
+                      {n}
                     </a>
                   </p>
                   <p className="prose">{e.label}</p>
@@ -134,6 +135,13 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
               );
             })}
           </ol>
+        </section>
+
+        <section className="stack-1" aria-labelledby="now-title">
+          <h2 id="now-title" className="section-heading">
+            その後
+          </h2>
+          <p className="prose">{place.currentStatus}</p>
         </section>
 
         <section aria-labelledby="sources-title">
@@ -156,24 +164,14 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
               </li>
             ))}
           </ol>
-          <p className="t-muted">最終更新 {formatJa(place.updatedAt)}</p>
-          <a
-            href={report ?? "/about#contribute"}
-            className="btn btn-secondary"
-            {...(report ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-          >
-            <Flag size={16} aria-hidden="true" />
-            誤りを報告する
-          </a>
+          <p className={styles.foot}>
+            最終更新 {formatJa(place.updatedAt)} ・{" "}
+            <a href={report ?? "/about#contribute"} {...(report ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+              誤りを報告
+            </a>
+          </p>
         </section>
 
-        <div className={styles.actions}>
-          <FavoriteButton id={place.id} />
-          <Link href={`/?p=${place.id}`} className="btn btn-secondary">
-            <MapIcon size={18} aria-hidden="true" />
-            大きな地図で見る
-          </Link>
-        </div>
         {place.coordinates.precision === "approximate" ? <p className="t-muted">地図の位置はおおよそです。</p> : null}
 
         <section className={styles.near} aria-labelledby="near-title">

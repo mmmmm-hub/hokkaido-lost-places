@@ -1,0 +1,50 @@
+{
+  "id": "temiya-station",
+  "name": "手宮駅",
+  "kana": "てみやえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.2095,
+    "lng": 140.99861,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "1985-11-05",
+  "summary": "小樽にあった手宮線の駅。北海道で早くに開通した鉄道の起点側の駅で、晩年は貨物の駅だった。1985年に廃止された。",
+  "currentStatus": "遺構は小樽市総合博物館の構内とまわりに残り、「旧手宮鉄道施設」として整備されている。",
+  "nowShort": "博物館に遺構が残る",
+  "timeline": [
+    {
+      "date": "1962-05-15",
+      "label": "旅客の扱いをやめる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-11-05",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "手宮駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/手宮駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "手宮線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

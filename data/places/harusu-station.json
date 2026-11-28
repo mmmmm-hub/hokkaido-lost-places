@@ -1,0 +1,57 @@
+{
+  "id": "harusu-station",
+  "name": "張碓駅",
+  "kana": "はりうすえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.16486,
+    "lng": 141.10369,
+    "precision": "exact"
+  },
+  "opened": "1905-10-08",
+  "closed": "2006",
+  "summary": "函館本線の海沿いの駅。1990年からは海水浴客向けの夏だけの臨時駅になり、1998年からは夏も開かなくなって、2006年に廃止された。",
+  "currentStatus": "今のようすは、出典では確認できていません。",
+  "nowShort": "確認できていない",
+  "timeline": [
+    {
+      "date": "1905-10-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1998",
+      "label": "夏の営業もなくなる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "張碓駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/張碓駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

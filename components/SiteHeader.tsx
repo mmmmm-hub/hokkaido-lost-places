@@ -45,6 +45,9 @@ export function SiteHeader() {
             </li>
           ))}
           <li>
+            <Link href="/ask">相談してさがす</Link>
+          </li>
+          <li>
             <Link href="/about#contribute">誤りの報告・情報の追加</Link>
           </li>
         </ul>

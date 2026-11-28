@@ -1,0 +1,50 @@
+{
+  "id": "otaru-transport-museum",
+  "name": "小樽交通記念館",
+  "kana": "おたるこうつうきねんかん",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.21133,
+    "lng": 141.00147,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "2006-03",
+  "summary": "手宮駅の跡地にあった、鉄道などの交通を扱う施設。2006年に閉館した。",
+  "currentStatus": "施設は2007年から小樽市総合博物館として使われている。",
+  "nowShort": "小樽市総合博物館になった",
+  "timeline": [
+    {
+      "date": "2006-03",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2007-07-14",
+      "label": "小樽市総合博物館が発足",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小樽市総合博物館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小樽市総合博物館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "手宮"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

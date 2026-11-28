@@ -1,0 +1,50 @@
+{
+  "id": "toyoha-mine",
+  "name": "豊羽鉱山",
+  "kana": "とよはこうざん",
+  "aliases": [],
+  "category": "mine",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.97919,
+    "lng": 141.04453,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-31",
+  "summary": "札幌市南区の定山渓にあった金属鉱山。インジウムの産出は世界有数だった。2006年に閉山した。",
+  "currentStatus": "元山地区の学校や団地などは、2013年の時点ですべて解体されている。",
+  "nowShort": "元山の建物は解体済み",
+  "timeline": [
+    {
+      "date": "1952-04",
+      "label": "本格的に操業を再開",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-03-31",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊羽鉱山 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊羽鉱山",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "金属鉱山"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

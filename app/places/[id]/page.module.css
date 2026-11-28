@@ -27,10 +27,6 @@
   gap: var(--s-1);
 }
 
-.lead {
-  font-weight: 700;
-  word-break: auto-phrase;
-}
 
 .noticeTitle {
   font-size: var(--fs-md);
@@ -131,8 +127,11 @@
 .ref {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 32px;
   min-height: 32px;
-  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+  font-size: 12px;
   font-weight: 400;
 }
 
@@ -156,17 +155,13 @@
   gap: var(--s-1);
   min-height: var(--control-h);
   color: #1a62c4;
+  font-size: var(--fs-sm);
 }
 
 .sourceLink svg {
   flex: none;
 }
 
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-1);
-}
 
 .near {
   padding-top: var(--s-2);
@@ -192,4 +187,20 @@
   font-size: var(--fs-sm);
   font-weight: 700;
   text-decoration: none;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s-1);
+}
+
+.foot {
+  color: var(--c-text-muted);
+  font-size: 13px;
+}
+
+.foot a {
+  color: inherit;
 }

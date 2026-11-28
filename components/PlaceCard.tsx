@@ -13,7 +13,7 @@ export function PlaceCard({ place, note, kana }: { place: PlaceSummary; note?: s
         <span className={styles.name}>{place.name}</span>
         {kana && place.kana ? <span className={styles.sub}>({place.kana})</span> : null}
         <span className={`${styles.sub} t-num`}>{periodShort(place)}</span>
-        <span className={styles.now}>{place.now}</span>
+        <span className={styles.now}>{place.municipality}</span>
         {note ? <span className={styles.sub}>{note}</span> : null}
       </span>
       <ChevronRight size={20} aria-hidden="true" />

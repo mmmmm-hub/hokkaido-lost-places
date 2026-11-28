@@ -1,0 +1,43 @@
+{
+  "id": "itomuka-mine",
+  "name": "イトムカ鉱山",
+  "kana": "いとむかこうざん",
+  "aliases": [],
+  "category": "mine",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.64972,
+    "lng": 143.23667,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1974",
+  "summary": "良質な水銀がとれた鉱山。生産量は日本一だった。1974年に閉山した。",
+  "currentStatus": "閉山の翌年から、水銀を含む廃棄物を処理する工場が操業している。",
+  "nowShort": "水銀の処理工場がある",
+  "timeline": [
+    {
+      "date": "1974",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "イトムカ鉱山 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/イトムカ鉱山",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "水銀"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

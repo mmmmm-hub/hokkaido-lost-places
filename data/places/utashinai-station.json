@@ -1,0 +1,43 @@
+{
+  "id": "utashinai-station",
+  "name": "歌志内駅",
+  "kana": "うたしないえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "歌志内市",
+  "coordinates": {
+    "lat": 43.52192,
+    "lng": 142.04036,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "1988-04-25",
+  "summary": "歌志内線の終点の駅。1988年に路線の廃止とともになくなった。",
+  "currentStatus": "跡地には郵便局と「郷土館ゆめつむぎ」が建ち、線路の跡は一部がサイクリングロードになっている。",
+  "nowShort": "郷土館などが建つ",
+  "timeline": [
+    {
+      "date": "1988-04-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "歌志内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/歌志内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "歌志内線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+.group {
+  border-bottom: 1px solid var(--c-line);
+}
+
+.group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+  padding-bottom: var(--s-2);
+}
+
+.muni {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: 44px;
+  padding: 0 var(--s-2);
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: var(--c-surface);
+  cursor: pointer;
+}
+
+.muni span {
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.muni[aria-pressed="true"] {
+  border-color: var(--c-orange);
+  background: var(--c-base-tint);
+  font-weight: 700;
+}

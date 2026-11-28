@@ -51,6 +51,8 @@ lib/                    ロジック(画面から独立。テストはここが�
   view.ts               画面用の軽い形と表示用の文字列(ブラウザ側からも使う)
 scripts/                npm run で動かすスクリプト(validate / collect / queue / copy-map-worker)
 public/vendor/          MapLibre の worker(npm run dev / build の前に自動でコピー。git には入れない)
+data/popularity.json    人気順の元データ(scripts/popularity.mjs が作る。手で書かない)
+workers/ask/            Gemini の中継(Cloudflare Worker。任意)
 data/places/            公開する記録(1件1ファイル、<id>.json)
 data/queue/             登録候補(確認前)。決めたあとも記録として残す
 test/                   Vitest のテスト
@@ -98,6 +100,10 @@ npm run build      # 17件の詳細ページを含めて静的に生成される
 ### GitHub Pages への公開
 
 `.github/workflows/pages.yml` が `main` への push で静的に書き出して公開する(`STATIC_EXPORT=1`、`NEXT_PUBLIC_BASE_PATH=/<リポジトリ名>`)。静的書き出しではサーバー機能が使えないので、ワークフローで `app/admin` と `proxy.ts` を除いてからビルドする。画面から `public/` のファイルを参照するときは `NEXT_PUBLIC_BASE_PATH` を前に付ける。
+
+### 相談してさがす
+
+AI が返してよいのは条件(市町村・地域・カテゴリ・年代・言葉)だけ。場所や説明を AI に作らせない(`lib/ask.ts` の `sanitizeIntent`)。API キーは Worker の secret にだけ置く。
 
 ## コーディング規約
 

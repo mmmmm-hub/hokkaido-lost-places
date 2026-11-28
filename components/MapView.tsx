@@ -85,20 +85,21 @@ export function MapView({
                 bounds: HOKKAIDO_VIEW,
                 // スマホは地図の下端にカードが重なるので、その分をあけて北海道全体を入れる
                 fitBoundsOptions: {
-                  padding: window.matchMedia("(max-width: 899px)").matches ? { top: 4, left: 4, right: 4, bottom: 120 } : 16,
+                  padding: window.matchMedia("(max-width: 899px)").matches ? { top: 4, left: 4, right: 4, bottom: 170 } : 16,
                 },
               }),
+          // 北海道の外にも余裕を持たせて、下端のカードに隠れた場所も上に動かせるようにする
           maxBounds: [
-            [136, 39.5],
-            [149.5, 47.5],
+            [128, 33],
+            [158, 50],
           ],
           attributionControl: { compact: false },
           dragRotate: false,
           pitchWithRotate: false,
           touchPitch: false,
           interactive,
-          // スマホでは1本指の操作をページのスクロールに使い、地図は2本指で動かす(地図の下の一覧に進めるように)
-          cooperativeGestures: interactive && window.matchMedia("(max-width: 1023px)").matches,
+          // 地図ページはスクロールしないので、1本指でそのまま動かせるようにする
+          cooperativeGestures: false,
           locale: {
             "CooperativeGesturesHandler.WindowsHelpText": "Ctrl キーを押しながらスクロールすると、地図を拡大・縮小できます",
             "CooperativeGesturesHandler.MacHelpText": "⌘ キーを押しながらスクロールすると、地図を拡大・縮小できます",

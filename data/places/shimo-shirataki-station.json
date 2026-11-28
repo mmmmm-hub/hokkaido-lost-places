@@ -1,0 +1,50 @@
+{
+  "id": "shimo-shirataki-station",
+  "name": "下白滝駅",
+  "kana": "しもしらたきえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 43.94466,
+    "lng": 143.27627,
+    "precision": "exact"
+  },
+  "opened": "1929-08-12",
+  "closed": "2016-03-26",
+  "summary": "石北本線の駅。1929年に開業し、2016年に旅客の扱いをやめて信号場になった。",
+  "currentStatus": "駅は下白滝信号場として残っている。",
+  "nowShort": "信号場として残る",
+  "timeline": [
+    {
+      "date": "1929-08-12",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-03-26",
+      "label": "旅客の扱いをやめて信号場になる",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "下白滝信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/下白滝信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}
