@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, Navigation, SearchX, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, SearchX, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -33,6 +33,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
   const [notice, setNotice] = useState<string | null>(null);
   const cardsRef = useRef<HTMLUListElement>(null);
   const [view, setView] = useState<[number, number, number, number] | null>(null);
+  const [listOpen, setListOpen] = useState(false);
 
   const go = (f: Filters, p: string | null) => {
     const qs = [filtersToQuery(f), p ? `p=${encodeURIComponent(p)}` : ""].filter(Boolean).join("&");
@@ -131,6 +132,10 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
             {CATEGORIES[c].label}
           </label>
         ))}
+        <button type="button" className="chip" aria-pressed={filters.muni !== ""} onClick={() => setPanel("muni")}>
+          <MapIcon size={16} aria-hidden="true" />
+          {filters.muni || "市町村"}
+        </button>
         <button type="button" className="chip" onClick={() => setPanel("filter")}>
           <SlidersHorizontal size={16} aria-hidden="true" />
           絞り込み{extra ? `(${extra})` : ""}
@@ -162,7 +167,17 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
         ) : null}
       </div>
 
-      <div className={styles.cards}>
+      {/* スマホでは最初は閉じておき、ピンを選んだらその1件だけ、ボタンで範囲内の一覧を開く */}
+      <div className={styles.cards} data-open={listOpen}>
+        <button type="button" className={styles.listToggle} aria-expanded={listOpen} onClick={() => setListOpen((v) => !v)}>
+          {listOpen ? (
+            "一覧を閉じる"
+          ) : (
+            <>
+              この範囲の <strong className="t-num">{inViewTotal}</strong>件を見る
+            </>
+          )}
+        </button>
         <h2 className={styles.cardsHead}>
           地図の範囲に <strong className="t-num">{inViewTotal}</strong>件{inViewTotal > 50 ? "(人気の50件を表示)" : ""}
         </h2>
@@ -195,19 +210,6 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
             ))}
           </ul>
         )}
-      </div>
-
-      <div className={styles.entries}>
-        <button type="button" className="btn btn-secondary" onClick={() => setPanel("muni")}>
-          <MapIcon size={18} aria-hidden="true" />
-          <span>{filters.muni || "市町村から探す"}</span>
-          <ChevronRight size={16} aria-hidden="true" />
-        </button>
-        <button type="button" className="btn btn-secondary" aria-pressed={here !== null} onClick={locate} disabled={locating}>
-          <Navigation size={18} aria-hidden="true" />
-          <span>{locating ? "取得中" : here ? "現在地を解除" : "現在地の近く"}</span>
-          <ChevronRight size={16} aria-hidden="true" />
-        </button>
       </div>
 
       <Sheet open={panel === "muni"} title="市町村から探す" onClose={() => setPanel(null)}>

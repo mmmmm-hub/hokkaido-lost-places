@@ -2,8 +2,8 @@
 .explorer {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto minmax(320px, 1fr) auto;
-  grid-template-areas: "search" "chips" "map" "entries";
+  grid-template-rows: auto auto minmax(320px, 1fr);
+  grid-template-areas: "search" "chips" "map";
   height: calc(100dvh - var(--header-h) - var(--tab-h));
   min-height: 560px;
   line-height: 1.5;
@@ -84,7 +84,12 @@
   position: relative;
   z-index: 5;
   min-width: 0;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
+  pointer-events: none;
+}
+
+.cards > * {
+  pointer-events: auto;
 }
 
 .cards ul {
@@ -163,27 +168,13 @@
   box-shadow: var(--shadow);
 }
 
-.entries {
-  grid-area: entries;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--s-2);
-  padding: 12px var(--s-2);
-  background: var(--c-surface-sub);
-}
 
-.entries :global(.btn) {
-  min-width: 0;
-  min-height: 48px;
-  padding: 0 var(--s-1);
-  justify-content: space-between;
-}
 
 @media (min-width: 900px) {
   .explorer {
     grid-template-columns: minmax(0, 1fr) 380px;
     grid-template-rows: auto auto minmax(320px, 1fr) auto;
-    grid-template-areas: "search search" "chips chips" "map cards" "map entries";
+    grid-template-areas: "search search" "chips chips" "map cards" "map cards";
     height: calc(100dvh - var(--header-h));
     min-height: 620px;
   }
@@ -212,9 +203,6 @@
     flex: none;
     max-width: none;
   }
-  .entries {
-    border-left: 1px solid var(--c-line);
-  }
 }
 
 .cardsHead {
@@ -231,5 +219,50 @@
   .cardsHead {
     margin: var(--s-2) var(--s-2) 0;
     background: transparent;
+  }
+}
+
+/* スマホ: 閉じているときは、選んだ1件のカードだけを出す */
+.cards[data-open="false"] .card:not([data-selected="true"]),
+.cards[data-open="false"] .cardsHead,
+.cards[data-open="false"] .none {
+  display: none;
+}
+
+.cards[data-open="true"] .cardsHead {
+  display: none;
+}
+
+.listToggle {
+  display: block;
+  margin: 0 auto var(--s-1);
+  min-height: 40px;
+  padding: 0 var(--s-2);
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: var(--c-surface);
+  box-shadow: var(--shadow);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.listToggle strong {
+  color: var(--c-base);
+}
+
+@media (min-width: 900px) {
+  .listToggle {
+    display: none;
+  }
+  .cards[data-open="false"] .card:not([data-selected="true"]),
+  .cards[data-open="false"] .cardsHead,
+  .cards[data-open="false"] .none {
+    display: revert;
+  }
+  .cards[data-open="false"] .card:not([data-selected="true"]) {
+    display: flex;
+  }
+  .cards {
+    pointer-events: auto;
   }
 }

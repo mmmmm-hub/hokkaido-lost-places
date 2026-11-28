@@ -99,7 +99,7 @@ export function MapView({
                 bounds: HOKKAIDO_VIEW,
                 // スマホは地図の下端にカードが重なるので、その分をあけて北海道全体を入れる
                 fitBoundsOptions: {
-                  padding: window.matchMedia("(max-width: 899px)").matches ? { top: 4, left: 4, right: 4, bottom: 170 } : 16,
+                  padding: window.matchMedia("(max-width: 899px)").matches ? { top: 4, left: 4, right: 4, bottom: 64 } : 16,
                 },
               }),
           // 北海道の外にも余裕を持たせて、下端のカードに隠れた場所も上に動かせるようにする
