@@ -82,7 +82,7 @@ async function main() {
       }
       known.add(key);
       const id = `school-l${createHash("sha1").update(key).digest("hex").slice(0, 10)}`;
-      const merged = s.mergedInto ? `、${s.mergedInto}に統合された` : "した";
+      const merged = s.mergedInto ? `し、${s.mergedInto}に統合された` : "した";
       const place = placeSchema.parse({
         id,
         name: s.name,

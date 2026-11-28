@@ -132,7 +132,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
         </Link>
         <Link href="/ask" className="chip">
           <MessageCircle size={18} aria-hidden="true" />
-          相談
+          言葉でさがす
         </Link>
         {CATEGORY_ORDER.map((c) => (
           <label key={c} className="chip">

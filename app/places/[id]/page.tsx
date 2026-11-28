@@ -148,7 +148,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           </ol>
         </section>
 
-        {place.review === "auto" ? null : (
+        {/確認していません|確認できていません/.test(place.currentStatus) && place.currentStatus.length < 30 ? null : (
         <section className="stack-1" aria-labelledby="now-title">
           <h2 id="now-title" className="section-heading">
             その後
@@ -189,7 +189,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
 
         <section className={styles.near} aria-labelledby="near-title">
           <div className={styles.nearHead}>
-            <h2 id="near-title">近くにある同じような場所</h2>
+            <h2 id="near-title">近くの場所</h2>
             <Link href={`/?p=${place.id}`}>
               もっと見る
               <ChevronRight size={16} aria-hidden="true" />

@@ -32,7 +32,7 @@ export default function LinesPage() {
       <OpenHash />
       <div className="stack-1">
         <h1 className="t-page-title">路線から見る</h1>
-        <p className="t-sub">記録のある駅を路線ごとにまとめました。駅は開業の古い順です。</p>
+        <p className="t-sub">駅は開業の古い順です。</p>
       </div>
       <ul className={styles.lines}>
         {lines.map((l) => (

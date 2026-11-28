@@ -102,7 +102,7 @@ npm run build      # 17件の詳細ページを含めて静的に生成される
 
 `.github/workflows/pages.yml` が `main` への push で静的に書き出して公開する(`STATIC_EXPORT=1`、`NEXT_PUBLIC_BASE_PATH=/<リポジトリ名>`)。静的書き出しではサーバー機能が使えないので、ワークフローで `app/admin` と `proxy.ts` を除いてからビルドする。画面から `public/` のファイルを参照するときは `NEXT_PUBLIC_BASE_PATH` を前に付ける。
 
-### 相談してさがす
+### 言葉でさがす
 
 AI が返してよいのは条件(市町村・地域・カテゴリ・年代・言葉)だけ。場所や説明を AI に作らせない(`lib/ask.ts` の `sanitizeIntent`)。API キーは Worker の secret にだけ置く。
 

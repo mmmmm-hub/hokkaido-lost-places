@@ -1,6 +1,6 @@
-# 相談してさがす の AI 中継
+# 言葉でさがす の AI 中継
 
-APIキーがなくても、サイトの「相談してさがす」は言葉の一致で動きます。Gemini を使うときだけ、この Worker を置きます。
+APIキーがなくても、サイトの「言葉でさがす」は言葉の一致で動きます。Gemini を使うときだけ、この Worker を置きます。
 
 1. `cd workers/ask`
 2. `npx wrangler deploy`

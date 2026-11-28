@@ -48,7 +48,7 @@ export function SiteHeader() {
             <Link href="/lines">路線から見る</Link>
           </li>
           <li>
-            <Link href="/ask">相談してさがす</Link>
+            <Link href="/ask">言葉でさがす</Link>
           </li>
           <li>
             <Link href="/about#contribute">誤りの報告・情報の追加</Link>
