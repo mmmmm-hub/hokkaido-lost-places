@@ -1,0 +1,49 @@
+{
+  "id": "facility-wfc4d0c6857",
+  "name": "小樽ヴィラ・マウンテングユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.17828,
+    "lng": 140.97633,
+    "precision": "approximate"
+  },
+  "opened": "2001-12-20",
+  "closed": "2016-06-15",
+  "summary": "小樽市にあったユースホステル。2001年に開業し、2016年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2001-12-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-06-15",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小樽ヴィラ・マウンテングユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小樽ヴィラ・マウンテングユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

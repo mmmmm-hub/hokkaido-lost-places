@@ -6,9 +6,9 @@
   "region": "oshima",
   "municipality": "八雲町",
   "coordinates": {
-    "lat": 42.256,
-    "lng": 140.2653,
-    "precision": "municipality"
+    "lat": 42.12303,
+    "lng": 140.01412,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2016",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "北海道熊石高等学校（閉校） - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/427922937",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

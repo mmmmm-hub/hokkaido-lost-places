@@ -1,0 +1,46 @@
+{
+  "id": "facility-fujimaru-obihiro",
+  "name": "藤丸",
+  "aliases": ["藤丸百貨店", "FUJIMARU"],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.92317,
+    "lng": 143.2015,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "2023-01-31",
+  "summary": "帯広市にあった百貨店。創業から122年の歴史があり、2023年1月31日に閉店した。道内資本の最後の百貨店だった。",
+  "currentStatus": "閉店後、地元企業2社が営業再開を目指す新会社を設立したが、土地と建物の権利の集約などの課題が残っているとされる。旧ビルは解体中で、跡地に商業施設を検討している。",
+  "timeline": [
+    {
+      "date": "2023-01-31",
+      "label": "閉店",
+      "sourceIds": ["s1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ありがとう藤丸 道内資本最後の百貨店が閉店 帯広(動画)",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/6319539114112/",
+      "publisher": "北海道新聞",
+      "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "藤丸 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/藤丸",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "所在地と座標"
+    }
+  ],
+  "disputes": [],
+  "tags": ["百貨店"],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

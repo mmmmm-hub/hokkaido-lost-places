@@ -1,0 +1,49 @@
+{
+  "id": "facility-w07349e98a0",
+  "name": "旭川ステーションデパート",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.76338,
+    "lng": 142.35881,
+    "precision": "approximate"
+  },
+  "opened": "1960-06-03",
+  "closed": "2004-04-30",
+  "summary": "旭川市にあった商業施設。1960年に開業し、2004年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-06-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004-04-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭川ステーションデパート - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭川ステーションデパート",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

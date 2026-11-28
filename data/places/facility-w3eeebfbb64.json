@@ -1,0 +1,49 @@
+{
+  "id": "facility-w3eeebfbb64",
+  "name": "ニセコアンヌプリユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "ニセコ町",
+  "coordinates": {
+    "lat": 42.8293,
+    "lng": 140.63899,
+    "precision": "approximate"
+  },
+  "opened": "1995-04-28",
+  "closed": "2016-12-31",
+  "summary": "ニセコ町にあったユースホステル。1995年に開業し、2016年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1995-04-28",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-12-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ニセコアンヌプリユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ニセコアンヌプリユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

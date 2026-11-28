@@ -1,0 +1,49 @@
+{
+  "id": "facility-wfc0050d8e6",
+  "name": "ひろお水族館",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "広尾町",
+  "coordinates": {
+    "lat": 42.33029,
+    "lng": 143.33015,
+    "precision": "approximate"
+  },
+  "opened": "1980-05-03",
+  "closed": "2005-11-03",
+  "summary": "広尾町にあった水族館。1980年に開業し、2005年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980-05-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2005-11-03",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ひろお水族館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ひろお水族館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "水族館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

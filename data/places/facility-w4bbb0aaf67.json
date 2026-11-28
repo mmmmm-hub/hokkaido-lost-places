@@ -1,0 +1,49 @@
+{
+  "id": "facility-w4bbb0aaf67",
+  "name": "支笏湖ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "千歳市",
+  "coordinates": {
+    "lat": 42.7786,
+    "lng": 141.3978,
+    "precision": "approximate"
+  },
+  "opened": "1955",
+  "closed": "2021-03-31",
+  "summary": "千歳市にあったユースホステル。1955年に開業し、2021年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "支笏湖ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/支笏湖ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

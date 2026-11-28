@@ -6,9 +6,9 @@
   "region": "iburi",
   "municipality": "室蘭市",
   "coordinates": {
-    "lat": 42.3152,
-    "lng": 140.9738,
-    "precision": "municipality"
+    "lat": 42.3723,
+    "lng": 140.98549,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2016",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧本輪西小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/365617253",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

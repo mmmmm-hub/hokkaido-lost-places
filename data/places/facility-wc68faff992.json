@@ -1,0 +1,42 @@
+{
+  "id": "facility-wc68faff992",
+  "name": "小清水はなことりの宿ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "小清水町",
+  "coordinates": {
+    "lat": 43.93125,
+    "lng": 144.45165,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2022-03-31",
+  "summary": "小清水町にあったユースホステル。2022年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2022-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小清水はなことりの宿ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小清水はなことりの宿ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

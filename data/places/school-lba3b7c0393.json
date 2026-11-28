@@ -6,9 +6,9 @@
   "region": "tokachi",
   "municipality": "広尾町",
   "coordinates": {
-    "lat": 42.2859,
-    "lng": 143.3116,
-    "precision": "municipality"
+    "lat": 42.35468,
+    "lng": 143.2932,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2015",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧広尾町立野塚小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/822997339",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

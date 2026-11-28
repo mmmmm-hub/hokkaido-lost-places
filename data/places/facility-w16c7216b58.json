@@ -1,0 +1,49 @@
+{
+  "id": "facility-w16c7216b58",
+  "name": "ニュー北海ホテル",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.77065,
+    "lng": 142.35927,
+    "precision": "approximate"
+  },
+  "opened": "1951-10-12",
+  "closed": "2004-03-31",
+  "summary": "旭川市にあったホテル。1951年に開業し、2004年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951-10-12",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ニュー北海ホテル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ニュー北海ホテル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

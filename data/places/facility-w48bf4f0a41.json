@@ -1,0 +1,49 @@
+{
+  "id": "facility-w48bf4f0a41",
+  "name": "アイヌ民族博物館",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "白老町",
+  "coordinates": {
+    "lat": 42.57085,
+    "lng": 141.35625,
+    "precision": "approximate"
+  },
+  "opened": "1984-04-02",
+  "closed": "2018-03-31",
+  "summary": "白老町にあった博物館。1984年に開業し、2018年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1984-04-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2018-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "アイヌ民族博物館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/アイヌ民族博物館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "博物館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

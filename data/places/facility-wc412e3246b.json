@@ -1,0 +1,49 @@
+{
+  "id": "facility-wc412e3246b",
+  "name": "丸ト北村",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.98356,
+    "lng": 144.38431,
+    "precision": "approximate"
+  },
+  "opened": "1906-10",
+  "closed": "2000-02-29",
+  "summary": "釧路市にあった百貨店。1906年に開業し、2000年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1906-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2000-02-29",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "丸ト北村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/丸ト北村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

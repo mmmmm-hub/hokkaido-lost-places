@@ -1,0 +1,42 @@
+{
+  "id": "facility-wdb6d10b6b5",
+  "name": "豊郷夢民村ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.52385,
+    "lng": 142.21495,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2020-01-31",
+  "summary": "日高町にあったユースホステル。2020年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2020-01-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊郷夢民村ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊郷夢民村ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

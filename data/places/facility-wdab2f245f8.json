@@ -1,0 +1,49 @@
+{
+  "id": "facility-wdab2f245f8",
+  "name": "北見競馬場",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.76646,
+    "lng": 143.91823,
+    "precision": "approximate"
+  },
+  "opened": "1974-07",
+  "closed": "2006-11-27",
+  "summary": "北見市にあった競馬場。1974年に開業し、2006年に閉場した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-11-27",
+      "label": "閉場",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見競馬場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見競馬場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "競馬場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

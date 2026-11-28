@@ -1,0 +1,49 @@
+{
+  "id": "facility-w44c2b0553b",
+  "name": "帝国座",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05747,
+    "lng": 141.35657,
+    "precision": "approximate"
+  },
+  "opened": "1976",
+  "closed": "2003-09-05",
+  "summary": "札幌市にあった映画館。1976年に開業し、2003年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1976",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2003-09-05",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "帝国座 (札幌市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/帝国座_(札幌市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "映画館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

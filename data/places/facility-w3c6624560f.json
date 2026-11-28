@@ -1,0 +1,49 @@
+{
+  "id": "facility-w3c6624560f",
+  "name": "ホテルモントレ札幌",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06697,
+    "lng": 141.35666,
+    "precision": "approximate"
+  },
+  "opened": "1994-06-30",
+  "closed": "2022-10-31",
+  "summary": "札幌市にあったホテル。1994年に開業し、2022年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1994-06-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-10-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホテルモントレ札幌 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホテルモントレ札幌",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

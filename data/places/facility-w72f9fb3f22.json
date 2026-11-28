@@ -1,0 +1,42 @@
+{
+  "id": "facility-w72f9fb3f22",
+  "name": "サロマ湖畔ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "佐呂間町",
+  "coordinates": {
+    "lat": 44.0709,
+    "lng": 143.9296,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2021-09-30",
+  "summary": "佐呂間町にあったユースホステル。2021年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2021-09-30",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サロマ湖畔ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/サロマ湖畔ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w74460c7b27",
+  "name": "リフォレ積丹ホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "積丹町",
+  "coordinates": {
+    "lat": 43.31416,
+    "lng": 140.5546,
+    "precision": "approximate"
+  },
+  "opened": "2004-06-30",
+  "closed": "2023-03-31",
+  "summary": "積丹町にあったユースホステル。2004年に開業し、2023年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2004-06-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2023-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "リフォレ積丹ホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/リフォレ積丹ホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

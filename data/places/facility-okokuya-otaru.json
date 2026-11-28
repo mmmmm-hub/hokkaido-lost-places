@@ -1,0 +1,60 @@
+{
+  "id": "facility-okokuya-otaru",
+  "name": "大国屋",
+  "aliases": [
+    "大国屋百貨店",
+    "だいこくや"
+  ],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19613,
+    "lng": 140.99756,
+    "precision": "approximate"
+  },
+  "opened": "1934",
+  "closed": "1993-04-30",
+  "summary": "小樽市にあった百貨店。1934年に開業し、西武百貨店の傘下を経て、1993年4月30日に閉店した。跡地は新日本海フェリーが取得し、のちにホテルが開業した。",
+  "currentStatus": "跡地は、1998年にホテルとして開業している。",
+  "timeline": [
+    {
+      "date": "1934",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1934",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1993-04-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大国屋 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大国屋",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "所在地・開業・閉店の日付"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

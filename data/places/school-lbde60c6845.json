@@ -6,9 +6,9 @@
   "region": "ishikari",
   "municipality": "石狩市",
   "coordinates": {
-    "lat": 43.1713,
-    "lng": 141.3155,
-    "precision": "municipality"
+    "lat": 43.24382,
+    "lng": 141.3483,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2020",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧 石狩市立石狩小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/202854043",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

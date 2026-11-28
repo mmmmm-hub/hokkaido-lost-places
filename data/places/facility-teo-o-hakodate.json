@@ -1,0 +1,44 @@
+{
+  "id": "facility-teo-o-hakodate",
+  "name": "テーオーデパート本店",
+  "aliases": [
+    "テーオー"
+  ],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7687,
+    "lng": 140.7289,
+    "precision": "municipality"
+  },
+  "closed": "2023-08-31",
+  "summary": "函館市にあった百貨店。五稜郭地区で1962年から営業し、2023年8月31日に閉店した。",
+  "currentStatus": "閉店後、跡地の利用は決まっていないと報じられた。",
+  "timeline": [
+    {
+      "date": "2023-08-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "函館・テーオーデパート本店が閉店 跡地利用は未定",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/6336191018112/",
+      "publisher": "北海道新聞",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "opened": null
+}

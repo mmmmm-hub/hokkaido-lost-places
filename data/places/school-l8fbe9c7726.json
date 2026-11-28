@@ -6,9 +6,9 @@
   "region": "okhotsk",
   "municipality": "小清水町",
   "coordinates": {
-    "lat": 43.857,
-    "lng": 144.4625,
-    "precision": "municipality"
+    "lat": 43.85642,
+    "lng": 144.47407,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2018",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧小清水高等学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/9930451397",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

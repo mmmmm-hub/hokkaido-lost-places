@@ -6,9 +6,9 @@
   "region": "sorachi",
   "municipality": "美唄市",
   "coordinates": {
-    "lat": 43.3329,
-    "lng": 141.8538,
-    "precision": "municipality"
+    "lat": 43.25923,
+    "lng": 141.82243,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2020",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧美唄市立峰延小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/606797697",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

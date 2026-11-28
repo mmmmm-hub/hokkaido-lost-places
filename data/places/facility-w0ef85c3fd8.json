@@ -1,0 +1,49 @@
+{
+  "id": "facility-w0ef85c3fd8",
+  "name": "オホーツク水族館",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.05978,
+    "lng": 144.2473,
+    "precision": "approximate"
+  },
+  "opened": "1956-06-01",
+  "closed": "2002-08-31",
+  "summary": "網走市にあった水族館。1956年に開業し、2002年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-06-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2002-08-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "オホーツク水族館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/オホーツク水族館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "水族館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

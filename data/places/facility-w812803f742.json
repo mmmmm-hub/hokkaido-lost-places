@@ -1,0 +1,49 @@
+{
+  "id": "facility-w812803f742",
+  "name": "王子製紙森林博物館",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "栗山町",
+  "coordinates": {
+    "lat": 43.05357,
+    "lng": 141.79947,
+    "precision": "approximate"
+  },
+  "opened": "2000-07",
+  "closed": "2010-03",
+  "summary": "栗山町にあった博物館。2000年に開業し、2010年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2000-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2010-03",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "王子製紙森林博物館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/王子製紙森林博物館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "博物館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

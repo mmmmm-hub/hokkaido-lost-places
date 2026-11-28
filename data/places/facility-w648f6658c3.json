@@ -1,0 +1,49 @@
+{
+  "id": "facility-w648f6658c3",
+  "name": "太平洋スカイランド",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.96973,
+    "lng": 144.42207,
+    "precision": "approximate"
+  },
+  "opened": "1969-06",
+  "closed": "2002-03-15",
+  "summary": "釧路市にあったレジャー施設。1969年に開業し、2002年に閉園した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2002-03-15",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "太平洋スカイランド - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/太平洋スカイランド",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "レジャー施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

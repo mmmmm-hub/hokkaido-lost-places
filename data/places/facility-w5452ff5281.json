@@ -1,0 +1,49 @@
+{
+  "id": "facility-w5452ff5281",
+  "name": "ユースホステルカリンパニ・ニセコ藤山",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "ニセコ町",
+  "coordinates": {
+    "lat": 42.8293,
+    "lng": 140.63899,
+    "precision": "approximate"
+  },
+  "opened": "2011-12-01",
+  "closed": "2021-02-28",
+  "summary": "ニセコ町にあったユースホステル。2011年に開業し、2021年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-02-28",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ユースホステルカリンパニ・ニセコ藤山 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ユースホステルカリンパニ・ニセコ藤山",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w6e5e308003",
+  "name": "千歳ワールド・マーケット・プレイスNEWS",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "千歳市",
+  "coordinates": {
+    "lat": 42.80042,
+    "lng": 141.66466,
+    "precision": "approximate"
+  },
+  "opened": "1995-03-18",
+  "closed": "1998-03",
+  "summary": "千歳市にあった商業施設。1995年に開業し、1998年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1995-03-18",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1998-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "千歳ワールド・マーケット・プレイスNEWS - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/千歳ワールド・マーケット・プレイスNEWS",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w9fe2e0afb6",
+  "name": "札幌アルタ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05902,
+    "lng": 141.35494,
+    "precision": "approximate"
+  },
+  "opened": "2002-10-08",
+  "closed": "2010-08-31",
+  "summary": "札幌市にあった商業施設。2002年に開業し、2010年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2002-10-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2010-08-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌アルタ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌アルタ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

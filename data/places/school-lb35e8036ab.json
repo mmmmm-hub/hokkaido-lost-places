@@ -6,9 +6,9 @@
   "region": "tokachi",
   "municipality": "上士幌町",
   "coordinates": {
-    "lat": 43.2326,
-    "lng": 143.2962,
-    "precision": "municipality"
+    "lat": 43.25069,
+    "lng": 143.21041,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "1982",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧豊岡小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8599313989",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

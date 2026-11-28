@@ -6,9 +6,9 @@
   "region": "okhotsk",
   "municipality": "北見市",
   "coordinates": {
-    "lat": 43.8029,
-    "lng": 143.8947,
-    "precision": "municipality"
+    "lat": 43.87556,
+    "lng": 143.85518,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2022",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "北見市立上仁頃小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/795825375",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

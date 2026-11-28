@@ -6,9 +6,9 @@
   "region": "okhotsk",
   "municipality": "佐呂間町",
   "coordinates": {
-    "lat": 44.0179,
-    "lng": 143.7748,
-    "precision": "municipality"
+    "lat": 44.03099,
+    "lng": 143.84653,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "1986",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧知来小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/474124386",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

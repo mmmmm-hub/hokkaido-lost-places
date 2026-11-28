@@ -6,9 +6,9 @@
   "region": "okhotsk",
   "municipality": "西興部村",
   "coordinates": {
-    "lat": 44.3288,
-    "lng": 142.9445,
-    "precision": "municipality"
+    "lat": 44.3383,
+    "lng": 142.88687,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "1985",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "上興部中学校跡碑 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/4260690619",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

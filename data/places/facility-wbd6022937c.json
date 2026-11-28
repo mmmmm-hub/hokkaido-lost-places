@@ -1,0 +1,49 @@
+{
+  "id": "facility-wbd6022937c",
+  "name": "パルコ",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.98934,
+    "lng": 144.38065,
+    "precision": "approximate"
+  },
+  "opened": "1972-12",
+  "closed": "2006-03-10",
+  "summary": "釧路市にあった商業施設。1972年に開業し、2006年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972-12",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-03-10",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "パルコ (釧路市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/パルコ_(釧路市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

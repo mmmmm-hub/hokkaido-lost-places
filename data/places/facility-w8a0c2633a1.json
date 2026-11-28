@@ -1,0 +1,49 @@
+{
+  "id": "facility-w8a0c2633a1",
+  "name": "札幌マルサ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06033,
+    "lng": 141.35584,
+    "precision": "approximate"
+  },
+  "opened": "1974-10-01",
+  "closed": "2014-08-03",
+  "summary": "札幌市にあった商業施設。1974年に開業し、2014年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-08-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌マルサ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌マルサ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

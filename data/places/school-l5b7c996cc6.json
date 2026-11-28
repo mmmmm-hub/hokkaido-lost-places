@@ -6,9 +6,9 @@
   "region": "oshima",
   "municipality": "函館市",
   "coordinates": {
-    "lat": 41.7687,
-    "lng": 140.7289,
-    "precision": "municipality"
+    "lat": 41.77359,
+    "lng": 140.74788,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2018",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧函館市立光成中学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/261051260",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

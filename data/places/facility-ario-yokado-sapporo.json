@@ -1,0 +1,45 @@
+{
+  "id": "facility-ario-yokado-sapporo",
+  "name": "イトーヨーカドー アリオ札幌店",
+  "aliases": [
+    "アリオ札幌店",
+    "イトーヨーカドーアリオ札幌店"
+  ],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "closed": "2025-01-13",
+  "summary": "札幌市東区にあった総合スーパー。道内で最後のイトーヨーカドーの店舗で、2025年1月13日に閉店した。1975年に帯広市で道内1号店を出して以来、道内での営業が終わった。",
+  "currentStatus": "閉店",
+  "timeline": [
+    {
+      "date": "2025-01-13",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "イトーヨーカドー 北海道での営業に幕 最後の店舗が札幌で閉店",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/6367024923112/",
+      "publisher": "北海道新聞",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "opened": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w672d544d20",
+  "name": "ウコウボウル",
+  "aliases": [],
+  "category": "facility",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.54197,
+    "lng": 144.96486,
+    "precision": "approximate"
+  },
+  "opened": "1987-10",
+  "closed": "2009-05-31",
+  "summary": "中標津町にあったボウリング場。1987年に開業し、2009年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1987-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2009-05-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ウコウボウル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ウコウボウル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ボウリング場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

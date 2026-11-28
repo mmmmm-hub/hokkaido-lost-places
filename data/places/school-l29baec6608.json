@@ -6,9 +6,9 @@
   "region": "iburi",
   "municipality": "むかわ町",
   "coordinates": {
-    "lat": 42.5747,
-    "lng": 141.9267,
-    "precision": "municipality"
+    "lat": 42.71013,
+    "lng": 142.12671,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2009",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "和泉小学校跡 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/625837882",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w9fb0b7d2a4",
+  "name": "ヨークマツザカヤ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05519,
+    "lng": 141.35265,
+    "precision": "approximate"
+  },
+  "opened": "1974-06-08",
+  "closed": "1979-02-01",
+  "summary": "札幌市にあった商業施設。1974年に開業し、1979年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974-06-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1979-02-01",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ヨークマツザカヤ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ヨークマツザカヤ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

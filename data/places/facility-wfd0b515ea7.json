@@ -1,0 +1,49 @@
+{
+  "id": "facility-wfd0b515ea7",
+  "name": "小樽中央卸市場",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19953,
+    "lng": 140.99432,
+    "precision": "approximate"
+  },
+  "opened": "1947",
+  "closed": "2024-03-30",
+  "summary": "小樽市にあった市場。1947年に開業し、2024年に閉場した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-03-30",
+      "label": "閉場",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小樽中央卸市場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小樽中央卸市場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "市場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

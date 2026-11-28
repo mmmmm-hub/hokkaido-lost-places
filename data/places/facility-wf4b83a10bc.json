@@ -1,0 +1,49 @@
+{
+  "id": "facility-wf4b83a10bc",
+  "name": "ホテル札幌会館",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.08097,
+    "lng": 141.34628,
+    "precision": "approximate"
+  },
+  "opened": "1958",
+  "closed": "2006-02-14",
+  "summary": "札幌市にあったホテル。1958年に開業し、2006年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-02-14",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホテル札幌会館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホテル札幌会館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

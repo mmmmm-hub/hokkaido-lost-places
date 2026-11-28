@@ -1,0 +1,45 @@
+{
+  "id": "facility-bonii-moriya-hakodate",
+  "name": "棒二森屋",
+  "aliases": [
+    "ボーニさん",
+    "棒二森屋(函館)"
+  ],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7687,
+    "lng": 140.7289,
+    "precision": "municipality"
+  },
+  "closed": "2019-01-31",
+  "summary": "函館市にあった百貨店。JR函館駅前にあり、開業から82年の歴史があった。2019年1月31日に閉店し、約千人の買い物客が最後の営業日に別れを惜しんだ。",
+  "currentStatus": "閉店",
+  "timeline": [
+    {
+      "date": "2019-01-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "棒二森屋 最後のにぎわい",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/5996766422001/",
+      "publisher": "北海道新聞",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "opened": null
+}

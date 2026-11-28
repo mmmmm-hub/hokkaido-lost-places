@@ -1,0 +1,49 @@
+{
+  "id": "facility-w1a1ee0cdca",
+  "name": "北の京・芦別",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.52545,
+    "lng": 142.19353,
+    "precision": "approximate"
+  },
+  "opened": "1970-07-17",
+  "closed": "2013-08-31",
+  "summary": "芦別市にあったテーマパーク。1970年に開業し、2013年に閉園した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970-07-17",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-08-31",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北の京・芦別 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北の京・芦別",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "テーマパーク"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

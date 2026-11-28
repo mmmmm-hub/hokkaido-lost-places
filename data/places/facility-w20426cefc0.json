@@ -1,0 +1,49 @@
+{
+  "id": "facility-w20426cefc0",
+  "name": "さっぽろ赤レンガカフェ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06368,
+    "lng": 141.35049,
+    "precision": "approximate"
+  },
+  "opened": "2004-06-04",
+  "closed": "2007-09-30",
+  "summary": "札幌市にあった観光案内施設。2004年に開業し、2007年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2004-06-04",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2007-09-30",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "さっぽろ赤レンガカフェ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/さっぽろ赤レンガカフェ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "観光案内施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

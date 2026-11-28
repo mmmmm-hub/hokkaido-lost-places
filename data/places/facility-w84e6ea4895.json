@@ -1,0 +1,42 @@
+{
+  "id": "facility-w84e6ea4895",
+  "name": "美幌ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.8232,
+    "lng": 144.09258,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2013-03-31",
+  "summary": "美幌町にあったユースホステル。2013年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2013-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美幌ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美幌ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

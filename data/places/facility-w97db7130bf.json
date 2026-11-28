@@ -1,0 +1,49 @@
+{
+  "id": "facility-w97db7130bf",
+  "name": "サンデパート",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05766,
+    "lng": 141.35365,
+    "precision": "approximate"
+  },
+  "opened": "1962-11",
+  "closed": "1984-03",
+  "summary": "札幌市にあった商業施設。1962年に開業し、1984年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サンデパート (札幌) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/サンデパート_(札幌)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

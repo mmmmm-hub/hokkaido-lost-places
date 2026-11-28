@@ -1,0 +1,49 @@
+{
+  "id": "facility-w009bd5bc42",
+  "name": "ホテルオークラ札幌",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05867,
+    "lng": 141.35013,
+    "precision": "approximate"
+  },
+  "opened": "1980-04-25",
+  "closed": "2021-09-20",
+  "summary": "札幌市にあったホテル。1980年に開業し、2021年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980-04-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-09-20",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホテルオークラ札幌 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホテルオークラ札幌",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

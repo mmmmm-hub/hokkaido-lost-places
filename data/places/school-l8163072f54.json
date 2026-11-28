@@ -6,9 +6,9 @@
   "region": "hidaka",
   "municipality": "新ひだか町",
   "coordinates": {
-    "lat": 42.3413,
-    "lng": 142.3686,
-    "precision": "municipality"
+    "lat": 42.30848,
+    "lng": 142.45547,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2015",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧 新ひだか町立 静内第二中学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/10828758690",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

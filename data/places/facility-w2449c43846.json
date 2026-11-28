@@ -1,0 +1,49 @@
+{
+  "id": "facility-w2449c43846",
+  "name": "ふらのユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "中富良野町",
+  "coordinates": {
+    "lat": 43.40615,
+    "lng": 142.41696,
+    "precision": "approximate"
+  },
+  "opened": "1999-03-31",
+  "closed": "2016-03-31",
+  "summary": "中富良野町にあったユースホステル。1999年に開業し、2016年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1999-03-31",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ふらのユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ふらのユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

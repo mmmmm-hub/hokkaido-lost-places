@@ -1,0 +1,49 @@
+{
+  "id": "facility-wd8be1eb763",
+  "name": "ダイエー岩見沢店",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.1899,
+    "lng": 141.75276,
+    "precision": "approximate"
+  },
+  "opened": "1981-10-30",
+  "closed": "2015-08-23",
+  "summary": "岩見沢市にあった総合スーパー。1981年に開業し、2015年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1981-10-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2015-08-23",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ダイエー岩見沢店 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ダイエー岩見沢店",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

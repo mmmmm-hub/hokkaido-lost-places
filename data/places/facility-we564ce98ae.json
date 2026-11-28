@@ -1,0 +1,49 @@
+{
+  "id": "facility-we564ce98ae",
+  "name": "オリエンタルデパート",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9845,
+    "lng": 144.38611,
+    "precision": "approximate"
+  },
+  "opened": "1967-04",
+  "closed": "1980",
+  "summary": "釧路市にあった百貨店。1967年に開業し、1980年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1967-04",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1980",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "オリエンタルデパート - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/オリエンタルデパート",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

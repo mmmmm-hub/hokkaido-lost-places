@@ -1,0 +1,42 @@
+{
+  "id": "facility-wbb889f3cd9",
+  "name": "昭和新山ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "壮瞥町",
+  "coordinates": {
+    "lat": 42.55563,
+    "lng": 140.86069,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2021-03-31",
+  "summary": "壮瞥町にあったユースホステル。2021年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2021-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "昭和新山ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/昭和新山ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

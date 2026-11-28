@@ -1,0 +1,49 @@
+{
+  "id": "facility-w5f328c616c",
+  "name": "ホテルイーストジャパン",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6435,
+    "lng": 141.61969,
+    "precision": "approximate"
+  },
+  "opened": "1973",
+  "closed": "2003-01-25",
+  "summary": "苫小牧市にあったホテル。1973年に開業し、2003年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1973",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2003-01-25",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホテルイーストジャパン - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホテルイーストジャパン",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

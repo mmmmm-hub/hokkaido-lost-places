@@ -1,0 +1,49 @@
+{
+  "id": "facility-wcc00b3d6ed",
+  "name": "ニューギンザ百貨店",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19482,
+    "lng": 140.99765,
+    "precision": "approximate"
+  },
+  "opened": "1955",
+  "closed": "1988-07-03",
+  "summary": "小樽市にあった百貨店。1955年に開業し、1988年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-07-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ニューギンザ百貨店 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ニューギンザ百貨店",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

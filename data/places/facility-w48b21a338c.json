@@ -1,0 +1,49 @@
+{
+  "id": "facility-w48b21a338c",
+  "name": "サッポロテイセンボウル",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.07043,
+    "lng": 141.35579,
+    "precision": "approximate"
+  },
+  "opened": "1972-02-29",
+  "closed": "2015-06-30",
+  "summary": "札幌市にあったボウリング場。1972年に開業し、2015年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972-02-29",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2015-06-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サッポロテイセンボウル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/サッポロテイセンボウル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ボウリング場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

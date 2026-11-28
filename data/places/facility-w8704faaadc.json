@@ -1,0 +1,42 @@
+{
+  "id": "facility-w8704faaadc",
+  "name": "野中温泉ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.4171,
+    "lng": 143.96539,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2011-03-31",
+  "summary": "足寄町にあったユースホステル。2011年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011-03-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "野中温泉ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/野中温泉ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

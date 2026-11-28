@@ -1,0 +1,51 @@
+{
+  "id": "facility-yokado-kushiro",
+  "name": "イトーヨーカドー釧路店",
+  "aliases": [
+    "ヨーカドー釧路"
+  ],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9849,
+    "lng": 144.3818,
+    "precision": "municipality"
+  },
+  "opened": "1981-07",
+  "closed": "2019-01-20",
+  "summary": "釧路市にあった総合スーパー。1981年7月に開店し、2019年1月20日に閉店した。閉店の日には多くの買い物客が訪れ、従業員が頭を下げて見送った。",
+  "currentStatus": "閉店",
+  "timeline": [
+    {
+      "date": "1981-07",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-01-20",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "地方の店舗また一つ消える ヨーカドー釧路が閉店",
+      "url": "https://www.hokkaido-np.co.jp/movies/detail/5991780479001/",
+      "publisher": "北海道新聞",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "facility-fantasy-dome-tomakomai",
+  "name": "ファンタジードーム",
+  "aliases": [
+    "ファンタジードーム苫小牧"
+  ],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6409,
+    "lng": 141.59625,
+    "precision": "approximate"
+  },
+  "opened": "1990-09-05",
+  "closed": "1997-01-16",
+  "summary": "苫小牧市にあった屋内型遊園地。長崎屋グループが運営し、1990年9月5日に開園、1997年1月16日に閉園した。",
+  "currentStatus": "跡地は改装後に長崎屋が入店した。建物には遊園地時代のローラーコースターの跡が残っていた。",
+  "timeline": [
+    {
+      "date": "1990-09-05",
+      "label": "開園",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1997-01-16",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ファンタジードーム - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ファンタジードーム",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "所在地・開業・閉店の日付"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "遊園地"
+  ],
+  "review": "checked",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

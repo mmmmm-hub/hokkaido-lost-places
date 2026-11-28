@@ -6,9 +6,9 @@
   "region": "tokachi",
   "municipality": "士幌町",
   "coordinates": {
-    "lat": 43.168,
-    "lng": 143.2415,
-    "precision": "municipality"
+    "lat": 43.18667,
+    "lng": 143.13925,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2019",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧士幌町立新田小学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/531580775",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

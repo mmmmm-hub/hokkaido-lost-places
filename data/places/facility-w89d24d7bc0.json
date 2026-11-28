@@ -1,0 +1,42 @@
+{
+  "id": "facility-w89d24d7bc0",
+  "name": "知床岩尾別ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "斜里町",
+  "coordinates": {
+    "lat": 43.91148,
+    "lng": 144.67084,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2020-09-30",
+  "summary": "斜里町にあったユースホステル。2020年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2020-09-30",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "知床岩尾別ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/知床岩尾別ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ユースホステル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

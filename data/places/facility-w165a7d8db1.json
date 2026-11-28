@@ -1,0 +1,49 @@
+{
+  "id": "facility-w165a7d8db1",
+  "name": "鶴丸",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.63388,
+    "lng": 141.5997,
+    "precision": "approximate"
+  },
+  "opened": "1952-12-07",
+  "closed": "2000-04",
+  "summary": "苫小牧市にあった百貨店。1952年に開業し、2000年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952-12-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2000-04",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鶴丸 (百貨店) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鶴丸_(百貨店)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "百貨店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

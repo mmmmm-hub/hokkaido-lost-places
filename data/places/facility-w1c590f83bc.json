@@ -1,0 +1,49 @@
+{
+  "id": "facility-w1c590f83bc",
+  "name": "十條サービスセンター",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.00936,
+    "lng": 144.36147,
+    "precision": "approximate"
+  },
+  "opened": "1965-05-08",
+  "closed": "1999-03",
+  "summary": "釧路市にあった商業施設。1965年に開業し、1999年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965-05-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1999-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "十條サービスセンター - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/十條サービスセンター",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "商業施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

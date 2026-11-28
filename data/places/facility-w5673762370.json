@@ -1,0 +1,49 @@
+{
+  "id": "facility-w5673762370",
+  "name": "センチュリーロイヤルホテル",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06712,
+    "lng": 141.34799,
+    "precision": "approximate"
+  },
+  "opened": "1973-05-10",
+  "closed": "2024-05-31",
+  "summary": "札幌市にあったホテル。1973年に開業し、2024年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1973-05-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-05-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "センチュリーロイヤルホテル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/センチュリーロイヤルホテル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

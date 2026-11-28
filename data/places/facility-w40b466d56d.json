@@ -1,0 +1,49 @@
+{
+  "id": "facility-w40b466d56d",
+  "name": "北の国から資料館",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.34898,
+    "lng": 142.38915,
+    "precision": "approximate"
+  },
+  "opened": "2003-06",
+  "closed": "2016-08",
+  "summary": "富良野市にあった観光施設。2003年に開業し、2016年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2003-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-08",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北の国から資料館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北の国から資料館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "観光施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

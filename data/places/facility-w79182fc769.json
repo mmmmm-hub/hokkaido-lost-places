@@ -1,0 +1,49 @@
+{
+  "id": "facility-w79182fc769",
+  "name": "天華園",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "登別市",
+  "coordinates": {
+    "lat": 42.49061,
+    "lng": 141.11762,
+    "precision": "approximate"
+  },
+  "opened": "1992-04",
+  "closed": "1999-10-31",
+  "summary": "登別市にあったテーマパーク。1992年に開業し、1999年に閉園した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1992-04",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1999-10-31",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天華園 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天華園",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "テーマパーク"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w96ce8c16fe",
+  "name": "小樽妙見市場",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19212,
+    "lng": 140.99471,
+    "precision": "approximate"
+  },
+  "opened": "1964",
+  "closed": "2020-03-31",
+  "summary": "小樽市にあった市場。1964年に開業し、2020年に閉場した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-03-31",
+      "label": "閉場",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小樽妙見市場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小樽妙見市場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "市場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

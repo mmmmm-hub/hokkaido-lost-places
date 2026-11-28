@@ -6,9 +6,9 @@
   "region": "rumoi",
   "municipality": "留萌市",
   "coordinates": {
-    "lat": 43.941,
-    "lng": 141.6369,
-    "precision": "municipality"
+    "lat": 43.84984,
+    "lng": 141.76122,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "2014",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧幌糠小学校跡 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/292902222",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }

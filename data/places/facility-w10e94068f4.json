@@ -1,0 +1,49 @@
+{
+  "id": "facility-w10e94068f4",
+  "name": "内外レジャーランド",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "石狩市",
+  "coordinates": {
+    "lat": 43.1713,
+    "lng": 141.3155,
+    "precision": "municipality"
+  },
+  "opened": "1969-01-03",
+  "closed": "1976",
+  "summary": "石狩市にあったレジャー施設。1969年に開業し、1976年に閉園した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969-01-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1976",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "内外レジャーランド - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/内外レジャーランド",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "レジャー施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -6,9 +6,9 @@
   "region": "sorachi",
   "municipality": "砂川市",
   "coordinates": {
-    "lat": 43.4943,
-    "lng": 141.9025,
-    "precision": "municipality"
+    "lat": 43.46804,
+    "lng": 141.90635,
+    "precision": "approximate"
   },
   "opened": null,
   "closed": "1970",
@@ -30,6 +30,14 @@
       "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
       "publisher": "ウィキペディア日本語版",
       "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "旧 豊沼中学校 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/678335385",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "位置"
     }
   ],
   "disputes": [],
@@ -38,5 +46,5 @@
   ],
   "review": "auto",
   "createdAt": "2026-11-28",
-  "updatedAt": "2026-11-28"
+  "updatedAt": "2026-11-29"
 }
