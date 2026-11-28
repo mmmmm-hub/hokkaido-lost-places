@@ -15,8 +15,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -24,9 +24,22 @@
 }
 
 .pin:focus-visible {
-  outline: 2px solid var(--c-accent);
+  outline: 2px solid var(--c-base);
   outline-offset: 0;
   border-radius: 50%;
+}
+
+.pin[data-selected="true"] svg {
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.55));
+}
+
+.user {
+  width: 18px;
+  height: 18px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #d1242f;
+  box-shadow: 0 0 0 6px rgb(209 36 47 / 0.25);
 }
 
 .overlay {
@@ -104,10 +117,10 @@
 }
 
 .wrap :global(.maplibregl-ctrl-group button) {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
 }
 
 .wrap :global(.maplibregl-ctrl-attrib) {
-  font-size: 11px;
+  font-size: 12px;
 }

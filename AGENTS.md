@@ -106,9 +106,9 @@ npm run build      # 17件の詳細ページを含めて静的に生成される
 - `lib/files.ts` `lib/data.ts` `lib/queue.ts` は Node の fs を使う。ブラウザ側のコード(`"use client"` のファイル)から import しない
 - 新しい関数には Vitest のテストを書く。テストの名前は日本語で、何を保証するかを書く
 - コメントと画面の文言は日本語。画面の文言は短く、です・ます調
-- 画面の色は `app/globals.css` の変数(`--c-*`)だけを使う。色は3系統(紺・朱・グレー)。朱は「選択中」と「出典の食い違い」以外に使わない
+- 画面の色は `app/globals.css` の変数(`--c-*`)だけを使う。操作は紺、出典の食い違いは朱、カテゴリは `lib/categories.ts` の色
 - 余白は `--s-*`(8px の倍数)だけを使う。角丸は 4px まで、影は使わない
-- アイコンは lucide-react。絵文字は使わない。カテゴリは色ではなく図形(`components/CategoryMark.tsx`)で区別する
+- アイコンは lucide-react。絵文字は使わない。カテゴリは色・図形(`components/CategoryMark.tsx`)・文字の3つで示し、色だけに頼らない
 - ボタン・バッジ・カード・入力欄は `globals.css` の共通クラス(`.btn` `.badge` `.card` `.input` `.select` `.chip`)を使う。CSS Modules から共通クラスを指すときは `:global(.btn)` と書く
 - JSON は2スペース・末尾改行(`lib/files.ts` の `writeJson`)
 - MapLibre を更新したら、地図が実際に描かれるか(背景の地図とピン)をブラウザで確かめる。6 では worker を `public/vendor/` から読む(`scripts/copy-map-worker.mjs` と `components/MapView.tsx` の `setWorkerUrl`)

@@ -16,9 +16,11 @@ export interface Filters {
   /** タイムマシン表示の年。null はオフ(すべて表示) */
   year: number | null;
   q: string;
+  /** 市町村。空は指定なし */
+  muni: string;
 }
 
-export const EMPTY_FILTERS: Filters = { categories: [], regions: [], closedDecade: null, year: null, q: "" };
+export const EMPTY_FILTERS: Filters = { categories: [], regions: [], closedDecade: null, year: null, q: "", muni: "" };
 
 /** タイムマシンで選べる年の範囲 */
 export const YEAR_MIN = 1870;
@@ -60,12 +62,13 @@ export function filterPlaces<T extends Filterable>(places: T[], f: Filters): T[]
     }
     if (f.year !== null && !existedIn(p, f.year)) return false;
     if (f.q && !matchesQuery(p, f.q)) return false;
+    if (f.muni && p.municipality !== f.muni) return false;
     return true;
   });
 }
 
 export function hasActiveFilters(f: Filters): boolean {
-  return f.categories.length > 0 || f.regions.length > 0 || f.closedDecade !== null || f.year !== null || f.q !== "";
+  return f.categories.length > 0 || f.regions.length > 0 || f.closedDecade !== null || f.year !== null || f.q !== "" || f.muni !== "";
 }
 
 /** データに含まれる閉鎖年代の一覧(新しい順ではなく古い順) */
@@ -102,6 +105,7 @@ export function parseFilters(params: ParamSource): Filters {
     closedDecade: decade !== null && decade % 10 === 0 ? decade : null,
     year: year !== null && year >= YEAR_MIN && year <= YEAR_MAX ? year : null,
     q: (params.get("q") ?? "").slice(0, 100),
+    muni: (params.get("muni") ?? "").slice(0, 30),
   };
 }
 
@@ -114,6 +118,7 @@ export function filtersToQuery(f: Filters): string {
   if (f.closedDecade !== null) p.set("decade", String(f.closedDecade));
   if (f.year !== null) p.set("year", String(f.year));
   if (f.q) p.set("q", f.q);
+  if (f.muni) p.set("muni", f.muni);
   return p.toString();
 }
 
@@ -153,4 +158,26 @@ export function sortPlaces<T extends Pick<Place, "name" | "kana" | "closed">>(pl
   if (key === "closed-asc") copy.sort(byClosed(1));
   if (key === "closed-desc") copy.sort(byClosed(-1));
   return copy;
+}
+
+/* ---------- 検索の候補と市町村 ---------- */
+
+export function municipalityCounts(places: Pick<Place, "municipality">[]): Array<{ name: string; count: number }> {
+  const m = new Map<string, number>();
+  for (const p of places) m.set(p.municipality, (m.get(p.municipality) ?? 0) + 1);
+  return [...m].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ja"));
+}
+
+export type Suggestion<T> = { type: "muni"; name: string; count: number } | { type: "place"; place: T };
+
+/** 入力中に出す候補。市町村を先に、続けて名前・読み・別名・路線名で当たる場所 */
+export function suggest<T extends Filterable>(places: T[], q: string, limit = 8): Suggestion<T>[] {
+  const nq = normalizeName(q);
+  if (!nq) return [];
+  const munis = municipalityCounts(places).filter((m) => normalizeName(m.name).includes(nq));
+  const hits = places.filter((p) => matchesQuery(p, q));
+  return [
+    ...munis.map((m) => ({ type: "muni" as const, ...m })),
+    ...hits.map((place) => ({ type: "place" as const, place })),
+  ].slice(0, limit);
 }

@@ -19,6 +19,7 @@ export interface PlaceSummary {
   opened: string | null;
   closed: string | null;
   summary: string;
+  now: string;
   tags: string[];
   hasDispute: boolean;
 }
@@ -36,6 +37,7 @@ export function toSummary(p: Place): PlaceSummary {
     opened: p.opened,
     closed: p.closed,
     summary: p.summary,
+    now: nowText(p),
     tags: p.tags,
     hasDispute: p.disputes.length > 0,
   };
@@ -78,4 +80,28 @@ export function disputeValueText(field: DisputableField, value: string): string 
     return `北緯${lat} 東経${lng}`;
   }
   return value;
+}
+
+/** 今の状態の一言。nowShort がなければ currentStatus の最初の文 */
+export function nowText(p: Pick<Place, "nowShort" | "currentStatus">): string {
+  return p.nowShort ?? p.currentStatus.split("。")[0];
+}
+
+/** 詳細ページの先頭に置く要約 */
+export function leadText(p: Pick<Place, "name" | "category" | "opened" | "closed" | "nowShort" | "currentStatus">): string {
+  const c = CATEGORIES[p.category];
+  const y = (v: string | null, verb: string) => (v ? `${v.slice(0, 4)}年${verb}` : `${verb}の年は不明`);
+  return `${p.name}。${y(p.opened, c.openedVerb)}、${y(p.closed, c.closedVerb)}。現在：${nowText(p)}。`;
+}
+
+/** 出典が食い違うときの結論の1行(このサイトがどの値を表示しているか) */
+export function disputeConclusion(p: Pick<Place, "category" | "disputes">): string {
+  const c = CATEGORIES[p.category];
+  return p.disputes
+    .map((d) => {
+      const label = d.field === "opened" ? c.openedVerb : d.field === "closed" ? c.closedVerb : FIELD_LABELS[d.field];
+      const [first, ...others] = d.values.map((v) => disputeValueText(d.field, v.value));
+      return `${label}は${first}として表示(${others.join("、")}とする出典もある)`;
+    })
+    .join("。");
 }

@@ -13,9 +13,9 @@ export function PlaceRowContent({ place }: { place: PlaceSummary }) {
         <span className="place-row-name">{place.name}</span>
         <span className="place-row-meta">
           <span className="t-num">{periodShort(place)}</span>
-          <span aria-hidden="true"> ・ </span>
-          {locationText(place)}
         </span>
+        <span className="place-row-meta">{locationText(place)}</span>
+        <span className="place-row-meta">今: {place.now}</span>
         <span className="place-row-badges">
           <CategoryBadge category={place.category} />
           {place.hasDispute ? <span className="badge badge-dispute">出典により情報が異なる</span> : null}

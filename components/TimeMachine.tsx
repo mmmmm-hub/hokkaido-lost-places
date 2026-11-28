@@ -1,94 +1,105 @@
 "use client";
 
-import { History } from "lucide-react";
+import { Pause, Play } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { Filters } from "@/lib/filter";
 import styles from "./TimeMachine.module.css";
 
 /**
- * タイムマシン表示: 年を選ぶと「その年に存在していた場所」だけを出す。
- * 判定は lib/filter.ts の existedIn(開設年 ≦ 年 ≦ 閉鎖年)。
+ * 画面下に常に置く年のつまみ。「その年に存在した場所」だけを地図に残す。
+ * 判定は lib/filter.ts の existedIn。
  */
 export function TimeMachine({
   filters,
   onChange,
   min,
   max,
-  existingCount,
-  idPrefix,
+  count,
+  total,
 }: {
   filters: Filters;
   onChange: (f: Filters) => void;
   min: number;
   max: number;
-  /** その年に存在していた件数(他の絞り込みを適用したうえで) */
-  existingCount: number;
-  idPrefix: string;
+  count: number;
+  total: number;
 }) {
-  const on = filters.year !== null;
-  // つまみを動かしている間は表示だけ変え、離したときに URL を更新する(履歴が増えすぎないように)
-  const [draft, setDraft] = useState(filters.year ?? 1960);
-  useEffect(() => {
-    if (filters.year !== null) setDraft(filters.year);
-  }, [filters.year]);
+  const year = filters.year;
+  const [draft, setDraft] = useState(year ?? max);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => setDraft(year ?? max), [year, max]);
 
-  const commit = (year: number) => onChange({ ...filters, year });
-  const sliderId = `${idPrefix}-year`;
+  // 再生: 少しずつ年を進めて、場所が現れては消えるのを見られるようにする
+  useEffect(() => {
+    if (!playing) return;
+    const t = setTimeout(() => {
+      const next = Math.min((year ?? min) + 3, max);
+      onChange({ ...filters, year: next });
+      if (next >= max) setPlaying(false);
+    }, 600);
+    return () => clearTimeout(t);
+  }, [playing, year, min, max, filters, onChange]);
+
+  const commit = () => {
+    if (draft !== (year ?? max)) onChange({ ...filters, year: draft });
+  };
 
   return (
-    <section className={styles.root} aria-labelledby={`${idPrefix}-tm-title`} data-on={on}>
-      <div className={styles.head}>
-        <h2 id={`${idPrefix}-tm-title`} className={styles.title}>
-          <History size={18} aria-hidden="true" strokeWidth={1.75} />
-          タイムマシン表示
-        </h2>
-        <label className={styles.switch}>
-          <input
-            type="checkbox"
-            role="switch"
-            checked={on}
-            onChange={(e) => onChange({ ...filters, year: e.target.checked ? draft : null })}
-          />
-          <span className={styles.track} aria-hidden="true" />
-          <span className="visually-hidden">タイムマシン表示を使う</span>
-        </label>
+    <section className={styles.root} aria-label="年代で見る">
+      <p className={styles.label} aria-live="polite">
+        {year === null && draft === max ? (
+          <>
+            <strong>年を動かすと当時の地図に</strong> <span className="t-num">{count}件／全{total}件</span>
+            <span className={styles.hint}>生まれた年や、親が子どもだった年に合わせてみてください</span>
+          </>
+        ) : (
+          <>
+            <strong className={`${styles.year} t-num`}>{draft}年</strong>に存在した場所{" "}
+            <span className="t-num">
+              {count}件／全{total}件
+            </span>
+          </>
+        )}
+      </p>
+      <div className={styles.controls}>
+        <button
+          type="button"
+          className={`btn btn-secondary ${styles.play}`}
+          aria-label={playing ? "年の再生を止める" : "年を順に再生する"}
+          onClick={() => {
+            if (!playing && (year === null || year >= max)) onChange({ ...filters, year: min });
+            setPlaying((v) => !v);
+          }}
+        >
+          {playing ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}
+        </button>
+        <input
+          type="range"
+          className={styles.range}
+          min={min}
+          max={max}
+          value={draft}
+          aria-label="年"
+          onChange={(e) => {
+            setPlaying(false);
+            setDraft(Number(e.target.value));
+          }}
+          onPointerUp={commit}
+          onKeyUp={commit}
+          onBlur={commit}
+        />
+        <button
+          type="button"
+          className="btn btn-secondary"
+          disabled={year === null}
+          onClick={() => {
+            setPlaying(false);
+            onChange({ ...filters, year: null });
+          }}
+        >
+          全年代
+        </button>
       </div>
-
-      {on ? (
-        <div className={styles.body}>
-          <div className={styles.yearRow}>
-            <p className={styles.year}>
-              <output htmlFor={sliderId} className="t-num">
-                {draft}
-              </output>
-              <span>年</span>
-            </p>
-            <p className={styles.yearNote}>
-              存在していた場所 <strong className="t-num">{existingCount}</strong>件
-            </p>
-          </div>
-          <input
-            id={sliderId}
-            type="range"
-            className={styles.range}
-            min={min}
-            max={max}
-            step={1}
-            value={draft}
-            aria-label="年"
-            onChange={(e) => setDraft(Number(e.target.value))}
-            onPointerUp={() => commit(draft)}
-            onKeyUp={() => commit(draft)}
-            onBlur={() => draft !== filters.year && commit(draft)}
-          />
-          <div className={styles.scale} aria-hidden="true">
-            <span>{min}</span>
-            <span>{max}</span>
-          </div>
-        </div>
-      ) : (
-        <p className={styles.off}>年を選ぶと、その年にまだあった場所だけを表示します。</p>
-      )}
     </section>
   );
 }

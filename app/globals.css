@@ -15,9 +15,9 @@
   --c-accent: #b3401f;
   --c-accent-tint: #f8ece8;
   /* グレー */
-  --c-text: #1c1f22;
-  --c-text-sub: #4a5056;
-  --c-text-muted: #697077;
+  --c-text: #222222;
+  --c-text-sub: #444444;
+  --c-text-muted: #595959;
   --c-line: #d4d8dc;
   --c-line-strong: #aeb4ba;
   --c-surface: #ffffff;
@@ -31,18 +31,18 @@
   --s-6: 48px;
   --s-8: 64px;
 
-  --fs-xs: 12px;
+  --fs-xs: 14px;
   --fs-sm: 14px;
   --fs-md: 16px;
   --fs-lg: 18px;
   --fs-xl: 22px;
   --fs-2xl: 28px;
 
-  --lh: 1.7;
+  --lh: 1.85;
   --lh-tight: 1.4;
   --radius: 4px;
-  --header-h: 64px;
-  --control-h: 40px;
+  --header-h: 61px;
+  --control-h: 44px;
   --content-w: 1120px;
 
   color-scheme: light;
@@ -302,7 +302,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  height: 24px;
+  min-height: 28px;
   padding: 0 var(--s-1);
   border: 1px solid var(--c-line-strong);
   border-radius: 2px;
@@ -315,8 +315,7 @@ svg {
 }
 
 .badge-category {
-  color: var(--c-base);
-  border-color: var(--c-base);
+  color: var(--c-text);
 }
 
 .badge-dispute {
@@ -429,9 +428,10 @@ textarea.input {
 }
 
 .chip:has(input:checked) {
+  --mark: #ffffff;
   border-color: var(--c-base);
-  background: var(--c-base-tint);
-  color: var(--c-base-strong);
+  background: var(--c-base);
+  color: #ffffff;
   font-weight: 700;
 }
 
@@ -534,4 +534,26 @@ textarea.input {
   .skeleton {
     animation: none;
   }
+}
+
+/* 読みやすい折り返し: 1行は40字まで、文節で折り返し、1文字だけの行を作らない */
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+.prose {
+  max-width: 40em;
+}
+
+.chip:has(input:checked) span {
+  color: #ffffff;
 }

@@ -1,6 +1,6 @@
 /**
  * カテゴリの定義。
- * 画面ではカテゴリを色ではなく「ピンの形」と「線画アイコン」で見分ける(docs/decisions/0003-design-colors.md)。
+ * 画面ではカテゴリを色・図形・文字の3つで示す(docs/decisions/0003-design-colors.md)。
  * ここを変えたら docs/data-spec.md の表も同じコミットで直すこと。
  */
 export const CATEGORY_IDS = ["school", "railway", "mine", "facility", "settlement"] as const;
@@ -16,6 +16,8 @@ export interface CategoryInfo {
   /** 閉鎖のことば */
   closedVerb: string;
   shape: MarkerShape;
+  /** カテゴリの色。白地で文字にも使える濃さにする */
+  color: string;
   /** 重複とみなす距離の上限(km)。docs/decisions/0002-merge-logic.md */
   duplicateRadiusKm: number;
 }
@@ -27,6 +29,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     openedVerb: "開業",
     closedVerb: "廃止",
     shape: "circle",
+    color: "#1c5fb0",
     duplicateRadiusKm: 1,
   },
   school: {
@@ -35,6 +38,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     openedVerb: "開校",
     closedVerb: "閉校",
     shape: "square",
+    color: "#2b7a3f",
     duplicateRadiusKm: 1,
   },
   mine: {
@@ -43,6 +47,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     openedVerb: "開坑",
     closedVerb: "閉山",
     shape: "triangle",
+    color: "#3d434a",
     duplicateRadiusKm: 5,
   },
   facility: {
@@ -51,6 +56,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     openedVerb: "開設",
     closedVerb: "閉鎖",
     shape: "diamond",
+    color: "#b35400",
     duplicateRadiusKm: 2,
   },
   settlement: {
@@ -59,6 +65,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     openedVerb: "成立",
     closedVerb: "無人化",
     shape: "house",
+    color: "#7b3f9e",
     duplicateRadiusKm: 5,
   },
 };

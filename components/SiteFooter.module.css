@@ -34,9 +34,3 @@
     gap: var(--s-6);
   }
 }
-
-@media (min-width: 1024px) {
-  .onMap {
-    display: none;
-  }
-}

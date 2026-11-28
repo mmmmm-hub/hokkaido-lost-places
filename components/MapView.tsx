@@ -11,9 +11,6 @@ import type { PlaceSummary } from "@/lib/view";
 import { shapeSvgString } from "./CategoryMark";
 import styles from "./MapView.module.css";
 
-const COLOR_BASE = "#1d4b70";
-const COLOR_ACCENT = "#b3401f";
-
 /**
  * loading = 地図の枠ができるまで(全面に表示)
  * tiles   = 枠はできて、背景の地図画像を読み込み中(小さく表示。ピンはもう押せる)
@@ -31,6 +28,8 @@ export function MapView({
   className,
   interactive = true,
   initialZoom,
+  userLocation,
+  focusKey,
 }: {
   places: PlaceSummary[];
   selectedId: string | null;
@@ -39,7 +38,11 @@ export function MapView({
   interactive?: boolean;
   /** 指定すると、選んだ場所を中心にこの縮尺で開く(詳細ページの小さな地図) */
   initialZoom?: number;
+  userLocation?: { lat: number; lng: number } | null;
+  /** 値が変わると、表示中の場所(と現在地)が入る範囲に寄せる */
+  focusKey?: string;
 }) {
+  const userRef = useRef<Marker | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MlMap | null>(null);
   const markersRef = useRef<Map<string, { marker: Marker; el: HTMLButtonElement }>>(new Map());
@@ -177,8 +180,9 @@ export function MapView({
       const p = places.find((x) => x.id === id);
       if (!p) continue;
       const selected = id === selectedId;
-      const size = selected ? 26 : 18;
-      el.innerHTML = shapeSvgString(CATEGORIES[p.category].shape, size, selected ? COLOR_ACCENT : COLOR_BASE, "#ffffff");
+      // 図形の外側に2pxの余白があるので、見える大きさは18px / 24px以上
+      const size = selected ? 30 : 22;
+      el.innerHTML = shapeSvgString(CATEGORIES[p.category].shape, size, CATEGORIES[p.category].color, "#ffffff");
       el.dataset.selected = String(selected);
       el.setAttribute("aria-pressed", String(selected));
       el.style.zIndex = selected ? "2" : "1";
@@ -198,6 +202,36 @@ export function MapView({
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedId, libReady]);
+
+  // 現在地の印
+  useEffect(() => {
+    const map = mapRef.current;
+    const lib = libRef.current;
+    if (!map || !lib) return;
+    userRef.current?.remove();
+    userRef.current = null;
+    if (userLocation) {
+      const el = document.createElement("div");
+      el.className = styles.user;
+      el.setAttribute("role", "img");
+      el.setAttribute("aria-label", "現在地");
+      userRef.current = new lib.Marker({ element: el }).setLngLat([userLocation.lng, userLocation.lat]).addTo(map);
+    }
+  }, [userLocation, libReady]);
+
+  // 市町村や現在地を選んだときに、その範囲へ寄せる
+  useEffect(() => {
+    const map = mapRef.current;
+    const lib = libRef.current;
+    if (!map || !lib || focusKey === undefined) return;
+    if (focusKey === "") return;
+    const points = userLocation ? [userLocation, ...places.slice(0, 3).map((p) => p.coordinates)] : places.map((p) => p.coordinates);
+    if (!points.length) return;
+    const b = new lib.LngLatBounds();
+    for (const c of points) b.extend([c.lng, c.lat]);
+    map.fitBounds(b, { padding: 56, maxZoom: 11, duration: 600 });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [focusKey, libReady]);
 
   return (
     <div className={`${styles.wrap} ${className ?? ""}`}>

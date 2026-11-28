@@ -1,7 +1,7 @@
 import { CATEGORIES, type CategoryId, type MarkerShape } from "@/lib/categories";
 
 /**
- * カテゴリを表す図形。地図のピン・凡例・バッジで同じ形を使う(色ではなく形で見分ける)。
+ * カテゴリを表す図形。地図のピン・チップ・バッジで同じ形と色を使う。
  * 図形の定義はこの1か所だけにする。
  */
 export function shapeInner(shape: MarkerShape, size: number): string {
@@ -36,6 +36,7 @@ export function CategoryMark({ category, size = 14, className }: { category: Cat
       aria-hidden="true"
       className={className}
       fill="currentColor"
+      style={{ color: `var(--mark, ${CATEGORIES[category].color})` }}
       // 図形は固定の文字列から作るので、外からの入力は入らない
       dangerouslySetInnerHTML={{ __html: shapeInner(CATEGORIES[category].shape, size) }}
     />
@@ -44,7 +45,7 @@ export function CategoryMark({ category, size = 14, className }: { category: Cat
 
 export function CategoryBadge({ category }: { category: CategoryId }) {
   return (
-    <span className="badge badge-category">
+    <span className="badge badge-category" style={{ borderColor: CATEGORIES[category].color }}>
       <CategoryMark category={category} size={12} />
       {CATEGORIES[category].label}
     </span>

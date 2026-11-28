@@ -7,7 +7,7 @@ import styles from "./SiteHeader.module.css";
 const NAV = [
   { href: "/", label: "地図" },
   { href: "/places", label: "一覧" },
-  { href: "/about", label: "このサイトについて" },
+  { href: "/about", label: "このサイトについて", short: "概要" },
 ];
 
 /** ロゴ: 地図の上の「点線の輪郭」。消えたものの跡を表す線画 */
@@ -41,7 +41,14 @@ export function SiteHeader() {
             {NAV.map((n) => (
               <li key={n.href}>
                 <Link href={n.href} className={styles.link} aria-current={isActive(n.href) ? "page" : undefined}>
-                  {n.label}
+                  {n.short ? (
+                    <>
+                      <span className={styles.long}>{n.label}</span>
+                      <span className={styles.short}>{n.short}</span>
+                    </>
+                  ) : (
+                    n.label
+                  )}
                 </Link>
               </li>
             ))}

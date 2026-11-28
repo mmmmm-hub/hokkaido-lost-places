@@ -9,6 +9,7 @@ import {
   nearbyPlaces,
   parseFilters,
   sortPlaces,
+  suggest,
 } from "@/lib/filter";
 import { makePlace } from "./helpers";
 
@@ -67,7 +68,7 @@ describe("絞り込み", () => {
 
 describe("URL のクエリ", () => {
   it("行って戻ってきても同じ条件になる", () => {
-    const f = { categories: ["mine" as const, "railway" as const], regions: ["sorachi" as const], closedDecade: 1980, year: 1975, q: "夕張" };
+    const f = { categories: ["mine" as const, "railway" as const], regions: ["sorachi" as const], closedDecade: 1980, year: 1975, q: "夕張", muni: "" };
     const q = filtersToQuery(f);
     expect(q).toBe("cat=railway%2Cmine&region=sorachi&decade=1980&year=1975&q=%E5%A4%95%E5%BC%B5");
     expect(parseFilters(new URLSearchParams(q))).toEqual({ ...f, categories: ["railway", "mine"] });
@@ -89,5 +90,17 @@ describe("近くの場所と並べ替え", () => {
   it("閉鎖の新しい順・古い順", () => {
     expect(sortPlaces(all, "closed-desc").map((p) => p.id)).toEqual(["a-station", "b-mine", "c-school"]);
     expect(sortPlaces(all, "closed-asc").map((p) => p.id)).toEqual(["c-school", "b-mine", "a-station"]);
+  });
+});
+
+describe("検索の候補と市町村", () => {
+  it("市町村を先に、続けて場所を出す", () => {
+    const s = suggest(all, "釧路");
+    expect(s.map((x) => (x.type === "muni" ? x.name : x.place.id))).toEqual(["釧路市", "b-mine"]);
+    expect(suggest(all, "")).toEqual([]);
+  });
+
+  it("市町村で絞り込める", () => {
+    expect(filterPlaces(all, { ...EMPTY_FILTERS, muni: "釧路市" }).map((p) => p.id)).toEqual(["b-mine"]);
   });
 });

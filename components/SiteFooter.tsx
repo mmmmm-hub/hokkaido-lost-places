@@ -8,8 +8,9 @@ import styles from "./SiteFooter.module.css";
 export function SiteFooter() {
   // 地図ページ(PC)は地図を画面いっぱいに使うので、フッターを出さない
   const isMap = usePathname() === "/";
+  if (isMap) return null;
   return (
-    <footer className={`${styles.footer} ${isMap ? styles.onMap : ""}`}>
+    <footer className={styles.footer}>
       <div className="container">
         <div className={styles.grid}>
           <div className="stack-1">

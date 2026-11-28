@@ -69,6 +69,8 @@ export const placeSchema = z.object({
   closed: partialDate.nullable(),
   summary: z.string().min(1),
   currentStatus: z.string().min(1),
+  /** 今の状態を一言(カードと要約の「今は…」に使う)。currentStatus を縮めたもので、新しい事実は足さない */
+  nowShort: z.string().min(1).max(30).optional(),
   timeline: z.array(timelineEventSchema).min(1),
   sources: z.array(sourceSchema).min(1, "出典を1つ以上付けてください"),
   disputes: z.array(disputeSchema).default([]),
