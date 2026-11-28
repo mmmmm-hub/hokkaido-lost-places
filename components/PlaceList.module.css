@@ -55,3 +55,18 @@
     top: calc(65px + var(--s-3));
   }
 }
+
+.more summary {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: var(--control-h);
+  color: var(--c-base);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.more[open] summary {
+  margin-bottom: var(--s-1);
+}

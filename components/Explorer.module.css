@@ -1,11 +1,11 @@
-/* スマホ: 検索 → チップ → 年のつまみ → 地図(下端にカード) → 2つの入口 → タブ。PC: 地図の右にカードの列 */
+/* スマホ: 検索 → チップ → 地図(下端にカード) → 2つの入口 → タブ。PC: 地図の右にカードの列 */
 .explorer {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto auto minmax(320px, 1fr) auto;
-  grid-template-areas: "search" "chips" "time" "map" "entries";
+  grid-template-rows: auto auto minmax(320px, 1fr) auto;
+  grid-template-areas: "search" "chips" "map" "entries";
   height: calc(100dvh - var(--header-h) - var(--tab-h));
-  min-height: 640px;
+  min-height: 560px;
   line-height: 1.5;
 }
 
@@ -35,11 +35,6 @@
 
 .chips > * {
   flex: none;
-}
-
-.time {
-  grid-area: time;
-  min-width: 0;
 }
 
 .map {
@@ -123,10 +118,8 @@
   gap: 12px;
   min-width: 0;
   padding: var(--s-1);
-  border: 0;
-  background: transparent;
-  text-align: left;
-  cursor: pointer;
+  color: var(--c-text);
+  text-decoration: none;
 }
 
 .cardText {
@@ -153,10 +146,9 @@
 .more {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: 44px;
-  flex: none;
-  color: var(--c-text);
+  color: var(--c-base);
+  font-size: var(--fs-sm);
+  font-weight: 700;
 }
 
 .none {
@@ -207,7 +199,7 @@
   .explorer {
     grid-template-columns: minmax(0, 1fr) 380px;
     grid-template-rows: auto auto minmax(320px, 1fr) auto;
-    grid-template-areas: "search time" "chips time" "map cards" "map entries";
+    grid-template-areas: "search search" "chips chips" "map cards" "map entries";
     height: calc(100dvh - var(--header-h));
     min-height: 620px;
   }
@@ -217,10 +209,6 @@
   }
   .chips {
     padding: var(--s-1) var(--s-3) 12px;
-  }
-  .time {
-    align-self: center;
-    padding-top: var(--s-1);
   }
   .cards {
     grid-area: cards;

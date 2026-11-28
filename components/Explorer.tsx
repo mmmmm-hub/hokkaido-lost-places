@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CATEGORIES, CATEGORY_ORDER, type CategoryId } from "@/lib/categories";
-import { closedDecades, EMPTY_FILTERS, filterPlaces, filtersToQuery, municipalityCounts, parseFilters, sortPlaces, YEAR_MAX, type Filters } from "@/lib/filter";
+import { closedDecades, EMPTY_FILTERS, filterPlaces, filtersToQuery, municipalityCounts, parseFilters, sortPlaces, type Filters } from "@/lib/filter";
 import { distanceKm, formatDistance, type LatLng } from "@/lib/geo";
 import { REGIONS, REGION_IDS, type RegionId } from "@/lib/regions";
 import { yearsText, type PlaceSummary } from "@/lib/view";
@@ -14,17 +14,17 @@ import { Photo } from "./Photo";
 import { MapView } from "./MapView";
 import { SearchBox } from "./SearchBox";
 import { Sheet } from "./Sheet";
-import { TimeMachine } from "./TimeMachine";
 import styles from "./Explorer.module.css";
 
 type Panel = "muni" | "filter" | null;
 
 /** 地図トップ。上に検索とカテゴリ、中央に地図、横(スマホは下)にカード、いちばん下に年のつまみ */
-export function Explorer({ places, yearMin }: { places: PlaceSummary[]; yearMin: number }) {
+export function Explorer({ places }: { places: PlaceSummary[] }) {
   const params = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
-  const filters = useMemo(() => parseFilters(params), [params]);
+  // 年の絞り込みは画面から外したので、古い URL の year は無視する
+  const filters = useMemo(() => ({ ...parseFilters(params), year: null }), [params]);
   const selectedId = params.get("p");
   const [panel, setPanel] = useState<Panel>(null);
   const [here, setHere] = useState<LatLng | null>(null);
@@ -118,10 +118,6 @@ export function Explorer({ places, yearMin }: { places: PlaceSummary[]; yearMin:
           絞り込み{extra ? `(${extra})` : ""}
         </button>
       </div>
-      <div className={styles.time}>
-        <TimeMachine filters={filters} onChange={setFilters} min={yearMin} max={YEAR_MAX} count={visible.length} total={places.length} />
-      </div>
-
       <div className={styles.map}>
         <MapView
           places={visible}
@@ -161,17 +157,18 @@ export function Explorer({ places, yearMin }: { places: PlaceSummary[]; yearMin:
           <ul ref={cardsRef}>
             {visible.map((p) => (
               <li key={p.id} data-id={p.id} className={styles.card} data-selected={p.id === selectedId}>
-                <button type="button" className={styles.cardMain} aria-pressed={p.id === selectedId} onClick={() => select(p.id)}>
+                <Link href={`/places/${p.id}`} className={styles.cardMain}>
                   <Photo place={p} size="thumb" />
                   <span className={styles.cardText}>
                     <span className={styles.cardName}>{p.name}</span>
                     <span className={`${styles.cardMeta} t-num`}>({yearsText(p)})</span>
                     <span className={styles.cardNow}>{p.now}</span>
                     {here ? <span className={styles.cardMeta}>ここから{formatDistance(distanceKm(here, p.coordinates))}</span> : null}
+                    <span className={styles.more}>
+                      詳しく見る
+                      <ChevronRight size={16} aria-hidden="true" />
+                    </span>
                   </span>
-                </button>
-                <Link href={`/places/${p.id}`} className={styles.more} aria-label={`${p.name}を詳しく見る`}>
-                  <ChevronRight size={22} aria-hidden="true" />
                 </Link>
               </li>
             ))}

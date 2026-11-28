@@ -42,7 +42,7 @@ lib/                    ロジック(画面から独立。テストはここが�
   categories.ts         カテゴリ(名前・図形・重複とみなす距離)
   regions.ts            地域(14の振興局)
   dates.ts              部分日付(YYYY / YYYY-MM / YYYY-MM-DD)
-  filter.ts             絞り込み・タイムマシン判定・近くの場所・並べ替え
+  filter.ts             絞り込み・年の判定・近くの場所・並べ替え
   merge.ts              重複の検出と統合(両論併記)
   validate.ts           データ検査(npm run validate とテストで共用)
   extract.ts            本文抽出と LLM による構造化
@@ -149,7 +149,7 @@ npm run build      # 17件の詳細ページを含めて静的に生成される
 |---|---|
 | `lib/schema.ts` `lib/categories.ts` `lib/regions.ts` | `docs/data-spec.md` |
 | `lib/merge.ts` | `docs/decisions/0002-merge-logic.md` |
-| `lib/filter.ts` の `existedIn` | `docs/decisions/0004-time-machine.md` と `/about` のタイムマシンの説明 |
+| `lib/filter.ts` の `existedIn` | `docs/decisions/0004-time-machine.md` |
 | `lib/extract.ts` の指示文 | `PROMPT_VERSION` を上げ、`docs/decisions/0005-llm-extraction.md` に理由を書く |
 | npm scripts・ポート・ディレクトリ | このファイルと README.md |
 | 色・余白・部品 | `docs/decisions/0003-design-colors.md` |

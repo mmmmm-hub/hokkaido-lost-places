@@ -1,6 +1,6 @@
 "use client";
 
-import { Search, SearchX } from "lucide-react";
+import { Search, SearchX, SlidersHorizontal } from "lucide-react";
 import { useMemo, useState } from "react";
 import type { CategoryId } from "@/lib/categories";
 import { closedDecades, filterPlaces, hasActiveFilters, sortPlaces, type SortKey } from "@/lib/filter";
@@ -33,6 +33,8 @@ export function PlaceList({ places }: { places: PlaceSummary[] }) {
   const regionsInData = useMemo(() => [...new Set(places.map((p) => p.region))] as RegionId[], [places]);
   const decades = useMemo(() => closedDecades(places), [places]);
 
+  const active = filters.categories.length + filters.regions.length + (filters.closedDecade !== null ? 1 : 0);
+
   return (
     <div className={styles.layout}>
       <div className={styles.controls}>
@@ -62,14 +64,20 @@ export function PlaceList({ places }: { places: PlaceSummary[] }) {
             </button>
           </div>
         </form>
-        <FilterControls
-          filters={filters}
-          onChange={setFilters}
-          decades={decades}
-          counts={counts}
-          regionsInData={regionsInData}
-          idPrefix="list"
-        />
+        <details className={styles.more}>
+          <summary>
+            <SlidersHorizontal size={16} aria-hidden="true" />
+            カテゴリ・地域で絞り込む{active ? `(${active}件の条件)` : ""}
+          </summary>
+          <FilterControls
+            filters={filters}
+            onChange={setFilters}
+            decades={decades}
+            counts={counts}
+            regionsInData={regionsInData}
+            idPrefix="list"
+          />
+        </details>
       </div>
 
       <div className={styles.results}>

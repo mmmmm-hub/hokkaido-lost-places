@@ -32,18 +32,6 @@ export default function AboutPage() {
           </ul>
         </section>
 
-        <section className="section stack-2" aria-labelledby="timemachine">
-          <h2 id="timemachine" className="t-section-title">
-            タイムマシン表示のきまり
-          </h2>
-          <p>年を選ぶと、その年に存在していた場所だけを地図に出します。判定は次のとおりです。</p>
-          <ul className={styles.bullets}>
-            <li>開設した年から、閉鎖した年までを「存在していた」とします。閉鎖した年も、その年のうちはあったものとして数えます。</li>
-            <li>開設した年が分からない場所は、それより前からあったものとして扱います。</li>
-            <li>月や日までは見ていません。年だけで判定します。</li>
-          </ul>
-        </section>
-
         <section className="section stack-2" aria-labelledby="how">
           <h2 id="how" className="t-section-title">
             記録の作り方
