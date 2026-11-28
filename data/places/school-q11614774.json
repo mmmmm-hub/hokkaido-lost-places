@@ -1,0 +1,55 @@
+{
+  "id": "school-q11614774",
+  "name": "芦別市立常磐小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.54667,
+    "lng": 142.1455,
+    "precision": "approximate"
+  },
+  "opened": "1894-10-05",
+  "closed": "2014",
+  "summary": "芦別市にあった学校。1894年に開校し、2014年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1894-10-05",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2014",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "芦別市立常磐小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/芦別市立常磐小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11614774 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11614774",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

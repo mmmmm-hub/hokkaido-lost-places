@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11614869",
+  "name": "芦川駅",
+  "kana": "あしかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "豊富町",
+  "coordinates": {
+    "lat": 45.19603,
+    "lng": 141.73681,
+    "precision": "approximate"
+  },
+  "opened": "1926-09-25",
+  "closed": "2001-07-01",
+  "summary": "宗谷本線の駅。1926年に開業し、2001年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-09-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%E8%8A%A6%E5%B7%9D%E9%A7%85%E8%B7%A1.jpg",
+    "alt": "芦川駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E8%8A%A6%E5%B7%9D%E9%A7%85%E8%B7%A1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "芦川駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/芦川駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

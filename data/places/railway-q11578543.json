@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11578543",
+  "name": "留産駅",
+  "kana": "るさん",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "喜茂別町",
+  "coordinates": {
+    "lat": 42.81078,
+    "lng": 140.89153,
+    "precision": "approximate"
+  },
+  "opened": "1928-10-21",
+  "closed": "1986-11-01",
+  "summary": "胆振線の駅。1928年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1928-10-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rusan_eki.jpg",
+    "alt": "留産駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Rusan_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "留産駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/留産駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "胆振線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

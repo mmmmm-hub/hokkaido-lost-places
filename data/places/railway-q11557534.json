@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11557534",
+  "name": "浜中海水浴場駅",
+  "kana": "はまなかかいすいよくじょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.92028,
+    "lng": 141.62853,
+    "precision": "approximate"
+  },
+  "opened": "1989-07-23",
+  "closed": "1995-08-08",
+  "summary": "留萌本線の駅。1989年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1989-07-23",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-08-08",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浜中海水浴場駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浜中海水浴場駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

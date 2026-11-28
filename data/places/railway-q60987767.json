@@ -1,0 +1,50 @@
+{
+  "id": "railway-q60987767",
+  "name": "浜厚岸駅",
+  "kana": "はまあっけし",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "厚岸町",
+  "coordinates": {
+    "lat": 43.05153,
+    "lng": 144.84827,
+    "precision": "approximate"
+  },
+  "opened": "1917-12-01",
+  "closed": "1982-12-05",
+  "summary": "根室本線（貨物支線）の駅。1917年に開業し、1982年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1917-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1982-12-05",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浜厚岸駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浜厚岸駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線（貨物支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

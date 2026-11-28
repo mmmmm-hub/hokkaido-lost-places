@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11371011",
+  "name": "亀田駅",
+  "kana": "かめだ",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.78368,
+    "lng": 140.73206,
+    "precision": "approximate"
+  },
+  "opened": "1902-12-10",
+  "closed": "1911-08-29",
+  "summary": "函館本線の駅。1902年に開業し、1911年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1902-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1911-08-29",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "亀田駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/亀田駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -216,3 +216,20 @@
     border-left: 1px solid var(--c-line);
   }
 }
+
+.cardsHead {
+  display: inline-block;
+  margin: 0 0 4px var(--s-1);
+  padding: 2px var(--s-1);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.92);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+@media (min-width: 900px) {
+  .cardsHead {
+    margin: var(--s-2) var(--s-2) 0;
+    background: transparent;
+  }
+}

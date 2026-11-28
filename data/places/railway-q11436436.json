@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11436436",
+  "name": "大森駅",
+  "kana": "おおもり",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "池田町",
+  "coordinates": {
+    "lat": 43.06111,
+    "lng": 143.49111,
+    "precision": "approximate"
+  },
+  "opened": "1968-10-01",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1968年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大森駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大森駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

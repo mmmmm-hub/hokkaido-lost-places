@@ -204,3 +204,11 @@
 .foot a {
   color: inherit;
 }
+
+.auto {
+  padding: var(--s-1) 12px;
+  border-radius: 8px;
+  background: var(--c-surface-sub);
+  color: var(--c-text-muted);
+  font-size: 13px;
+}

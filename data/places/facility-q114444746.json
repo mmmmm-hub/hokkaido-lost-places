@@ -1,0 +1,56 @@
+{
+  "id": "facility-q114444746",
+  "name": "ほりかっぷ発電所",
+  "kana": "ほりかっぷはつでんしょ",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "泊村",
+  "coordinates": {
+    "lat": 43.04,
+    "lng": 140.51972,
+    "precision": "approximate"
+  },
+  "opened": "1993-11-19",
+  "closed": "2010-07",
+  "summary": "泊村にあった施設。1993年に開設し、2010年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1993-11-19",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2010-07",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ほりかっぷ発電所 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ほりかっぷ発電所",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q114444746 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q114444746",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

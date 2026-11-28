@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11401736",
+  "name": "北愛国駅",
+  "kana": "きたあいこく",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.87108,
+    "lng": 143.21722,
+    "precision": "approximate"
+  },
+  "opened": "1953-11-15",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1953年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1953-11-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/KitaAikoku_eki.jpg/960px-KitaAikoku_eki.jpg",
+    "alt": "北愛国駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:KitaAikoku_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北愛国駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北愛国駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

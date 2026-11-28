@@ -1,0 +1,56 @@
+{
+  "id": "railway-q3601192",
+  "name": "美々信号場",
+  "kana": "びび",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "千歳市",
+  "coordinates": {
+    "lat": 42.77763,
+    "lng": 141.71103,
+    "precision": "approximate"
+  },
+  "opened": "1926-08-21",
+  "closed": "2017-03-04",
+  "summary": "千歳線の信号場。1926年に開業し、2017年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-08-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2017-03-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bibi_Signal_Base.jpg/960px-Bibi_Signal_Base.jpg",
+    "alt": "美々信号場の写真",
+    "credit": "禁樹なずな / CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bibi_Signal_Base.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美々信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美々信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "千歳線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

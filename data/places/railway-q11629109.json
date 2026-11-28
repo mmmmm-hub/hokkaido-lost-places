@@ -1,0 +1,55 @@
+{
+  "id": "railway-q11629109",
+  "name": "西港駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.00025,
+    "lng": 144.34906,
+    "precision": "approximate"
+  },
+  "opened": "1977-12-01",
+  "closed": "1999-09-10",
+  "summary": "駅。1977年に開業し、1999年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1977-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1999-09-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西港駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西港駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11629109 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11629109",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

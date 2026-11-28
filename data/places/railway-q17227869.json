@@ -1,0 +1,56 @@
+{
+  "id": "railway-q17227869",
+  "name": "遠幌駅",
+  "kana": "えんほろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.00914,
+    "lng": 142.04358,
+    "precision": "approximate"
+  },
+  "opened": "1940-09-01",
+  "closed": "1987-07-22",
+  "summary": "大夕張鉄道線の駅。1940年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1940-09-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-07-22",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Enhoro_eki.jpg",
+    "alt": "遠幌駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Enhoro_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "遠幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/遠幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

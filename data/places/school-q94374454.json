@@ -1,0 +1,48 @@
+{
+  "id": "school-q94374454",
+  "name": "室蘭市立常盤小学校",
+  "kana": "むろらんしりつときわしょうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.32675,
+    "lng": 140.96314,
+    "precision": "approximate"
+  },
+  "opened": "1876-09-15",
+  "closed": "2011-03-31",
+  "summary": "室蘭市にあった学校。1876年に開校し、2011年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1876-09-15",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2011-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "室蘭市立常盤小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/室蘭市立常盤小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

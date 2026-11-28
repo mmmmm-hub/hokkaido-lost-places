@@ -1,0 +1,54 @@
+{
+  "id": "facility-q11315863",
+  "name": "タウシュベツ川橋梁",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "上士幌町",
+  "coordinates": {
+    "lat": 43.41556,
+    "lng": 143.18917,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-08-01",
+  "summary": "上士幌町にあった施設。1955年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-01",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hokkaido-%28Japanese_National_Railway_Shihoro_line%29_Taushubetsu_River_Bridge_-m.jpg/960px-Hokkaido-%28Japanese_National_Railway_Shihoro_line%29_Taushubetsu_River_Bridge_-m.jpg",
+    "alt": "タウシュベツ川橋梁の写真",
+    "credit": "上士幌町 / CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido-(Japanese_National_Railway_Shihoro_line)_Taushubetsu_River_Bridge_-m.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "タウシュベツ川橋梁 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/タウシュベツ川橋梁",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11315863 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11315863",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

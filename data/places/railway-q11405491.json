@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11405491",
+  "name": "千年町駅",
+  "kana": "ちとせまち",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.07378,
+    "lng": 142.10444,
+    "precision": "approximate"
+  },
+  "opened": "1950-11-01",
+  "closed": "1973-12-16",
+  "summary": "大夕張鉄道線の駅。1950年に開業し、1973年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1973-12-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%28%E5%8D%83%29%E5%A4%A7%E5%A4%95%E5%BC%B5.jpg",
+    "alt": "千年町駅の写真",
+    "credit": "ooyubari9201 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:(%E5%8D%83)%E5%A4%A7%E5%A4%95%E5%BC%B5.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "千年町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/千年町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

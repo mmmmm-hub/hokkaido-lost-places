@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11538057",
+  "name": "桜庭駅",
+  "kana": "さくらば",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.87456,
+    "lng": 141.73903,
+    "precision": "approximate"
+  },
+  "opened": "1963-12-01",
+  "closed": "1990-10-01",
+  "summary": "留萌本線の駅。1963年に開業し、1990年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1990-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sakuranba.jpg/960px-Sakuranba.jpg",
+    "alt": "桜庭駅の写真",
+    "credit": "Narumi（https://www.kichijoji.gr.jp/） / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Sakuranba.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "桜庭駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/桜庭駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

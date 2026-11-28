@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11060461",
+  "name": "常紋信号場",
+  "kana": "じょうもん",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.83611,
+    "lng": 143.54778,
+    "precision": "approximate"
+  },
+  "opened": "1914-10-05",
+  "closed": "2017-03-04",
+  "summary": "石北本線の信号場。1914年に開業し、2017年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-10-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2017-03-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/J%C5%8Dmon_signalbase01.JPG/960px-J%C5%8Dmon_signalbase01.JPG",
+    "alt": "常紋信号場の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:J%C5%8Dmon_signalbase01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "常紋信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/常紋信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

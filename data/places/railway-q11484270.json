@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11484270",
+  "name": "幾春別駅",
+  "kana": "いくしゅんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.26069,
+    "lng": 141.95708,
+    "precision": "approximate"
+  },
+  "opened": "1888-12-10",
+  "closed": "1987-07-13",
+  "summary": "幌内線の駅。1888年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1888-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-07-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幾春別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幾春別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "幌内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

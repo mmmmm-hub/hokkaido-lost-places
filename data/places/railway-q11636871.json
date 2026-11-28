@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11636871",
+  "name": "足寄駅",
+  "kana": "あしょろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.24431,
+    "lng": 143.54645,
+    "precision": "approximate"
+  },
+  "opened": "1910-09-22",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1910年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1910-09-22",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ashoro_michinoeki01.JPG/960px-Ashoro_michinoeki01.JPG",
+    "alt": "足寄駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ashoro_michinoeki01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "足寄駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/足寄駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

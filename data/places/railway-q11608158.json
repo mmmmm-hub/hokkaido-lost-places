@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11608158",
+  "name": "縫別駅",
+  "kana": "ぬいべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "白糠町",
+  "coordinates": {
+    "lat": 43.07611,
+    "lng": 143.9625,
+    "precision": "approximate"
+  },
+  "opened": "1964-10-07",
+  "closed": "1983-10-23",
+  "summary": "白糠線の駅。1964年に開業し、1983年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-10-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1983-10-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Shiranuka_Line_Nuibetsu_Station_aerial_photograph.jpg",
+    "alt": "縫別駅の写真",
+    "credit": "Japanese Ministry of Land, Infrastructur / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shiranuka_Line_Nuibetsu_Station_aerial_photograph.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "縫別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/縫別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "白糠線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

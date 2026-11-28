@@ -1,0 +1,61 @@
+{
+  "id": "facility-q11313124",
+  "name": "スポーツスタジアムテイーネ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.11889,
+    "lng": 141.24083,
+    "precision": "approximate"
+  },
+  "opened": "2005-09-01",
+  "closed": "2009-08-30",
+  "summary": "札幌市にあった施設。2005年に開設し、2009年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2005-09-01",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2009-08-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/P1040254-%E7%B7%A82.JPG/960px-P1040254-%E7%B7%A82.JPG",
+    "alt": "スポーツスタジアムテイーネの写真",
+    "credit": "RJD / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:P1040254-%E7%B7%A82.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "スポーツスタジアムテイーネ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/スポーツスタジアムテイーネ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11313124 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11313124",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

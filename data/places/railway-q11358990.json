@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11358990",
+  "name": "上幌加内駅",
+  "kana": "かみほろかない",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.03847,
+    "lng": 142.15042,
+    "precision": "approximate"
+  },
+  "opened": "1955-08-20",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1955年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/JR_Kami_Horokanai_sta_002.jpg",
+    "alt": "上幌加内駅の写真",
+    "credit": "キャットストレイト / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Kami_Horokanai_sta_002.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上幌加内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上幌加内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

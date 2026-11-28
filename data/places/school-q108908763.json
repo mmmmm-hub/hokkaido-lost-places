@@ -1,0 +1,47 @@
+{
+  "id": "school-q108908763",
+  "name": "比布町立中央小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "比布町",
+  "coordinates": {
+    "lat": 43.88071,
+    "lng": 142.48026,
+    "precision": "approximate"
+  },
+  "opened": "1965-04-01",
+  "closed": "2022-03-31",
+  "summary": "比布町にあった学校。1965年に開校し、2022年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965-04-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "比布町立中央小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/比布町立中央小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

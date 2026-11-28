@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11503670",
+  "name": "新生駅",
+  "kana": "しんせい",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "広尾町",
+  "coordinates": {
+    "lat": 42.33461,
+    "lng": 143.31144,
+    "precision": "approximate"
+  },
+  "opened": "1960-04-15",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1960年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-04-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Shinsei_sta_20150806.jpg/960px-Shinsei_sta_20150806.jpg",
+    "alt": "新生駅の写真",
+    "credit": "Misei sen / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shinsei_sta_20150806.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新生駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新生駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "railway-q11674386",
+  "name": "鳥伏信号場",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "豊浦町",
+  "coordinates": {
+    "lat": 42.59628,
+    "lng": 140.57525,
+    "precision": "approximate"
+  },
+  "opened": "1945-04-20",
+  "closed": "1947-12-01",
+  "summary": "室蘭本線の信号場。1945年に開業し、1947年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1945-04-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1947-12-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Muroran_Main_Line-20.6km.jpg/960px-Muroran_Main_Line-20.6km.jpg",
+    "alt": "鳥伏信号場の写真",
+    "credit": "Masami.H.M / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Muroran_Main_Line-20.6km.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鳥伏信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鳥伏信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "室蘭本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

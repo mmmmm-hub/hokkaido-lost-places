@@ -1,0 +1,50 @@
+{
+  "id": "railway-q24887582",
+  "name": "南美唄駅",
+  "kana": "みなみびばい",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.31368,
+    "lng": 141.87379,
+    "precision": "approximate"
+  },
+  "opened": "1931-12-01",
+  "closed": "1973-09-09",
+  "summary": "函館本線南美唄支線の駅。1931年に開業し、1973年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1931-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1973-09-09",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南美唄駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南美唄駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線南美唄支線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

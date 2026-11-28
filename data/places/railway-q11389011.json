@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11389011",
+  "name": "入舟町駅",
+  "kana": "いりふねちょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.97933,
+    "lng": 144.38058,
+    "precision": "approximate"
+  },
+  "opened": "1927-02-20",
+  "closed": "1966-12-01",
+  "summary": "臨港線の駅。1927年に開業し、1966年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1927-02-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1966-12-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "入舟町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/入舟町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "臨港線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

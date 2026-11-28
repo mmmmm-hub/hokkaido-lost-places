@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11416929",
+  "name": "周磨駅",
+  "kana": "しゅうまろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "中頓別町",
+  "coordinates": {
+    "lat": 44.91375,
+    "lng": 142.21028,
+    "precision": "approximate"
+  },
+  "opened": "1956-05-01",
+  "closed": "1989-05-01",
+  "summary": "天北線の駅。1956年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Shumaro_eki.jpg",
+    "alt": "周磨駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shumaro_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "周磨駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/周磨駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11087113",
+  "name": "旭通仮乗降場",
+  "kana": "あさひどおり",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.82178,
+    "lng": 144.10681,
+    "precision": "approximate"
+  },
+  "opened": "1955-08-20",
+  "closed": "1985-04-01",
+  "summary": "相生線の仮乗降場。1955年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/AsahiDori_eki.jpg",
+    "alt": "旭通仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:AsahiDori_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭通仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭通仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "相生線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

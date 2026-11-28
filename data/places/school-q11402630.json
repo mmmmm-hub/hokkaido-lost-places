@@ -1,0 +1,48 @@
+{
+  "id": "school-q11402630",
+  "name": "北海道厚岸潮見高等学校",
+  "kana": "ほっかいどうあっけししおみこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "厚岸町",
+  "coordinates": {
+    "lat": 43.06061,
+    "lng": 144.82167,
+    "precision": "approximate"
+  },
+  "opened": "1951-05-06",
+  "closed": "2011-03-31",
+  "summary": "厚岸町にあった学校。1951年に開校し、2011年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951-05-06",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2011-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道厚岸潮見高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道厚岸潮見高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

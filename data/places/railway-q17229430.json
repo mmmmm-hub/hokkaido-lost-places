@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17229430",
+  "name": "中鹿追駅",
+  "kana": "なかしかおい",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "鹿追町",
+  "coordinates": {
+    "lat": 43.09869,
+    "lng": 142.98855,
+    "precision": "approximate"
+  },
+  "opened": "1961",
+  "closed": "1968-10-01",
+  "summary": "北海道拓殖鉄道線の駅。1961年に開業し、1968年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1961",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1968-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中鹿追駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中鹿追駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

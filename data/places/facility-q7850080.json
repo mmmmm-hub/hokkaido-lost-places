@@ -1,0 +1,62 @@
+{
+  "id": "facility-q7850080",
+  "name": "北海道立産業共進会場",
+  "kana": "ほっかいどうりつさんぎょうきょうしんかいじょう",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.02742,
+    "lng": 141.4125,
+    "precision": "approximate"
+  },
+  "opened": "1972",
+  "closed": "2018",
+  "summary": "札幌市にあった施設。1972年に開設し、2018年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2018",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tsukisamu_Green_Dome.jpg",
+    "alt": "北海道立産業共進会場の写真",
+    "credit": "モンモン / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Tsukisamu_Green_Dome.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道立産業共進会場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道立産業共進会場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q7850080 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7850080",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

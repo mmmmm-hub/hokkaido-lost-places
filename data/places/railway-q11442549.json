@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11442549",
+  "name": "天寧駅",
+  "kana": "てんねい",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.99689,
+    "lng": 144.40694,
+    "precision": "approximate"
+  },
+  "opened": "1923-09-25",
+  "closed": "1984-02-01",
+  "summary": "根室本線貨物支線の駅。1923年に開業し、1984年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-09-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天寧駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天寧駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線貨物支線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "school-q85880051",
+  "name": "帯広市立大空中学校",
+  "kana": "おびひろしりつおおぞらちゅうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.87986,
+    "lng": 143.14797,
+    "precision": "approximate"
+  },
+  "opened": "1974",
+  "closed": "2022-03-31",
+  "summary": "帯広市にあった学校。1974年に開校し、2022年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "帯広市立大空中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/帯広市立大空中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

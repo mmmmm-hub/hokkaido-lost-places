@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11535621",
+  "name": "栄丘駅",
+  "kana": "さかえおか",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "雄武町",
+  "coordinates": {
+    "lat": 44.5435,
+    "lng": 143.01644,
+    "precision": "approximate"
+  },
+  "opened": "1948-07-01",
+  "closed": "1985-07-15",
+  "summary": "興浜南線の駅。1948年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-07-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sakaeoka_eki.jpg",
+    "alt": "栄丘駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Sakaeoka_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "栄丘駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/栄丘駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "興浜南線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

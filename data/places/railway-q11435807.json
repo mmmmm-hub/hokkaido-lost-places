@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11435807",
+  "name": "大曲仮乗降場",
+  "kana": "おおまがり",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.23089,
+    "lng": 142.15931,
+    "precision": "approximate"
+  },
+  "opened": "1955-08-20",
+  "closed": "1976-02-01",
+  "summary": "深名線の仮乗降場。1955年に開業し、1976年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1976-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大曲仮乗降場 (北海道幌加内町) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大曲仮乗降場_(北海道幌加内町)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

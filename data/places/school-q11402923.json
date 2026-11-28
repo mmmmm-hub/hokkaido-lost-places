@@ -1,0 +1,49 @@
+{
+  "id": "school-q11402923",
+  "name": "北海道白糠養護学校",
+  "kana": "ほっかいどうしらぬかようごがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "白糠町",
+  "coordinates": {
+    "lat": 42.94911,
+    "lng": 144.04633,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2023-03",
+  "summary": "白糠町にあった学校。2023年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2023-03",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道白糠養護学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道白糠養護学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402923 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402923",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

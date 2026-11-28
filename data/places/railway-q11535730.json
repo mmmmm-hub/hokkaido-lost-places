@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11535730",
+  "name": "栄町駅",
+  "kana": "さかえまち",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.22081,
+    "lng": 141.80006,
+    "precision": "approximate"
+  },
+  "opened": "1980-10-01",
+  "closed": "1987-07-13",
+  "summary": "幌内線の駅。1980年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-07-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mark-of-Sakaemachi-sta_monument.JPG/960px-Mark-of-Sakaemachi-sta_monument.JPG",
+    "alt": "栄町駅の写真",
+    "credit": "SelEle-MS / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mark-of-Sakaemachi-sta_monument.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "栄町駅 (北海道岩見沢市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/栄町駅_(北海道岩見沢市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "幌内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

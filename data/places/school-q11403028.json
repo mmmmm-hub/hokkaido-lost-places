@@ -1,0 +1,55 @@
+{
+  "id": "school-q11403028",
+  "name": "北海道美幌農業高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.83364,
+    "lng": 144.12669,
+    "precision": "approximate"
+  },
+  "opened": "1939",
+  "closed": "2011",
+  "summary": "美幌町にあった学校。1939年に開校し、2011年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1939",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2011",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道美幌農業高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道美幌農業高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11403028 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11403028",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

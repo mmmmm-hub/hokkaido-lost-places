@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11641061",
+  "name": "道の駅フォーレスト276大滝",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "伊達市",
+  "coordinates": {
+    "lat": 42.69806,
+    "lng": 141.13033,
+    "precision": "approximate"
+  },
+  "opened": "1996-04-16",
+  "closed": "2022-01-31",
+  "summary": "駅。1996年に開業し、2022年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1996-04-16",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2022-01-31",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Michinoeki_Forest_276_Ohtaki.jpg/960px-Michinoeki_Forest_276_Ohtaki.jpg",
+    "alt": "道の駅フォーレスト276大滝の写真",
+    "credit": "Him56 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Michinoeki_Forest_276_Ohtaki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "道の駅フォーレスト276大滝 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/道の駅フォーレスト276大滝",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11641061 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11641061",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

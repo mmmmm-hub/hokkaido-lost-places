@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11608532",
+  "name": "置戸駅",
+  "kana": "おけと",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "置戸町",
+  "coordinates": {
+    "lat": 43.67701,
+    "lng": 143.58978,
+    "precision": "approximate"
+  },
+  "opened": "1911-09-25",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1911年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1911-09-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Oketo_station.jpg/960px-Oketo_station.jpg",
+    "alt": "置戸駅の写真",
+    "credit": "Kei365 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Oketo_station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "置戸駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/置戸駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

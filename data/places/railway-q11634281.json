@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11634281",
+  "name": "豊野駅",
+  "kana": "とよの",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "興部町",
+  "coordinates": {
+    "lat": 44.45639,
+    "lng": 143.175,
+    "precision": "approximate"
+  },
+  "opened": "1947-02-11",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1947年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947-02-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Toyono_eki.jpg",
+    "alt": "豊野駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyono_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊野駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊野駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

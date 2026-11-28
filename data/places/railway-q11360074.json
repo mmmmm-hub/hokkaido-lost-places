@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11360074",
+  "name": "上茶路駅",
+  "kana": "かみちゃろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "白糠町",
+  "coordinates": {
+    "lat": 43.09861,
+    "lng": 143.90167,
+    "precision": "approximate"
+  },
+  "opened": "1964-10-07",
+  "closed": "1983-10-23",
+  "summary": "白糠線の駅。1964年に開業し、1983年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-10-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1983-10-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E4%B8%8A%E8%8C%B6%E8%B7%AF%E9%A7%85_20201102.jpg/960px-%E4%B8%8A%E8%8C%B6%E8%B7%AF%E9%A7%85_20201102.jpg",
+    "alt": "上茶路駅の写真",
+    "credit": "Misei sen / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E8%8C%B6%E8%B7%AF%E9%A7%85_20201102.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上茶路駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上茶路駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "白糠線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11563447",
+  "name": "湯ノ里駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "知内町",
+  "coordinates": {
+    "lat": 41.60197,
+    "lng": 140.32294,
+    "precision": "approximate"
+  },
+  "opened": "1938-10-21",
+  "closed": "1988-02-01",
+  "summary": "駅。1938年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1938-10-21",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1988-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Yunosato_eki.jpg",
+    "alt": "湯ノ里駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Yunosato_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "湯ノ里駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/湯ノ里駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11563447 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11563447",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

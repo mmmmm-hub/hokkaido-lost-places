@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11420826",
+  "name": "国富駅",
+  "kana": "くにとみ",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "共和町",
+  "coordinates": {
+    "lat": 42.97889,
+    "lng": 140.65369,
+    "precision": "approximate"
+  },
+  "opened": "1913-09-21",
+  "closed": "1985-07-01",
+  "summary": "岩内線の駅。1913年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-09-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "国富駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/国富駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "岩内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

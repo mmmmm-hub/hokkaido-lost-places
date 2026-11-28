@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11650453",
+  "name": "錦橋駅",
+  "kana": "にしきばし",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.97061,
+    "lng": 141.17833,
+    "precision": "approximate"
+  },
+  "opened": "1928-06-07",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1928年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1928-06-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "錦橋駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/錦橋駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

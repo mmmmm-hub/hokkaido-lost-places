@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11363246",
+  "name": "中名寄駅",
+  "kana": "なかなよろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.33106,
+    "lng": 142.51267,
+    "precision": "approximate"
+  },
+  "opened": "1947-09-21",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1947年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947-09-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/JR_Naka-Nayoro_sta_001.jpg/960px-JR_Naka-Nayoro_sta_001.jpg",
+    "alt": "中名寄駅の写真",
+    "credit": "東京特許許可局 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Naka-Nayoro_sta_001.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中名寄駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中名寄駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

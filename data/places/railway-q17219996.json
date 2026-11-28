@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17219996",
+  "name": "銚子口駅",
+  "kana": "ちょうしぐち",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "七飯町",
+  "coordinates": {
+    "lat": 42.00858,
+    "lng": 140.71717,
+    "precision": "approximate"
+  },
+  "opened": "1929-01-05",
+  "closed": "1945-06-01",
+  "summary": "大沼電鉄線の駅。1929年に開業し、1945年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-01-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1945-06-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "銚子口駅 (大沼電鉄) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/銚子口駅_(大沼電鉄)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大沼電鉄線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

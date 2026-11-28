@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7496539",
+  "name": "鹿ノ谷駅",
+  "kana": "しかのたに",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.03945,
+    "lng": 141.96448,
+    "precision": "approximate"
+  },
+  "opened": "1901-12-01",
+  "closed": "2019-04-01",
+  "summary": "石勝線（夕張支線）の駅。1901年に開業し、2019年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1901-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/JR_Sekisho-Line_Shikanotani_Station_building.jpg/960px-JR_Sekisho-Line_Shikanotani_Station_building.jpg",
+    "alt": "鹿ノ谷駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sekisho-Line_Shikanotani_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鹿ノ谷駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鹿ノ谷駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石勝線（夕張支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

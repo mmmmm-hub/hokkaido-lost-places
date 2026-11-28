@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11500052",
+  "name": "文珠駅",
+  "kana": "もんじゅ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "歌志内市",
+  "coordinates": {
+    "lat": 43.49161,
+    "lng": 141.98592,
+    "precision": "approximate"
+  },
+  "opened": "1946-11-01",
+  "closed": "1988-04-25",
+  "summary": "歌志内線の駅。1946年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1946-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-04-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Monju_eki.jpg",
+    "alt": "文珠駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Monju_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "文珠駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/文珠駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "歌志内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

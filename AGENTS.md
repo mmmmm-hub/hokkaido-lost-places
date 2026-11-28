@@ -84,6 +84,7 @@ npm ci
 | `npm run check` | lint → validate → test をまとめて実行。コミット前に必ず通す |
 | `npm run build` | 本番ビルド。data/ にエラーがあると止まる |
 | `npm start` | ビルドしたものを http://localhost:3141 で動かす |
+| `npm run harvest -- [--wikidata] [--limit N] [--dry-run]` | ウィキペディアのカテゴリ(と `--wikidata` でウィキデータ)から一括で取り込む。閉鎖日と北海道内の座標がある記事だけ。1秒に1回の間隔で取得する |
 | `npm run collect -- <URL>` | ページから登録候補を作る(要 API キー)。`--dry-run` で保存しない、`--text-file <本文.txt>` で本文を直接渡す |
 | `npm run queue -- list` | 未処理の候補の一覧。`show` / `approve` / `merge` / `reject` は scripts/queue.ts の先頭を参照 |
 
@@ -131,6 +132,13 @@ AI が返してよいのは条件(市町村・地域・カテゴリ・年代・�
 - `/admin/queue` を本番で開けるようにしない(`HLP_ENABLE_ADMIN` は手元での確認用)
 - API キーや `.env` をコミットしない
 - 依存パッケージを増やすときは、理由を PR に書く
+
+## 一括取り込みの決まり
+
+- `scripts/harvest.ts` が作る記録は `review: "auto"`。日付・路線名は記事の情報欄、市町村は座標から国土地理院の逆ジオコーダーで決める。概要は決まった形の文で、記事の文章は写さない
+- 写真は記事の代表画像のうち、Commons で自由なライセンス(CC0・PD・CC BY・CC BY-SA)のものだけ。配布元の縮小画像を直接表示する
+- Wikimedia へのアクセスは1秒に1回まで、並列にしない。429 が返ったら待つ。同時に別のスクリプトで問い合わせない
+- 人が確かめた記録は `review` を `checked` にし、概要や「その後」を書き足す
 
 ## データ追加の手順
 

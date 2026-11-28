@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11493458",
+  "name": "愛冠駅",
+  "kana": "あいかっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.29237,
+    "lng": 143.56664,
+    "precision": "approximate"
+  },
+  "opened": "1946-09-10",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1946年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1946-09-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aikappu_station01.JPG/960px-Aikappu_station01.JPG",
+    "alt": "愛冠駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Aikappu_station01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "愛冠駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/愛冠駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

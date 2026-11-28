@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10890816",
+  "name": "光進駅",
+  "kana": "こうしん",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "別海町",
+  "coordinates": {
+    "lat": 43.37583,
+    "lng": 144.73722,
+    "precision": "approximate"
+  },
+  "opened": "1962-05-01",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1962年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%E4%BB%A4%E5%92%8C2%E5%B9%B47%E6%9C%88%E7%8F%BE%E5%9C%A8%E3%81%AE%E5%85%89%E9%80%B2%E9%A7%85.jpg/960px-%E4%BB%A4%E5%92%8C2%E5%B9%B47%E6%9C%88%E7%8F%BE%E5%9C%A8%E3%81%AE%E5%85%89%E9%80%B2%E9%A7%85.jpg",
+    "alt": "光進駅の写真",
+    "credit": "Hideaki2270 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%A4%E5%92%8C2%E5%B9%B47%E6%9C%88%E7%8F%BE%E5%9C%A8%E3%81%AE%E5%85%89%E9%80%B2%E9%A7%85.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "光進駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/光進駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q6960094",
+  "name": "中須田駅",
+  "kana": "なかすだ",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "上ノ国町",
+  "coordinates": {
+    "lat": 41.78705,
+    "lng": 140.14932,
+    "precision": "approximate"
+  },
+  "opened": "1948",
+  "closed": "2014-05-12",
+  "summary": "江差線の駅。1948年に開業し、2014年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-05-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Nakasuda_stn.jpg",
+    "alt": "中須田駅の写真",
+    "credit": "Bakkai / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nakasuda_stn.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中須田駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中須田駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "江差線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

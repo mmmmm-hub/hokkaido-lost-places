@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11669696",
+  "name": "高島駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "池田町",
+  "coordinates": {
+    "lat": 43.02316,
+    "lng": 143.45932,
+    "precision": "approximate"
+  },
+  "opened": "1910-09-22",
+  "closed": "2006-04-21",
+  "summary": "駅。1910年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1910-09-22",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Takashima.sta.2005.9.8.JPG/960px-Takashima.sta.2005.9.8.JPG",
+    "alt": "高島駅の写真",
+    "credit": "singai / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Takashima.sta.2005.9.8.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "高島駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/高島駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11669696 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11669696",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

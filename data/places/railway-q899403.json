@@ -1,0 +1,64 @@
+{
+  "id": "railway-q899403",
+  "name": "古瀬信号場",
+  "kana": "ふるせ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "白糠町",
+  "coordinates": {
+    "lat": 42.94785,
+    "lng": 144.00855,
+    "precision": "approximate"
+  },
+  "opened": "1954-07-01",
+  "closed": "2020-03-14",
+  "summary": "根室本線の信号場。1954年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1954-07-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2020-03-14",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/JR_Nemuro-Main-Line_Furuse_Station_Platform_1_Gateway.jpg/960px-JR_Nemuro-Main-Line_Furuse_Station_Platform_1_Gateway.jpg",
+    "alt": "古瀬信号場の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Nemuro-Main-Line_Furuse_Station_Platform_1_Gateway.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "古瀬信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/古瀬信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q899403 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q899403",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

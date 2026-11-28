@@ -1,0 +1,56 @@
+{
+  "id": "railway-q17226382",
+  "name": "狩勝信号場",
+  "kana": "かりかち",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "南富良野町",
+  "coordinates": {
+    "lat": 43.13836,
+    "lng": 142.75478,
+    "precision": "approximate"
+  },
+  "opened": "1907-09-08",
+  "closed": "1966-10-01",
+  "summary": "根室本線の信号場。1907年に開業し、1966年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1907-09-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1966-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Karikachi_shingojo_ato.jpg/960px-Karikachi_shingojo_ato.jpg",
+    "alt": "狩勝信号場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Karikachi_shingojo_ato.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "狩勝信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/狩勝信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

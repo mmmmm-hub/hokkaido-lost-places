@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11665825",
+  "name": "飛行場前駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "猿払村",
+  "coordinates": {
+    "lat": 45.19061,
+    "lng": 142.25567,
+    "precision": "approximate"
+  },
+  "opened": "1955-12-02",
+  "closed": "1989-05-01",
+  "summary": "駅。1955年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-12-02",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/JNR_HIKOUJOUMAE_st.JPG/960px-JNR_HIKOUJOUMAE_st.JPG",
+    "alt": "飛行場前駅の写真",
+    "credit": "100yen / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JNR_HIKOUJOUMAE_st.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "飛行場前駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/飛行場前駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11665825 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11665825",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "school-q11402608",
+  "name": "北海道北見仁頃高等学校",
+  "kana": "ほっかいどうきたみにころこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.89903,
+    "lng": 143.89819,
+    "precision": "approximate"
+  },
+  "opened": "1952-06-01",
+  "closed": "2011-03-31",
+  "summary": "北見市にあった学校。1952年に開校し、2011年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952-06-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2011-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kitami-Nikoro_Highschool.jpg/960px-Kitami-Nikoro_Highschool.jpg",
+    "alt": "北海道北見仁頃高等学校の写真",
+    "credit": "Yauchi / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitami-Nikoro_Highschool.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道北見仁頃高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道北見仁頃高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "railway-q6080238",
+  "name": "石狩沼田駅",
+  "kana": "いしかりぬまた",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "沼田町",
+  "coordinates": {
+    "lat": 43.81005,
+    "lng": 141.93423,
+    "precision": "approximate"
+  },
+  "opened": "1910-11-23",
+  "closed": "2026-04-01",
+  "summary": "駅。1910年に開業し、2026年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1910-11-23",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/IshikariNumataStn_JRH_20230802.jpg/960px-IshikariNumataStn_JRH_20230802.jpg",
+    "alt": "石狩沼田駅の写真",
+    "credit": "Olegushka / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:IshikariNumataStn_JRH_20230802.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "石狩沼田駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/石狩沼田駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

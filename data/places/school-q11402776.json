@@ -1,0 +1,61 @@
+{
+  "id": "school-q11402776",
+  "name": "北海道新得高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "新得町",
+  "coordinates": {
+    "lat": 43.07264,
+    "lng": 142.83228,
+    "precision": "approximate"
+  },
+  "opened": "1948",
+  "closed": "2019-03-31",
+  "summary": "新得町にあった学校。1948年に開校し、2019年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2019-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Hokkaido_Shintoku_High_School.jpg/960px-Hokkaido_Shintoku_High_School.jpg",
+    "alt": "北海道新得高等学校の写真",
+    "credit": "Yasu / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Shintoku_High_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道新得高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道新得高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402776 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402776",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

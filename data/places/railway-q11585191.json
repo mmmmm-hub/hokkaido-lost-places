@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11585191",
+  "name": "石切山駅",
+  "kana": "いしきりやま",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.96889,
+    "lng": 141.33539,
+    "precision": "approximate"
+  },
+  "opened": "1918-10-18",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1918年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1918-10-18",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ishiyama_Promotion_Hall.JPG/960px-Ishiyama_Promotion_Hall.JPG",
+    "alt": "石切山駅の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ishiyama_Promotion_Hall.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "石切山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/石切山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "school-q21654598",
+  "name": "北海道羽幌太陽高等学校",
+  "kana": "ほっかいどうはぼろたいようこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "羽幌町",
+  "coordinates": {
+    "lat": 44.36644,
+    "lng": 141.84539,
+    "precision": "approximate"
+  },
+  "opened": "1951-04-10",
+  "closed": "1971-03-31",
+  "summary": "羽幌町にあった学校。1951年に開校し、1971年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951-04-10",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道羽幌太陽高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道羽幌太陽高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

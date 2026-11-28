@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11407456",
+  "name": "南京極駅",
+  "kana": "みなみきょうごく",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "京極町",
+  "coordinates": {
+    "lat": 42.82972,
+    "lng": 140.89381,
+    "precision": "approximate"
+  },
+  "opened": "1928-10-21",
+  "closed": "1986-11-01",
+  "summary": "胆振線の駅。1928年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1928-10-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/MinamiKyogoku_eki.jpg",
+    "alt": "南京極駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:MinamiKyogoku_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南京極駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南京極駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "胆振線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

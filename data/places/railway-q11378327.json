@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11378327",
+  "name": "以久科駅",
+  "kana": "いくしな",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "斜里町",
+  "coordinates": {
+    "lat": 43.88519,
+    "lng": 144.70606,
+    "precision": "approximate"
+  },
+  "opened": "1957-11-10",
+  "closed": "1970-12-01",
+  "summary": "根北線の駅。1957年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-12-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "以久科駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/以久科駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

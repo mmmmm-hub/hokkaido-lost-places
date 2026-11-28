@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11480787",
+  "name": "布川駅",
+  "kana": "ぬのかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "津別町",
+  "coordinates": {
+    "lat": 43.58392,
+    "lng": 143.97519,
+    "precision": "approximate"
+  },
+  "opened": "1947-09-20",
+  "closed": "1985-04-01",
+  "summary": "相生線の駅。1947年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947-09-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nunokawa_eki.jpg",
+    "alt": "布川駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Nunokawa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "布川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/布川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "相生線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11401512",
+  "name": "北岡駅",
+  "kana": "きたおか",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "京極町",
+  "coordinates": {
+    "lat": 42.87922,
+    "lng": 140.85006,
+    "precision": "approximate"
+  },
+  "opened": "1960-10-01",
+  "closed": "1986-11-01",
+  "summary": "胆振線の駅。1960年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kitaoka.JPG/960px-Kitaoka.JPG",
+    "alt": "北岡駅の写真",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitaoka.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北岡駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北岡駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "胆振線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

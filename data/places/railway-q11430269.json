@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11430269",
+  "name": "夕製前駅",
+  "kana": "ゆうせいまえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.02322,
+    "lng": 141.976,
+    "precision": "approximate"
+  },
+  "opened": "1962-09-01",
+  "closed": "1971-11-15",
+  "summary": "夕張鉄道線の駅。1962年に開業し、1971年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-09-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-11-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "夕製前駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/夕製前駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

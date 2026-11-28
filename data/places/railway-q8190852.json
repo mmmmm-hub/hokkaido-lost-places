@@ -1,0 +1,61 @@
+{
+  "id": "railway-q8190852",
+  "name": "東町駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "浦河町",
+  "coordinates": {
+    "lat": 42.15664,
+    "lng": 142.78871,
+    "precision": "approximate"
+  },
+  "opened": "1977-09-01",
+  "closed": "2021-04-01",
+  "summary": "駅。1977年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1977-09-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Higashicho_Station%2C_Hidaka_Main_Line.jpg",
+    "alt": "東町駅の写真",
+    "credit": "ja:user:Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Higashicho_Station,_Hidaka_Main_Line.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q8190852 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8190852",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

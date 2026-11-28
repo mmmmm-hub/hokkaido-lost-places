@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11609166",
+  "name": "美流渡駅",
+  "kana": "みると",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.16289,
+    "lng": 141.91419,
+    "precision": "approximate"
+  },
+  "opened": "1914-11-11",
+  "closed": "1985-04-01",
+  "summary": "万字線の駅。1914年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-11-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Miruto_Station_monument.JPG/960px-Miruto_Station_monument.JPG",
+    "alt": "美流渡駅の写真",
+    "credit": "Route275 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Miruto_Station_monument.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美流渡駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美流渡駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "万字線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

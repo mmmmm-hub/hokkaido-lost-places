@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17228187",
+  "name": "我路駅",
+  "kana": "がろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.32447,
+    "lng": 141.94414,
+    "precision": "approximate"
+  },
+  "opened": "1914-11-05",
+  "closed": "1972-06-01",
+  "summary": "美唄鉄道線の駅。1914年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-06-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "我路駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/我路駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "美唄鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

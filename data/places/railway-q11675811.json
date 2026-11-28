@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11675811",
+  "name": "鶉駅",
+  "kana": "うずら",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "上砂川町",
+  "coordinates": {
+    "lat": 43.4825,
+    "lng": 141.96239,
+    "precision": "approximate"
+  },
+  "opened": "1948-12-01",
+  "closed": "1994-05-16",
+  "summary": "函館本線（上砂川支線）の駅。1948年に開業し、1994年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1994-05-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Uzura_sta_20190907.jpg/960px-Uzura_sta_20190907.jpg",
+    "alt": "鶉駅の写真",
+    "credit": "Misei sen / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Uzura_sta_20190907.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鶉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鶉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線（上砂川支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

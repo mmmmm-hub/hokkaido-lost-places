@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11633958",
+  "name": "豊滝停留所",
+  "kana": "とよたき",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.95725,
+    "lng": 141.24092,
+    "precision": "approximate"
+  },
+  "opened": "1948-01-11",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1948年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-01-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊滝停留所 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊滝停留所",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

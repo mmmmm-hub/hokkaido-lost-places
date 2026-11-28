@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11628844",
+  "name": "西歌駅",
+  "kana": "にしうた",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "歌志内市",
+  "coordinates": {
+    "lat": 43.49975,
+    "lng": 141.99772,
+    "precision": "approximate"
+  },
+  "opened": "1961-02-10",
+  "closed": "1988-04-25",
+  "summary": "歌志内線の駅。1961年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1961-02-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-04-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/NishiUta_eki.jpg/960px-NishiUta_eki.jpg",
+    "alt": "西歌駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:NishiUta_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西歌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西歌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "歌志内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

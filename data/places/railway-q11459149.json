@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11459149",
+  "name": "小利別駅",
+  "kana": "しょうとしべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "陸別町",
+  "coordinates": {
+    "lat": 43.58817,
+    "lng": 143.67947,
+    "precision": "approximate"
+  },
+  "opened": "1911-09-25",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1911年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1911-09-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sho-Toshibetsu_sta_Hokkaido%2CJAPAN.jpg/960px-Sho-Toshibetsu_sta_Hokkaido%2CJAPAN.jpg",
+    "alt": "小利別駅の写真",
+    "credit": "ja:User:Si-take. / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sho-Toshibetsu_sta_Hokkaido,JAPAN.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小利別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小利別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

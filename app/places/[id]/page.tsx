@@ -69,6 +69,10 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
 
         <Photo place={toSummary(place)} size="large" />
 
+        {place.review === "auto" ? (
+          <p className={styles.auto}>ウィキペディアの記事から自動で取り込んだ記録です。人による確認はまだです。</p>
+        ) : null}
+
         <section className="stack-1" aria-labelledby="summary-title">
           <h2 id="summary-title" className="section-heading">
             概要
@@ -137,12 +141,14 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           </ol>
         </section>
 
+        {place.review === "auto" ? null : (
         <section className="stack-1" aria-labelledby="now-title">
           <h2 id="now-title" className="section-heading">
             その後
           </h2>
           <p className="prose">{place.currentStatus}</p>
         </section>
+        )}
 
         <section aria-labelledby="sources-title">
           <h2 id="sources-title" className="section-heading">

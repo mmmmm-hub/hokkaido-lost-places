@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11597044",
+  "name": "穂別駅",
+  "kana": "ほべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.76013,
+    "lng": 142.13533,
+    "precision": "approximate"
+  },
+  "opened": "1923-11-11",
+  "closed": "1986-11-01",
+  "summary": "富内線の駅。1923年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-11-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hobetsu_eki.jpg/960px-Hobetsu_eki.jpg",
+    "alt": "穂別駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Hobetsu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "穂別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/穂別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

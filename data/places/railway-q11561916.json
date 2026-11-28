@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11561916",
+  "name": "渡島大沢駅",
+  "kana": "おしまおおさわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "松前町",
+  "coordinates": {
+    "lat": 41.42264,
+    "lng": 140.16086,
+    "precision": "approximate"
+  },
+  "opened": "1946-12-15",
+  "closed": "1988-02-01",
+  "summary": "松前線の駅。1946年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1946-12-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/OshimaOsawa_eki.jpg",
+    "alt": "渡島大沢駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:OshimaOsawa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "渡島大沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/渡島大沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "松前線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11385550",
+  "name": "依田駅",
+  "kana": "よだ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "幕別町",
+  "coordinates": {
+    "lat": 42.89333,
+    "lng": 143.22694,
+    "precision": "approximate"
+  },
+  "opened": "1957-12-25",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1957年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Yoda_%28Hokkaido%29_eki.jpg/960px-Yoda_%28Hokkaido%29_eki.jpg",
+    "alt": "依田駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Yoda_(Hokkaido)_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "依田駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/依田駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

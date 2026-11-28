@@ -1,0 +1,55 @@
+{
+  "id": "school-q11445675",
+  "name": "奥尻町立青苗中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "奥尻町",
+  "coordinates": {
+    "lat": 42.06603,
+    "lng": 139.4505,
+    "precision": "approximate"
+  },
+  "opened": "1947",
+  "closed": "2017",
+  "summary": "奥尻町にあった学校。1947年に開校し、2017年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2017",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "奥尻町立青苗中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/奥尻町立青苗中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11445675 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11445675",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

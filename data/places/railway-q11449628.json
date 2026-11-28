@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11449628",
+  "name": "宇遠内駅",
+  "kana": "うえんない",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.39269,
+    "lng": 141.70583,
+    "precision": "approximate"
+  },
+  "opened": "1955-12-02",
+  "closed": "1989-05-01",
+  "summary": "天北線の駅。1955年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-12-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Uennaistn.jpg/960px-Uennaistn.jpg",
+    "alt": "宇遠内駅の写真",
+    "credit": "Olegushka / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Uennaistn.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "宇遠内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/宇遠内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

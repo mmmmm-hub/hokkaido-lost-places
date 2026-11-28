@@ -1,0 +1,55 @@
+{
+  "id": "railway-q11627172",
+  "name": "西二線仮乗降場",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "斜里町",
+  "coordinates": {
+    "lat": 43.87903,
+    "lng": 144.71722,
+    "precision": "approximate"
+  },
+  "opened": "1958",
+  "closed": "1970-12-01",
+  "summary": "仮乗降場。1958年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1970-12-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西二線仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西二線仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11627172 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11627172",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

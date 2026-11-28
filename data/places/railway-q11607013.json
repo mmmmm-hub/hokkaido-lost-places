@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11607013",
+  "name": "継立駅",
+  "kana": "つぎたて",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "栗山町",
+  "coordinates": {
+    "lat": 43.02072,
+    "lng": 141.85944,
+    "precision": "approximate"
+  },
+  "opened": "1926-10-14",
+  "closed": "1975-04-01",
+  "summary": "夕張鉄道線の駅。1926年に開業し、1975年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-10-14",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1975-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Thugitate.JPG/960px-Thugitate.JPG",
+    "alt": "継立駅の写真",
+    "credit": "Ooyubari9201 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Thugitate.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "継立駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/継立駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

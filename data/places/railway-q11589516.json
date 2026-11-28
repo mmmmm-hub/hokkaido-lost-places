@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11589516",
+  "name": "神居古潭駅",
+  "kana": "かむいこたん",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.73283,
+    "lng": 142.20222,
+    "precision": "approximate"
+  },
+  "opened": "1901-12-05",
+  "closed": "1969-10-01",
+  "summary": "函館本線の駅。1901年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1901-12-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/JNR_Kamuikotan_st.JPG/960px-JNR_Kamuikotan_st.JPG",
+    "alt": "神居古潭駅の写真",
+    "credit": "100yen 08:17, 6 October 2007 (UTC) / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JNR_Kamuikotan_st.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "神居古潭駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/神居古潭駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

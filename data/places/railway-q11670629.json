@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11670629",
+  "name": "高根信号場",
+  "kana": "たかね",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.53056,
+    "lng": 142.165,
+    "precision": "approximate"
+  },
+  "opened": "1962-09-30",
+  "closed": "1982-10-26",
+  "summary": "根室本線の信号場。1962年に開業し、1982年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-09-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1982-10-26",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Takane_shingojo.jpg",
+    "alt": "高根信号場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Takane_shingojo.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "高根信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/高根信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7813743",
+  "name": "徳満駅",
+  "kana": "とくみつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "豊富町",
+  "coordinates": {
+    "lat": 45.14583,
+    "lng": 141.75103,
+    "precision": "approximate"
+  },
+  "opened": "1926-09-25",
+  "closed": "2021-03-13",
+  "summary": "宗谷本線の駅。1926年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-09-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/JR_Soya-Main-Line_Tokumitsu_Station_building.jpg/960px-JR_Soya-Main-Line_Tokumitsu_Station_building.jpg",
+    "alt": "徳満駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Soya-Main-Line_Tokumitsu_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "徳満駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/徳満駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

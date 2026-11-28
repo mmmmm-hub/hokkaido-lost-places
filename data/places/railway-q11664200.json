@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11664200",
+  "name": "音更駅",
+  "kana": "おとふけ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "音更町",
+  "coordinates": {
+    "lat": 42.99819,
+    "lng": 143.20028,
+    "precision": "approximate"
+  },
+  "opened": "1925-12-10",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1925年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/DSCF0735-1-.jpg/960px-DSCF0735-1-.jpg",
+    "alt": "音更駅の写真",
+    "credit": "光朝 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSCF0735-1-.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "音更駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/音更駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "facility-q11493460",
+  "name": "愛別飛行場",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "愛別町",
+  "coordinates": {
+    "lat": 43.88222,
+    "lng": 142.60944,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2013-12-31",
+  "summary": "愛別町にあった施設。2013年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2013-12-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Aibetsu_airfield_control_tower.jpg/960px-Aibetsu_airfield_control_tower.jpg",
+    "alt": "愛別飛行場の写真",
+    "credit": "ブルーノ・プラス / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aibetsu_airfield_control_tower.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "愛別飛行場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/愛別飛行場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11493460 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11493460",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

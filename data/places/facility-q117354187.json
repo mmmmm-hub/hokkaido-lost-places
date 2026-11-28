@@ -1,0 +1,62 @@
+{
+  "id": "facility-q117354187",
+  "name": "花園高架下商店街",
+  "kana": "はなぞのこうかしたしょうてんがい",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19328,
+    "lng": 140.99803,
+    "precision": "approximate"
+  },
+  "opened": "1965",
+  "closed": "2023-03-31",
+  "summary": "小樽市にあった施設。1965年に開設し、2023年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2023-03-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hanazono_Under-viaducts_Shopping_Street.jpg/960px-Hanazono_Under-viaducts_Shopping_Street.jpg",
+    "alt": "花園高架下商店街の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hanazono_Under-viaducts_Shopping_Street.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "花園高架下商店街 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/花園高架下商店街",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q117354187 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q117354187",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11627290",
+  "name": "西前田駅",
+  "kana": "にしまえだ",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "共和町",
+  "coordinates": {
+    "lat": 43.00006,
+    "lng": 140.54258,
+    "precision": "approximate"
+  },
+  "opened": "1963-10-01",
+  "closed": "1985-07-01",
+  "summary": "岩内線の駅。1963年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西前田駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西前田駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "岩内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

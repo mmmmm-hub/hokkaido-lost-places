@@ -1,0 +1,48 @@
+{
+  "id": "railway-q11528103",
+  "name": "東留萠信号場",
+  "kana": "ひがしるもい",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.93978,
+    "lng": 141.66664,
+    "precision": "approximate"
+  },
+  "opened": "1927-10-25",
+  "closed": "1941-12-09",
+  "summary": "信号場。1927年に開業し、1941年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1927-10-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1941-12-09",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東留萠信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東留萠信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

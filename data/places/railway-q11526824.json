@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11526824",
+  "name": "東幌糠駅",
+  "kana": "ひがしほろぬか",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.85311,
+    "lng": 141.78097,
+    "precision": "approximate"
+  },
+  "opened": "1963-12-01",
+  "closed": "2006-03-18",
+  "summary": "■留萌本線の駅。1963年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-03-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E6%9D%B1%E5%B9%8C%E7%B3%A0%E9%A7%85%E5%85%A8%E4%BD%93.jpg",
+    "alt": "東幌糠駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%B9%8C%E7%B3%A0%E9%A7%85%E5%85%A8%E4%BD%93.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東幌糠駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東幌糠駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "■留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

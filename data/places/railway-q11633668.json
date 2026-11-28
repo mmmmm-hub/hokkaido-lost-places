@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11633668",
+  "name": "豊幌仮乗降場",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.77406,
+    "lng": 144.0755,
+    "precision": "approximate"
+  },
+  "opened": "1955-08-20",
+  "closed": "1985-04-01",
+  "summary": "仮乗降場。1955年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Toyohoro_%28Aioi%29_eki.jpg",
+    "alt": "豊幌仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyohoro_(Aioi)_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊幌仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊幌仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11633668 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11633668",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "facility-q11428808",
+  "name": "塩狩温泉ユースホステル",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "和寒町",
+  "coordinates": {
+    "lat": 43.97097,
+    "lng": 142.45417,
+    "precision": "approximate"
+  },
+  "opened": "1974",
+  "closed": "2015",
+  "summary": "和寒町にあった施設。1974年に開設し、2015年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2015",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Shiokari-onsen_YH%2C_Youth_Hostel%2C_Japan.jpg/960px-Shiokari-onsen_YH%2C_Youth_Hostel%2C_Japan.jpg",
+    "alt": "塩狩温泉ユースホステルの写真",
+    "credit": "tail_furry / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shiokari-onsen_YH,_Youth_Hostel,_Japan.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "塩狩温泉ユースホステル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/塩狩温泉ユースホステル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11428808 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11428808",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

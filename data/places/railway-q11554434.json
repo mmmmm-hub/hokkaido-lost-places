@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11554434",
+  "name": "沼ノ沢駅",
+  "kana": "ぬまのさわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 42.9576,
+    "lng": 142.03086,
+    "precision": "approximate"
+  },
+  "opened": "1905-11-15",
+  "closed": "2019-04-01",
+  "summary": "石勝線（夕張支線）の駅。1905年に開業し、2019年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1905-11-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/JR_Sekisho-Line_Numanosawa_Station_building.jpg/960px-JR_Sekisho-Line_Numanosawa_Station_building.jpg",
+    "alt": "沼ノ沢駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sekisho-Line_Numanosawa_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "沼ノ沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/沼ノ沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石勝線（夕張支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

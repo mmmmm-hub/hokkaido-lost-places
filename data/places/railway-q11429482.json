@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11429482",
+  "name": "士幌駅",
+  "kana": "しほろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.16203,
+    "lng": 143.24772,
+    "precision": "approximate"
+  },
+  "opened": "1925-12-10",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1925年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Shihoro_station_building_2008.jpg/960px-Shihoro_station_building_2008.jpg",
+    "alt": "士幌駅の写真",
+    "credit": "光朝 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shihoro_station_building_2008.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "士幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/士幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

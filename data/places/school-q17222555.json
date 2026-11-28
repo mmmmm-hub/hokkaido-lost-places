@@ -1,0 +1,53 @@
+{
+  "id": "school-q17222555",
+  "name": "駒澤大学附属岩見沢高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.18247,
+    "lng": 141.7715,
+    "precision": "approximate"
+  },
+  "opened": "1964-01-28",
+  "closed": "2014-03-31",
+  "summary": "岩見沢市にあった学校。1964年に開校し、2014年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-01-28",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Komazawa-univ-Iwamizawa-high-school.JPG/960px-Komazawa-univ-Iwamizawa-high-school.JPG",
+    "alt": "駒澤大学附属岩見沢高等学校の写真",
+    "credit": "ja:利用者:Dddeco / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Komazawa-univ-Iwamizawa-high-school.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "駒澤大学附属岩見沢高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/駒澤大学附属岩見沢高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

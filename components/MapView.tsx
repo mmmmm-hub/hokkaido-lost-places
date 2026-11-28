@@ -5,27 +5,35 @@ import type { Map as MlMap, Marker } from "maplibre-gl";
 import { LoaderCircle, TriangleAlert } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { CATEGORIES } from "@/lib/categories";
 import { HOKKAIDO_VIEW, MAP_TILES } from "@/lib/site";
 import type { PlaceSummary } from "@/lib/view";
 import styles from "./MapView.module.css";
+
+/** オレンジのしずく型のピン(地図に画像として登録する。2倍の大きさで描いて高精細にする) */
+function pinSvg(selected: boolean): string {
+  const w = (selected ? 36 : 26) * 2;
+  const h = Math.round((w * 4) / 3);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 24 32"><path d="M12 1C5.9 1 1 5.9 1 12c0 8 11 19 11 19s11-11 11-19C23 5.9 18.1 1 12 1z" fill="${selected ? "#c94f00" : "#ee6c0a"}" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="#fff"/></svg>`;
+}
+
+function loadImage(svg: string): Promise<HTMLImageElement> {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = reject;
+    img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+  });
+}
 
 /**
  * loading = 地図の枠ができるまで(全面に表示)
  * tiles   = 枠はできて、背景の地図画像を読み込み中(小さく表示。ピンはもう押せる)
  */
-/** オレンジのしずく型のピン */
-function pinSvg(selected: boolean): string {
-  const w = selected ? 36 : 26;
-  const h = Math.round((w * 4) / 3);
-  return `<svg width="${w}" height="${h}" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1C5.9 1 1 5.9 1 12c0 8 11 19 11 19s11-11 11-19C23 5.9 18.1 1 12 1z" fill="${selected ? "#c94f00" : "#ee6c0a"}" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="#fff"/></svg>`;
-}
-
 type Status = "loading" | "tiles" | "ready" | "error";
 
 /**
- * 地図。ピンは HTML 要素(ボタン)で置くので、キーボードと読み上げでも選べる。
- * 同じ位置に複数の場所があるときは、少しずらして並べる。
+ * 地図。件数が多くても重くならないよう、ピンは地図の描画(GeoJSON のレイヤー)に任せ、
+ * 近い場所は件数入りの丸にまとめる。キーボードと読み上げでは、地図の横のカードの列から選ぶ。
  */
 export function MapView({
   places,
@@ -36,6 +44,7 @@ export function MapView({
   initialZoom,
   userLocation,
   focusKey,
+  onViewChange,
 }: {
   places: PlaceSummary[];
   selectedId: string | null;
@@ -47,11 +56,16 @@ export function MapView({
   userLocation?: { lat: number; lng: number } | null;
   /** 値が変わると、表示中の場所(と現在地)が入る範囲に寄せる */
   focusKey?: string;
+  /** 地図を動かし終えたときに、映っている範囲 [西, 南, 東, 北] を知らせる */
+  onViewChange?: (bounds: [number, number, number, number]) => void;
 }) {
   const userRef = useRef<Marker | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MlMap | null>(null);
-  const markersRef = useRef<Map<string, { marker: Marker; el: HTMLButtonElement }>>(new Map());
+  const clusterMarkers = useRef<Map<number, Marker>>(new Map());
+  const [styleReady, setStyleReady] = useState(false);
+  const onViewRef = useRef(onViewChange);
+  onViewRef.current = onViewChange;
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const [status, setStatus] = useState<Status>("loading");
@@ -110,17 +124,101 @@ export function MapView({
         });
         map.touchZoomRotate.disableRotation();
         if (interactive) map.addControl(new lib.NavigationControl({ showCompass: false }), "top-right");
-        map.once("style.load", () => {
+        map.once("style.load", async () => {
           if (timer) clearTimeout(timer);
           setStatus((s) => (s === "loading" ? "tiles" : s));
+          const [pin, pinSel] = await Promise.all([loadImage(pinSvg(false)), loadImage(pinSvg(true))]);
+          map.addImage("pin", pin, { pixelRatio: 2 });
+          map.addImage("pin-selected", pinSel, { pixelRatio: 2 });
+          map.addSource("places", {
+            type: "geojson",
+            data: { type: "FeatureCollection", features: [] },
+            cluster: true,
+            clusterRadius: 44,
+            clusterMaxZoom: 11,
+          });
+          map.addLayer({
+            id: "clusters",
+            type: "circle",
+            source: "places",
+            filter: ["has", "point_count"],
+            paint: {
+              "circle-color": "#ee6c0a",
+              "circle-radius": ["step", ["get", "point_count"], 16, 10, 20, 50, 25],
+              "circle-stroke-width": 3,
+              "circle-stroke-color": "#ffffff",
+            },
+          });
+          map.addLayer({
+            id: "pins",
+            type: "symbol",
+            source: "places",
+            filter: ["!", ["has", "point_count"]],
+            layout: { "icon-image": "pin", "icon-anchor": "bottom", "icon-allow-overlap": true },
+          });
+          map.addLayer({
+            id: "pin-selected",
+            type: "symbol",
+            source: "places",
+            filter: ["==", ["get", "id"], ""],
+            layout: { "icon-image": "pin-selected", "icon-anchor": "bottom", "icon-allow-overlap": true },
+          });
+          map.on("click", "pins", (e) => {
+            const id = e.features?.[0]?.properties?.id;
+            if (typeof id === "string") onSelectRef.current?.(id);
+          });
+          map.on("click", "clusters", async (e) => {
+            const f = e.features?.[0];
+            if (!f) return;
+            const src = map.getSource("places") as import("maplibre-gl").GeoJSONSource;
+            const zoom = await src.getClusterExpansionZoom(f.properties.cluster_id);
+            map.easeTo({ center: (f.geometry as GeoJSON.Point).coordinates as [number, number], zoom: zoom + 0.5 });
+          });
+          for (const layer of ["pins", "clusters"]) {
+            map.on("mouseenter", layer, () => (map.getCanvas().style.cursor = "pointer"));
+            map.on("mouseleave", layer, () => (map.getCanvas().style.cursor = ""));
+          }
+          // まとめた丸の件数(文字の描画用のフォントを使わずに、HTML で重ねる)
+          const drawCounts = () => {
+            const seen = new Set<number>();
+            for (const f of map.querySourceFeatures("places", { filter: ["has", "point_count"] })) {
+              const id = f.properties.cluster_id as number;
+              if (seen.has(id)) continue;
+              seen.add(id);
+              let mk = clusterMarkers.current.get(id);
+              if (!mk) {
+                const el = document.createElement("span");
+                el.className = styles.count;
+                el.textContent = String(f.properties.point_count_abbreviated);
+                mk = new lib.Marker({ element: el }).setLngLat((f.geometry as GeoJSON.Point).coordinates as [number, number]);
+                clusterMarkers.current.set(id, mk);
+              }
+              mk.addTo(map);
+            }
+            for (const [id, mk] of clusterMarkers.current) {
+              if (!seen.has(id)) {
+                mk.remove();
+                clusterMarkers.current.delete(id);
+              }
+            }
+          };
+          map.on("render", () => {
+            if (map.isSourceLoaded("places")) drawCounts();
+          });
+          setStyleReady(true);
+        });
+        map.on("moveend", () => {
+          const b = map.getBounds();
+          onViewRef.current?.([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
         });
         map.on("load", () => {
           if (timer) clearTimeout(timer);
           setStatus("ready");
         });
         map.on("click", (e) => {
-          // ピン以外を押したら選択を外す
-          if (!(e.originalEvent.target as HTMLElement).closest("button")) onSelectRef.current?.(null);
+          // ピンとまとめた丸以外を押したら選択を外す
+          const hit = map.getLayer("pins") ? map.queryRenderedFeatures(e.point, { layers: ["pins", "clusters"] }) : [];
+          if (!hit.length) onSelectRef.current?.(null);
         });
         // 20秒たっても地図の枠すらできなければ、エラーとして一覧へ案内する
         timer = setTimeout(() => {
@@ -138,81 +236,41 @@ export function MapView({
       if (timer) clearTimeout(timer);
       mapRef.current?.remove();
       mapRef.current = null;
-      markersRef.current.clear();
+      clusterMarkers.current.clear();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // ピンの追加・削除
+  // ピンのデータ
+  useEffect(() => {
+    const src = mapRef.current?.getSource("places") as import("maplibre-gl").GeoJSONSource | undefined;
+    if (!src) return;
+    for (const mk of clusterMarkers.current.values()) mk.remove();
+    clusterMarkers.current.clear();
+    src.setData({
+      type: "FeatureCollection",
+      features: places.map((p) => ({
+        type: "Feature",
+        properties: { id: p.id },
+        geometry: { type: "Point", coordinates: [p.coordinates.lng, p.coordinates.lat] },
+      })),
+    });
+  }, [places, styleReady]);
+
+  // 選んだ場所を目立たせ、その場所へ移動する
   useEffect(() => {
     const map = mapRef.current;
-    const lib = libRef.current;
-    if (!map || !lib) return;
-    const current = markersRef.current;
-    const wanted = new Set(places.map((p) => p.id));
-    for (const [id, m] of current) {
-      if (!wanted.has(id)) {
-        m.marker.remove();
-        current.delete(id);
-      }
-    }
-    // 同じ位置のものをずらす
-    const groups = new Map<string, PlaceSummary[]>();
-    for (const p of places) {
-      const key = `${p.coordinates.lat.toFixed(3)},${p.coordinates.lng.toFixed(3)}`;
-      groups.set(key, [...(groups.get(key) ?? []), p]);
-    }
-    for (const group of groups.values()) {
-      group.forEach((p, i) => {
-        const offset: [number, number] = group.length > 1 ? [(i - (group.length - 1) / 2) * 22, 0] : [0, 0];
-        const existing = current.get(p.id);
-        if (existing) {
-          existing.marker.setOffset(offset);
-          return;
-        }
-        const el = document.createElement("button");
-        el.type = "button";
-        el.className = styles.pin;
-        el.setAttribute("aria-label", `${p.name}(${CATEGORIES[p.category].label})`);
-        el.title = p.name;
-        el.addEventListener("click", (ev) => {
-          ev.stopPropagation();
-          onSelectRef.current?.(p.id);
-        });
-        const marker = new lib.Marker({ element: el, anchor: "bottom", offset }).setLngLat([p.coordinates.lng, p.coordinates.lat]).addTo(map);
-        current.set(p.id, { marker, el });
-      });
-    }
-    paint();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [places, libReady]);
-
-  // 選択中のピンの見た目と、その場所への移動
-  function paint() {
-    for (const [id, { el }] of markersRef.current) {
-      const p = places.find((x) => x.id === id);
-      if (!p) continue;
-      const selected = id === selectedId;
-      el.innerHTML = pinSvg(selected);
-      el.dataset.selected = String(selected);
-      el.setAttribute("aria-pressed", String(selected));
-      el.style.zIndex = selected ? "2" : "1";
-    }
-  }
-
-  useEffect(() => {
-    paint();
-    const map = mapRef.current;
+    if (!map || !styleReady) return;
+    map.setFilter("pin-selected", ["==", ["get", "id"], selectedId ?? ""]);
     const p = selectedId ? places.find((x) => x.id === selectedId) : undefined;
-    if (map && p && interactive) {
+    if (p && interactive) {
       const target: [number, number] = [p.coordinates.lng, p.coordinates.lat];
-      const bounds = map.getBounds();
-      if (!bounds.contains(target) || map.getZoom() < 7) {
-        map.easeTo({ center: target, zoom: Math.max(map.getZoom(), 9), duration: 600 });
+      if (!map.getBounds().contains(target) || map.getZoom() < 9) {
+        map.easeTo({ center: target, zoom: Math.max(map.getZoom(), 12), duration: 600 });
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedId, libReady]);
+  }, [selectedId, styleReady]);
 
   // 現在地の印
   useEffect(() => {

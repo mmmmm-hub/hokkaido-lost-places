@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5102546",
+  "name": "智東駅",
+  "kana": "ちとう",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.41667,
+    "lng": 142.46439,
+    "precision": "approximate"
+  },
+  "opened": "1924-06-01",
+  "closed": "2006-03-18",
+  "summary": "宗谷本線の駅。1924年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-06-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-03-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Chit%C5%8D_Station.JPG",
+    "alt": "智東駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chit%C5%8D_Station.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "智東駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/智東駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

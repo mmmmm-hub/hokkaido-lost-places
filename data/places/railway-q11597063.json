@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11597063",
+  "name": "穂波駅",
+  "kana": "ほなみ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "訓子府町",
+  "coordinates": {
+    "lat": 43.73042,
+    "lng": 143.76157,
+    "precision": "approximate"
+  },
+  "opened": "1957",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1957年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Honami_station.jpg/960px-Honami_station.jpg",
+    "alt": "穂波駅の写真",
+    "credit": "Kei365 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Honami_station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "穂波駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/穂波駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

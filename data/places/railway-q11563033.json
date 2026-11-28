@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11563033",
+  "name": "港北駅",
+  "kana": "こうほく",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.66342,
+    "lng": 141.68475,
+    "precision": "approximate"
+  },
+  "opened": "1979-07-10",
+  "closed": "2001-03-31",
+  "summary": "苫小牧港開発株式会社線の駅。1979年に開業し、2001年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1979-07-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-03-31",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "港北駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/港北駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "苫小牧港開発株式会社線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

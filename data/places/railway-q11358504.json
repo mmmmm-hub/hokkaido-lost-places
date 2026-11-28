@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11358504",
+  "name": "上利別駅",
+  "kana": "かみとしべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.35193,
+    "lng": 143.60526,
+    "precision": "approximate"
+  },
+  "opened": "1910-09-22",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1910年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1910-09-22",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kamitoshibetsu_Station.jpg/960px-Kamitoshibetsu_Station.jpg",
+    "alt": "上利別駅の写真",
+    "credit": "Route275 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamitoshibetsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上利別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上利別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

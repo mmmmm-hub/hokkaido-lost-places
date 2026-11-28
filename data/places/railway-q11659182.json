@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11659182",
+  "name": "雄別炭山駅",
+  "kana": "ゆうべつたんざん",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.21381,
+    "lng": 144.07333,
+    "precision": "approximate"
+  },
+  "opened": "1923-01-17",
+  "closed": "1970-04-16",
+  "summary": "雄別本線の駅。1923年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-01-17",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-04-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "雄別炭山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/雄別炭山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "雄別本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

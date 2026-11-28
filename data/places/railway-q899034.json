@@ -1,0 +1,56 @@
+{
+  "id": "railway-q899034",
+  "name": "布部駅",
+  "kana": "ぬのべ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.29183,
+    "lng": 142.40035,
+    "precision": "approximate"
+  },
+  "opened": "1927-12-26",
+  "closed": "2024-04-01",
+  "summary": "根室本線の駅。1927年に開業し、2024年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1927-12-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/JR_Nemuro-Main-Line_Nunobe_Station_building.jpg/960px-JR_Nemuro-Main-Line_Nunobe_Station_building.jpg",
+    "alt": "布部駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Nemuro-Main-Line_Nunobe_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "布部駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/布部駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

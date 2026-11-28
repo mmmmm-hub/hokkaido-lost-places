@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11545251",
+  "name": "歌神駅",
+  "kana": "かしん",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "歌志内市",
+  "coordinates": {
+    "lat": 43.51883,
+    "lng": 142.02956,
+    "precision": "approximate"
+  },
+  "opened": "1960-12-26",
+  "closed": "1988-04-25",
+  "summary": "歌志内線の駅。1960年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-12-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-04-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kashin_eki.jpg",
+    "alt": "歌神駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Kashin_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "歌神駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/歌神駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "歌志内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

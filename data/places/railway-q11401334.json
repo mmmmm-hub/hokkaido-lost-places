@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11401334",
+  "name": "北埠頭駅",
+  "kana": "きたふとう",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9885,
+    "lng": 144.36997,
+    "precision": "approximate"
+  },
+  "opened": "1952-09-11",
+  "closed": "1984-02-01",
+  "summary": "埠頭線の駅。1952年に開業し、1984年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952-09-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北埠頭駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北埠頭駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "埠頭線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -70,7 +70,8 @@ export function validatePlaces(records: RawRecord[], today: string): { places: P
     };
     p.timeline.forEach((e, i) => checkRefs(e.sourceIds, `timeline[${i}]`));
     p.disputes.forEach((d, i) => d.values.forEach((v, j) => checkRefs(v.sourceIds, `disputes[${i}].values[${j}]`)));
-    for (const id of sourceIds) if (!used.has(id)) warn(f, `出典 ${id} がどこからも参照されていません(年表か食い違いの出典に付けてください)`);
+    // note のある出典(「位置と名前の出典」など)は、年表から参照されなくてもよい
+    for (const id of sourceIds) if (!used.has(id) && !p.sources.find((s) => s.id === id)?.note) warn(f, `出典 ${id} がどこからも参照されていません(年表か食い違いの出典に付けてください)`);
 
     const sorted = [...p.timeline].sort((a, b) => compareDates(a.date, b.date));
     if (sorted.some((e, i) => e !== p.timeline[i])) warn(f, "年表が日付順に並んでいません");

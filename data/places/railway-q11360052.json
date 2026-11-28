@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11360052",
+  "name": "上美幌駅",
+  "kana": "かみびほろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.78836,
+    "lng": 144.08536,
+    "precision": "approximate"
+  },
+  "opened": "1924-11-17",
+  "closed": "1985-04-01",
+  "summary": "相生線の駅。1924年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-11-17",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/KamiBihoro_eki.jpg",
+    "alt": "上美幌駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:KamiBihoro_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上美幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上美幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "相生線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

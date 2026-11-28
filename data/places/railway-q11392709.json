@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11392709",
+  "name": "共栄仮乗降場",
+  "kana": "きょうえい",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "白糠町",
+  "coordinates": {
+    "lat": 43.01972,
+    "lng": 144.02444,
+    "precision": "approximate"
+  },
+  "opened": "1974-07-25",
+  "closed": "1983-10-23",
+  "summary": "白糠線の仮乗降場。1974年に開業し、1983年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974-07-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1983-10-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Shiranuka_Line_Kyoei_Station_aerial_photograph.jpg",
+    "alt": "共栄仮乗降場の写真",
+    "credit": "Japanese Ministry of Land, Infrastructur / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shiranuka_Line_Kyoei_Station_aerial_photograph.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "共栄仮乗降場 (北海道白糠町) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/共栄仮乗降場_(北海道白糠町)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "白糠線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

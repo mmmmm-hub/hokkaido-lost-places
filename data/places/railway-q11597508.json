@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11597508",
+  "name": "空知太駅",
+  "kana": "そらちふと",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "砂川市",
+  "coordinates": {
+    "lat": 43.53411,
+    "lng": 141.90836,
+    "precision": "approximate"
+  },
+  "opened": "1892-02-01",
+  "closed": "1898-07-16",
+  "summary": "空知線（後の函館本線の一部）の駅。1892年に開業し、1898年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1892-02-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1898-07-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "空知太駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/空知太駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "空知線（後の函館本線の一部）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

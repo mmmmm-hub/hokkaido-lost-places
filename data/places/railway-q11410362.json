@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11410362",
+  "name": "友知駅",
+  "kana": "ともしり",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.32333,
+    "lng": 145.65711,
+    "precision": "approximate"
+  },
+  "opened": "1929-10-16",
+  "closed": "1959-06-20",
+  "summary": "根室拓殖鉄道線の駅。1929年に開業し、1959年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-10-16",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1959-06-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "友知駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/友知駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

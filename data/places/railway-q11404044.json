@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404044",
+  "name": "北見相生駅",
+  "kana": "きたみあいおい",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "津別町",
+  "coordinates": {
+    "lat": 43.54472,
+    "lng": 143.98119,
+    "precision": "approximate"
+  },
+  "opened": "1925-11-15",
+  "closed": "1985-04-01",
+  "summary": "相生線の駅。1925年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-11-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kitami-aioi_sataion.jpg/960px-Kitami-aioi_sataion.jpg",
+    "alt": "北見相生駅の写真",
+    "credit": "Him56 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitami-aioi_sataion.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見相生駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見相生駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "相生線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

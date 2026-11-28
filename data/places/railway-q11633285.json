@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11633285",
+  "name": "豊似駅",
+  "kana": "とよに",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "広尾町",
+  "coordinates": {
+    "lat": 42.39822,
+    "lng": 143.30617,
+    "precision": "approximate"
+  },
+  "opened": "1932-11-05",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1932年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1932-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Toyoni_eki.jpg",
+    "alt": "豊似駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyoni_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊似駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊似駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

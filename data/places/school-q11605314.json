@@ -1,0 +1,48 @@
+{
+  "id": "school-q11605314",
+  "name": "紋別ドレスメーカー専門学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.35533,
+    "lng": 143.35686,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2017",
+  "summary": "紋別市にあった学校。2017年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2017",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "紋別ドレスメーカー専門学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/紋別ドレスメーカー専門学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11605314 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11605314",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

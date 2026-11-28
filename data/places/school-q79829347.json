@@ -1,0 +1,48 @@
+{
+  "id": "school-q79829347",
+  "name": "森町立駒ヶ岳中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "森町",
+  "coordinates": {
+    "lat": 42.03389,
+    "lng": 140.61389,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1981",
+  "summary": "森町にあった学校。1981年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1981",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "森町立駒ヶ岳中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/森町立駒ヶ岳中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q79829347 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q79829347",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

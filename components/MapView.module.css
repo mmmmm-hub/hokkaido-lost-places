@@ -124,3 +124,12 @@
 .wrap :global(.maplibregl-ctrl-attrib) {
   font-size: 12px;
 }
+
+/* まとめた丸の件数。丸そのものは地図のレイヤーで描き、数字だけを重ねる */
+.count {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}

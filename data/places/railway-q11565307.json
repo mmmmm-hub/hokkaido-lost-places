@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11565307",
+  "name": "滝里駅",
+  "kana": "たきさと",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.44481,
+    "lng": 142.30864,
+    "precision": "approximate"
+  },
+  "opened": "1913-11-10",
+  "closed": "1991-10-22",
+  "summary": "根室本線の駅。1913年に開業し、1991年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1991-10-22",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Takisato-sta.jpg/960px-Takisato-sta.jpg",
+    "alt": "滝里駅の写真",
+    "credit": "鯨六寸 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Takisato-sta.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "滝里駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/滝里駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

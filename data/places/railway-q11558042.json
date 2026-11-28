@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11558042",
+  "name": "浜網走駅",
+  "kana": "はまあばしり",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.01476,
+    "lng": 144.24178,
+    "precision": "approximate"
+  },
+  "opened": "1932-12-01",
+  "closed": "1984-02-01",
+  "summary": "石北本線（貨物支線）の駅。1932年に開業し、1984年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1932-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Abashiri_station05.JPG/960px-Abashiri_station05.JPG",
+    "alt": "浜網走駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Abashiri_station05.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浜網走駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浜網走駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線（貨物支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

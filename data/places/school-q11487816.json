@@ -1,0 +1,54 @@
+{
+  "id": "school-q11487816",
+  "name": "当別町立弁華別中学校",
+  "kana": "とうべつちょうりつべんけべつちゅうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "当別町",
+  "coordinates": {
+    "lat": 43.2641,
+    "lng": 141.53289,
+    "precision": "approximate"
+  },
+  "opened": "1947",
+  "closed": "2016-03-31",
+  "summary": "当別町にあった学校。1947年に開校し、2016年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tobetsu_Town_Benkebetsu_Junior_High_School.jpg/960px-Tobetsu_Town_Benkebetsu_Junior_High_School.jpg",
+    "alt": "当別町立弁華別中学校の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tobetsu_Town_Benkebetsu_Junior_High_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "当別町立弁華別中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/当別町立弁華別中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

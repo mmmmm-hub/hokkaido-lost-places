@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11403908",
+  "name": "北秩父別駅",
+  "kana": "きたちっぷべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "秩父別町",
+  "coordinates": {
+    "lat": 43.7893,
+    "lng": 141.961,
+    "precision": "approximate"
+  },
+  "opened": "1956-07-01",
+  "closed": "2026-04-01",
+  "summary": "留萌本線の駅。1956年に開業し、2026年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-07-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tippubetu2408.jpg/960px-Tippubetu2408.jpg",
+    "alt": "北秩父別駅の写真",
+    "credit": "Ed11027 / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tippubetu2408.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北秩父別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北秩父別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11387701",
+  "name": "優徳駅",
+  "kana": "ゆうとく",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "伊達市",
+  "coordinates": {
+    "lat": 42.64167,
+    "lng": 141.04572,
+    "precision": "approximate"
+  },
+  "opened": "1940-12-15",
+  "closed": "1986-11-01",
+  "summary": "胆振線の駅。1940年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1940-12-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yutoku_eki.jpg",
+    "alt": "優徳駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Yutoku_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "優徳駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/優徳駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "胆振線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

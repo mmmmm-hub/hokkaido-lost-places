@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11662875",
+  "name": "静内海水浴場駅",
+  "kana": "しずないかいすいよくじょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "新ひだか町",
+  "coordinates": {
+    "lat": 42.31392,
+    "lng": 142.4015,
+    "precision": "approximate"
+  },
+  "opened": "1991-07-20",
+  "closed": "1992-08-24",
+  "summary": "日高本線の駅。1991年に開業し、1992年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1991-07-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1992-08-24",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "静内海水浴場駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/静内海水浴場駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "日高本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

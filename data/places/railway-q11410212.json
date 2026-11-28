@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11410212",
+  "name": "参郷駅",
+  "kana": "さんごう",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "倶知安町",
+  "coordinates": {
+    "lat": 42.90061,
+    "lng": 140.79383,
+    "precision": "approximate"
+  },
+  "opened": "1960-10-01",
+  "closed": "1986-11-01",
+  "summary": "胆振線の駅。1960年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Sango_eki.jpg",
+    "alt": "参郷駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Sango_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "参郷駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/参郷駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "胆振線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

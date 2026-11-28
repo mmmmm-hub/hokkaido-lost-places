@@ -1,0 +1,47 @@
+{
+  "id": "school-q17191216",
+  "name": "旭川市立女子高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.76908,
+    "lng": 142.37594,
+    "precision": "approximate"
+  },
+  "opened": "1915-02",
+  "closed": "1951-03-31",
+  "summary": "旭川市にあった学校。1915年に開校し、1951年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1915-02",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1951-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭川市立女子高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭川市立女子高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

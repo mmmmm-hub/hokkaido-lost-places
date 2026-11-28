@@ -1,0 +1,56 @@
+{
+  "id": "railway-q73455489",
+  "name": "慈恵学園停留所",
+  "kana": "じけいがくえん",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.00923,
+    "lng": 141.36581,
+    "precision": "approximate"
+  },
+  "opened": "1959-04-01",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1959年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-04-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Jozankei_Railway_Jikeigakuen_Station_20191014.jpg/960px-Jozankei_Railway_Jikeigakuen_Station_20191014.jpg",
+    "alt": "慈恵学園停留所の写真",
+    "credit": "Takisaw / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jozankei_Railway_Jikeigakuen_Station_20191014.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "慈恵学園停留所 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/慈恵学園停留所",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

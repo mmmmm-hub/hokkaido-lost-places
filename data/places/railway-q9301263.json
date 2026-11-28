@@ -1,0 +1,62 @@
+{
+  "id": "railway-q9301263",
+  "name": "日ノ出駅",
+  "kana": "ひのでえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "訓子府町",
+  "coordinates": {
+    "lat": 43.73707,
+    "lng": 143.78559,
+    "precision": "approximate"
+  },
+  "opened": "1947-02-11",
+  "closed": "2006-04-21",
+  "summary": "駅。1947年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947-02-11",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hinode.sta.2005.9.9.JPG/960px-Hinode.sta.2005.9.9.JPG",
+    "alt": "日ノ出駅の写真",
+    "credit": "ja:User:singai / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hinode.sta.2005.9.9.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "日ノ出駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日ノ出駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q9301263 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9301263",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

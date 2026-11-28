@@ -1,0 +1,53 @@
+{
+  "id": "school-q11536268",
+  "name": "根室市立珸瑤瑁小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.3675,
+    "lng": 145.80111,
+    "precision": "approximate"
+  },
+  "opened": "1899-07-26",
+  "closed": "2013-03-31",
+  "summary": "根室市にあった学校。1899年に開校し、2013年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1899-07-26",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Goyomai_elem_school01.JPG/960px-Goyomai_elem_school01.JPG",
+    "alt": "根室市立珸瑤瑁小学校の写真",
+    "credit": "On-chan / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Goyomai_elem_school01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "根室市立珸瑤瑁小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/根室市立珸瑤瑁小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11401147",
+  "name": "北光社駅",
+  "kana": "ほっこうしゃ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.77586,
+    "lng": 143.86967,
+    "precision": "approximate"
+  },
+  "opened": "1948-05",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1948年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北光社駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北光社駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

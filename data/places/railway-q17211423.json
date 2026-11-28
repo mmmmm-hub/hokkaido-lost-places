@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17211423",
+  "name": "鹿部駅",
+  "kana": "しかべ",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "鹿部町",
+  "coordinates": {
+    "lat": 42.03308,
+    "lng": 140.81975,
+    "precision": "approximate"
+  },
+  "opened": "1948-01-16",
+  "closed": "1952-12-25",
+  "summary": "大沼電鉄線の駅。1948年に開業し、1952年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-01-16",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1952-12-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鹿部駅 (大沼電鉄) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鹿部駅_(大沼電鉄)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大沼電鉄線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

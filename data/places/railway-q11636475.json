@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11636475",
+  "name": "越川駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "斜里町",
+  "coordinates": {
+    "lat": 43.84233,
+    "lng": 144.78867,
+    "precision": "approximate"
+  },
+  "opened": "1957-11-10",
+  "closed": "1970-12-01",
+  "summary": "駅。1957年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1970-12-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Koshikawa-sta.JPG/960px-Koshikawa-sta.JPG",
+    "alt": "越川駅の写真",
+    "credit": "投稿者撮影 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koshikawa-sta.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "越川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/越川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11636475 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11636475",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

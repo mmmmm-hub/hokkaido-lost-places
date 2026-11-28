@@ -1,0 +1,53 @@
+{
+  "id": "school-q11402701",
+  "name": "北海道小樽工業高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.18047,
+    "lng": 140.98258,
+    "precision": "approximate"
+  },
+  "opened": "1939",
+  "closed": "2018-03-31",
+  "summary": "小樽市にあった学校。1939年に開校し、2018年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1939",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2018-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hokkaido_Otaru_Technical_High_School.jpg/960px-Hokkaido_Otaru_Technical_High_School.jpg",
+    "alt": "北海道小樽工業高等学校の写真",
+    "credit": "Psjk2106 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Otaru_Technical_High_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小樽工業高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小樽工業高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

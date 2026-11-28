@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11677279",
+  "name": "鹿越仮乗降場",
+  "kana": "しかごえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "南富良野町",
+  "coordinates": {
+    "lat": 43.14139,
+    "lng": 142.48556,
+    "precision": "approximate"
+  },
+  "opened": "1966-09-29",
+  "closed": "1986-11-01",
+  "summary": "根室本線の仮乗降場。1966年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1966-09-29",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Shikagoe_shingojo.jpg/960px-Shikagoe_shingojo.jpg",
+    "alt": "鹿越仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shikagoe_shingojo.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鹿越仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鹿越仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q22120752",
+  "name": "山道駅",
+  "kana": "さんどう",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "仁木町",
+  "coordinates": {
+    "lat": 43.07808,
+    "lng": 140.70586,
+    "precision": "approximate"
+  },
+  "opened": "1903-06-28",
+  "closed": "1904-07-18",
+  "summary": "北海道鉄道の駅。1903年に開業し、1904年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1903-06-28",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1904-07-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "山道駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/山道駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道鉄道"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

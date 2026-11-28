@@ -1,0 +1,61 @@
+{
+  "id": "railway-q864274",
+  "name": "北豊津信号場",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "長万部町",
+  "coordinates": {
+    "lat": 42.40094,
+    "lng": 140.29786,
+    "precision": "approximate"
+  },
+  "opened": "1944-07-01",
+  "closed": "2017-03-04",
+  "summary": "信号場。1944年に開業し、2017年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1944-07-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2017-03-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/JR_Hokkaido_Kita_Toyotsu_Station.jpg/960px-JR_Hokkaido_Kita_Toyotsu_Station.jpg",
+    "alt": "北豊津信号場の写真",
+    "credit": "Ozizo / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_Kita_Toyotsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北豊津信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北豊津信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q864274 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q864274",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

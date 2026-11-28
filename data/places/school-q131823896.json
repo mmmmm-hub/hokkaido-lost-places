@@ -1,0 +1,54 @@
+{
+  "id": "school-q131823896",
+  "name": "宝尋常高等小学校",
+  "kana": "たからじんじょうこうとうしょうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7636,
+    "lng": 140.7208,
+    "precision": "approximate"
+  },
+  "opened": "1878-06-13",
+  "closed": "1937-03-31",
+  "summary": "函館市にあった学校。1878年に開校し、1937年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1878-06-13",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1937-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Takara_Elementary_School.jpg/960px-Takara_Elementary_School.jpg",
+    "alt": "宝尋常高等小学校の写真",
+    "credit": "Unknown authorUnknown author / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Takara_Elementary_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "宝尋常高等小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/宝尋常高等小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

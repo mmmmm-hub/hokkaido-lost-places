@@ -1,0 +1,53 @@
+{
+  "id": "school-q56609618",
+  "name": "美唄市立沼東小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.31944,
+    "lng": 141.95147,
+    "precision": "approximate"
+  },
+  "opened": "1906-10-03",
+  "closed": "1974-03-31",
+  "summary": "美唄市にあった学校。1906年に開校し、1974年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1906-10-03",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1974-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E6%B2%BC%E6%9D%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1%EF%BC%8F%E6%A0%A1%E8%88%8E.jpg/960px-%E6%B2%BC%E6%9D%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1%EF%BC%8F%E6%A0%A1%E8%88%8E.jpg",
+    "alt": "美唄市立沼東小学校の写真",
+    "credit": "Sicemaster / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%B2%BC%E6%9D%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1%EF%BC%8F%E6%A0%A1%E8%88%8E.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美唄市立沼東小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美唄市立沼東小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

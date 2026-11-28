@@ -1,0 +1,62 @@
+{
+  "id": "railway-q7818900",
+  "name": "富川駅",
+  "kana": "とみかわえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.51684,
+    "lng": 142.02085,
+    "precision": "approximate"
+  },
+  "opened": "1913-10-01",
+  "closed": "2021-04-01",
+  "summary": "駅。1913年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/JR_Hidaka-Main-Line_Tomikawa_Station_building.jpg/960px-JR_Hidaka-Main-Line_Tomikawa_Station_building.jpg",
+    "alt": "富川駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hidaka-Main-Line_Tomikawa_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "富川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/富川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q7818900 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7818900",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

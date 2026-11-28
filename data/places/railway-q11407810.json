@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11407810",
+  "name": "南幌駅",
+  "kana": "なんぽろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "南幌町",
+  "coordinates": {
+    "lat": 43.06086,
+    "lng": 141.65203,
+    "precision": "approximate"
+  },
+  "opened": "1930-11-03",
+  "closed": "1975-04-01",
+  "summary": "夕張鉄道線の駅。1930年に開業し、1975年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1930-11-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1975-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Minamihoromui.JPG/960px-Minamihoromui.JPG",
+    "alt": "南幌駅の写真",
+    "credit": "夕張鉄道株式会社 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Minamihoromui.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

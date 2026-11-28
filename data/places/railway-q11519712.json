@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11519712",
+  "name": "末広駅",
+  "kana": "すえひろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.04886,
+    "lng": 141.96594,
+    "precision": "approximate"
+  },
+  "opened": "1956-08-11",
+  "closed": "1971-11-15",
+  "summary": "夕張鉄道線の駅。1956年に開業し、1971年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-08-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-11-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "末広駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/末広駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

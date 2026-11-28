@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11542003",
+  "name": "様舞駅",
+  "kana": "さままい",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "池田町",
+  "coordinates": {
+    "lat": 42.97222,
+    "lng": 143.45056,
+    "precision": "approximate"
+  },
+  "opened": "1950",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1950年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%E6%A7%98%E8%88%9E%E9%A7%85%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%882005%E5%B9%B45%E6%9C%88%E6%92%AE%E5%BD%B1%EF%BC%89.jpg/960px-%E6%A7%98%E8%88%9E%E9%A7%85%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%882005%E5%B9%B45%E6%9C%88%E6%92%AE%E5%BD%B1%EF%BC%89.jpg",
+    "alt": "様舞駅の写真",
+    "credit": "さとし０２１５ / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%A7%98%E8%88%9E%E9%A7%85%E3%83%9B%E3%83%BC%E3%83%A0%EF%BC%882005%E5%B9%B45%E6%9C%88%E6%92%AE%E5%BD%B1%EF%BC%89.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "様舞駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/様舞駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

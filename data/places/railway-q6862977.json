@@ -1,0 +1,56 @@
+{
+  "id": "railway-q6862977",
+  "name": "南弟子屈駅",
+  "kana": "みなみてしかが",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "弟子屈町",
+  "coordinates": {
+    "lat": 43.42866,
+    "lng": 144.51473,
+    "precision": "approximate"
+  },
+  "opened": "1929-08-15",
+  "closed": "2020-03-14",
+  "summary": "釧網本線の駅。1929年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-08-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-03-14",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/JR_Senmo-Main-line_Minami-Teshikaga_Station_building.jpg/960px-JR_Senmo-Main-line_Minami-Teshikaga_Station_building.jpg",
+    "alt": "南弟子屈駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Senmo-Main-line_Minami-Teshikaga_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南弟子屈駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南弟子屈駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "釧網本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

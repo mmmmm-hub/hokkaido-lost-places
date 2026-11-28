@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11332590",
+  "name": "フイハップ浜駅",
+  "kana": "ふいはっぷはま",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.51811,
+    "lng": 141.98206,
+    "precision": "approximate"
+  },
+  "opened": "1989-08-09",
+  "closed": "1993-09-24",
+  "summary": "日高本線の駅。1989年に開業し、1993年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1989-08-09",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1993-09-24",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "フイハップ浜駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/フイハップ浜駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "日高本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

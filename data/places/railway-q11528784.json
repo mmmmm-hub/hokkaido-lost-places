@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11528784",
+  "name": "東鶉駅",
+  "kana": "ひがしうずら",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "上砂川町",
+  "coordinates": {
+    "lat": 43.48319,
+    "lng": 141.9775,
+    "precision": "approximate"
+  },
+  "opened": "1959-12-18",
+  "closed": "1994-05-16",
+  "summary": "函館本線（上砂川支線）の駅。1959年に開業し、1994年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-12-18",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1994-05-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東鶉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東鶉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線（上砂川支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

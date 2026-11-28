@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11584506",
+  "name": "知人駅",
+  "kana": "しれと",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.96944,
+    "lng": 144.37167,
+    "precision": "approximate"
+  },
+  "opened": "1925-02-11",
+  "closed": "2019-06-30",
+  "summary": "臨港線の駅。1925年に開業し、2019年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-02-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-06-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Shirito_Station.jpg/960px-Shirito_Station.jpg",
+    "alt": "知人駅の写真",
+    "credit": "Ozizo / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shirito_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "知人駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/知人駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "臨港線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

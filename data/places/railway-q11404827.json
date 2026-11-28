@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404827",
+  "name": "十五島公園停留所",
+  "kana": "じゅうごしまこうえん",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.96233,
+    "lng": 141.29764,
+    "precision": "approximate"
+  },
+  "opened": "1959-06-21",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1959年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-06-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Remains_of_Jugoshima-koen_Station.JPG/960px-Remains_of_Jugoshima-koen_Station.JPG",
+    "alt": "十五島公園停留所の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Remains_of_Jugoshima-koen_Station.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "十五島公園停留所 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/十五島公園停留所",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

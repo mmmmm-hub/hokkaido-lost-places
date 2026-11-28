@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10904988",
+  "name": "千軒駅",
+  "kana": "せんげん",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "福島町",
+  "coordinates": {
+    "lat": 41.5565,
+    "lng": 140.26639,
+    "precision": "approximate"
+  },
+  "opened": "1938-10-21",
+  "closed": "1988-02-01",
+  "summary": "松前線の駅。1938年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1938-10-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Sengen_Station_%28Matsumae_Line%29.jpg/960px-Sengen_Station_%28Matsumae_Line%29.jpg",
+    "alt": "千軒駅の写真",
+    "credit": "Suikotei / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sengen_Station_(Matsumae_Line).jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "千軒駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/千軒駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "松前線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

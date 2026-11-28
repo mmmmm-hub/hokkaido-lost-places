@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11573359",
+  "name": "班渓駅",
+  "kana": "ぱんけ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "興部町",
+  "coordinates": {
+    "lat": 44.39819,
+    "lng": 143.01567,
+    "precision": "approximate"
+  },
+  "opened": "1957-12-03",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1957年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-12-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Panke_eki.jpg",
+    "alt": "班渓駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Panke_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "班渓駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/班渓駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

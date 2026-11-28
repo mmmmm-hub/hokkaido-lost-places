@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11502116",
+  "name": "新川駅",
+  "kana": "しんかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.13283,
+    "lng": 141.26314,
+    "precision": "approximate"
+  },
+  "opened": "1922-10-28",
+  "closed": "1940-10-23",
+  "summary": "軽石軌道線の駅。1922年に開業し、1940年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-10-28",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1940-10-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Doudou44gou.jpg/960px-Doudou44gou.jpg",
+    "alt": "新川駅の写真",
+    "credit": "投稿者名の記載なし / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Doudou44gou.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新川駅 (軽石軌道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新川駅_(軽石軌道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "軽石軌道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10868323",
+  "name": "上雄信内駅",
+  "kana": "かみおのっぷない",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "幌延町",
+  "coordinates": {
+    "lat": 44.90778,
+    "lng": 141.96194,
+    "precision": "approximate"
+  },
+  "opened": "1956-05-01",
+  "closed": "2001-07-01",
+  "summary": "宗谷本線の駅。1956年に開業し、2001年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/JR%E5%AE%97%E8%B0%B7%E6%9C%AC%E7%B7%9A%E4%B8%8A%E9%9B%84%E4%BF%A1%E5%86%85%E9%A7%85.jpg",
+    "alt": "上雄信内駅の写真",
+    "credit": "Nzrst1jx / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR%E5%AE%97%E8%B0%B7%E6%9C%AC%E7%B7%9A%E4%B8%8A%E9%9B%84%E4%BF%A1%E5%86%85%E9%A7%85.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上雄信内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上雄信内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

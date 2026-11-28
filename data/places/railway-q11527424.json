@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11527424",
+  "name": "東標津信号場",
+  "kana": "ひがししべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.59333,
+    "lng": 144.98667,
+    "precision": "approximate"
+  },
+  "opened": "1944-05-01",
+  "closed": "1945-11-02",
+  "summary": "標津線の信号場。1944年に開業し、1945年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1944-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1945-11-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東標津信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東標津信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11492261",
+  "name": "恩根駅",
+  "kana": "おんね",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "津別町",
+  "coordinates": {
+    "lat": 43.67411,
+    "lng": 144.01828,
+    "precision": "approximate"
+  },
+  "opened": "1956-09-20",
+  "closed": "1985-04-01",
+  "summary": "相生線の駅。1956年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-09-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Onne_eki.jpg",
+    "alt": "恩根駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Onne_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "恩根駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/恩根駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "相生線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

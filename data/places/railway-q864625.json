@@ -1,0 +1,61 @@
+{
+  "id": "railway-q864625",
+  "name": "桂川駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "森町",
+  "coordinates": {
+    "lat": 42.11558,
+    "lng": 140.54281,
+    "precision": "approximate"
+  },
+  "opened": "1944-09-30",
+  "closed": "2017-03-04",
+  "summary": "駅。1944年に開業し、2017年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1944-09-30",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2017-03-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/JR_Hokkaido_Katsuragawa_Station.jpg/960px-JR_Hokkaido_Katsuragawa_Station.jpg",
+    "alt": "桂川駅の写真",
+    "credit": "Ozizo / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_Katsuragawa_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "桂川駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/桂川駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q864625 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q864625",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

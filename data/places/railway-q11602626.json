@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11602626",
+  "name": "笹森駅",
+  "kana": "ささもり",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.36964,
+    "lng": 143.64163,
+    "precision": "approximate"
+  },
+  "opened": "1948-08-01",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1948年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-08-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sasamori-station-in-HokkaidoChihokuKogenRailway-khoshi3-01.jpg/960px-Sasamori-station-in-HokkaidoChihokuKogenRailway-khoshi3-01.jpg",
+    "alt": "笹森駅の写真",
+    "credit": "khoshi3 / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sasamori-station-in-HokkaidoChihokuKogenRailway-khoshi3-01.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "笹森駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/笹森駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

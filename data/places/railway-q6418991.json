@@ -1,0 +1,56 @@
+{
+  "id": "railway-q6418991",
+  "name": "清畠駅",
+  "kana": "きよはた",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.45573,
+    "lng": 142.17668,
+    "precision": "approximate"
+  },
+  "opened": "1924-09-06",
+  "closed": "2021-04-01",
+  "summary": "日高本線の駅。1924年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-09-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/JR_Hidaka-Main-Line_Kiyohata_Station_building.jpg/960px-JR_Hidaka-Main-Line_Kiyohata_Station_building.jpg",
+    "alt": "清畠駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hidaka-Main-Line_Kiyohata_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "清畠駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/清畠駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "日高本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

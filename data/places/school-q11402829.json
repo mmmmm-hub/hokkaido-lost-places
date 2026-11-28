@@ -1,0 +1,53 @@
+{
+  "id": "school-q11402829",
+  "name": "北海道札幌拓北高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.16578,
+    "lng": 141.40647,
+    "precision": "approximate"
+  },
+  "opened": "1987-10-01",
+  "closed": "2015-03-31",
+  "summary": "札幌市にあった学校。1987年に開校し、2015年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1987-10-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2015-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hokkaido_Sapporo_Takuhoku_High_School.JPG/960px-Hokkaido_Sapporo_Takuhoku_High_School.JPG",
+    "alt": "北海道札幌拓北高等学校の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Sapporo_Takuhoku_High_School.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道札幌拓北高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道札幌拓北高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

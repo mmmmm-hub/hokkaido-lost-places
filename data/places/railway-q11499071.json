@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11499071",
+  "name": "政和温泉駅",
+  "kana": "せいわおんせん",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.1145,
+    "lng": 142.14131,
+    "precision": "approximate"
+  },
+  "opened": "1961-12-01",
+  "closed": "1990-03-10",
+  "summary": "深名線の駅。1961年に開業し、1990年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1961-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1990-03-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/SeiwaOnsen_eki.jpg",
+    "alt": "政和温泉駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:SeiwaOnsen_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "政和温泉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/政和温泉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

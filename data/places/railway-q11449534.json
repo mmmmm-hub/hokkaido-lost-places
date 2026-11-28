@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11449534",
+  "name": "宇津内仮乗降場",
+  "kana": "うつない",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.3355,
+    "lng": 142.16783,
+    "precision": "approximate"
+  },
+  "opened": "1941-10-10",
+  "closed": "1956-11-19",
+  "summary": "深名線の仮乗降場。1941年に開業し、1956年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1941-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1956-11-19",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "宇津内仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/宇津内仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

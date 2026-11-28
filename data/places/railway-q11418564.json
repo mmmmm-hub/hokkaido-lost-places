@@ -1,0 +1,62 @@
+{
+  "id": "railway-q11418564",
+  "name": "唐松駅",
+  "kana": "とうまつえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.25375,
+    "lng": 141.92058,
+    "precision": "approximate"
+  },
+  "opened": "1929-12-15",
+  "closed": "1987-07-13",
+  "summary": "駅。1929年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-12-15",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1987-07-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/JR-Tohmatsu_Station.jpg/960px-JR-Tohmatsu_Station.jpg",
+    "alt": "唐松駅の写真",
+    "credit": "M-MIX / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR-Tohmatsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "唐松駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/唐松駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11418564 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11418564",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

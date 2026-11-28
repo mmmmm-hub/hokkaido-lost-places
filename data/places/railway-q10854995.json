@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10854995",
+  "name": "上目名駅",
+  "kana": "かみめな",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "蘭越町",
+  "coordinates": {
+    "lat": 42.71253,
+    "lng": 140.41042,
+    "precision": "approximate"
+  },
+  "opened": "1913-11-03",
+  "closed": "1984-03-31",
+  "summary": "函館本線の駅。1913年に開業し、1984年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-11-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-03-31",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kamimena.jpg",
+    "alt": "上目名駅の写真",
+    "credit": "Cassiopeia sweet / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamimena.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上目名駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上目名駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5678956",
+  "name": "箸別駅",
+  "kana": "はしべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "増毛町",
+  "coordinates": {
+    "lat": 43.85915,
+    "lng": 141.55163,
+    "precision": "approximate"
+  },
+  "opened": "1963-12-01",
+  "closed": "2016-12-05",
+  "summary": "留萌本線の駅。1963年に開業し、2016年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-12-05",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/%E7%AE%B8%E5%88%A5%E9%A7%85%E5%85%A8%E6%99%AF.jpg",
+    "alt": "箸別駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%AE%B8%E5%88%A5%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "箸別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/箸別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

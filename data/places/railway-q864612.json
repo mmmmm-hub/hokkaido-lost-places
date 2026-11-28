@@ -1,0 +1,61 @@
+{
+  "id": "railway-q864612",
+  "name": "東山駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "森町",
+  "coordinates": {
+    "lat": 42.06172,
+    "lng": 140.60525,
+    "precision": "approximate"
+  },
+  "opened": "1943-02-26",
+  "closed": "2017-03-04",
+  "summary": "駅。1943年に開業し、2017年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1943-02-26",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2017-03-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/JR_Higashiyama_sta_002.jpg/960px-JR_Higashiyama_sta_002.jpg",
+    "alt": "東山駅の写真",
+    "credit": "東京特許許可局 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Higashiyama_sta_002.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東山駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東山駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q864612 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q864612",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

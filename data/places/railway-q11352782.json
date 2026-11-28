@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11352782",
+  "name": "一本松駅",
+  "kana": "いっぽんまつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.29278,
+    "lng": 143.42278,
+    "precision": "approximate"
+  },
+  "opened": "1955-12-25",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1955年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ipponmatsu_eki.jpg",
+    "alt": "一本松駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Ipponmatsu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "一本松駅 (北海道紋別市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/一本松駅_(北海道紋別市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

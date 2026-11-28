@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11407268",
+  "name": "南4線駅",
+  "kana": "みなみよんせん",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "石狩市",
+  "coordinates": {
+    "lat": 43.14431,
+    "lng": 141.27811,
+    "precision": "approximate"
+  },
+  "opened": "1922-10-28",
+  "closed": "1940-10-23",
+  "summary": "軽石軌道線の駅。1922年に開業し、1940年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-10-28",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1940-10-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南4線駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南4線駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "軽石軌道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

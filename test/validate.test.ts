@@ -10,11 +10,10 @@ const rec = (data: unknown, file = "places/test-station.json") => ({ file, data 
 describe("リポジトリのデータ", () => {
   const dataDir = path.join(process.cwd(), "data");
 
-  it("data/places はすべて検査を通る(エラーも警告もない)", () => {
+  it("data/places はすべて検査を通る(エラーも警告もない)", { timeout: 30_000 }, () => {
     const { places, issues } = validatePlaces(readJsonDir(placesDir(dataDir), "places"), today);
     expect(issues).toEqual([]);
     expect(places.length).toBeGreaterThanOrEqual(10);
-    expect(places.length).toBeLessThanOrEqual(100);
   });
 
   it("サンプルには全カテゴリと、両論併記の例がある", () => {

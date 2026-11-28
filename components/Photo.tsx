@@ -9,7 +9,9 @@ export function Photo({ place, size }: { place: Pick<PlaceSummary, "photo" | "ca
     return (
       <span className={cls}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${place.photo.src}`} alt={place.photo.alt} />
+        <img src={place.photo.src.startsWith("/") ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${place.photo.src}` : place.photo.src}
+          loading="lazy"
+          referrerPolicy="no-referrer" alt={place.photo.alt} />
         {size === "large" ? (
           <a href={place.photo.url} target="_blank" rel="noopener noreferrer" className={styles.credit}>
             写真: {place.photo.credit}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17214923",
+  "name": "熊牛駅",
+  "kana": "くまうし",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "清水町",
+  "coordinates": {
+    "lat": 43.08701,
+    "lng": 142.94053,
+    "precision": "approximate"
+  },
+  "opened": "1960",
+  "closed": "1968-10-01",
+  "summary": "北海道拓殖鉄道線の駅。1960年に開業し、1968年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1968-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "熊牛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/熊牛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

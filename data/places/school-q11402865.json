@@ -1,0 +1,54 @@
+{
+  "id": "school-q11402865",
+  "name": "北海道根室西高等学校",
+  "kana": "ほっかいどうねむろにしこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.31767,
+    "lng": 145.56683,
+    "precision": "approximate"
+  },
+  "opened": "1970-04-01",
+  "closed": "2019-03-01",
+  "summary": "根室市にあった学校。1970年に開校し、2019年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970-04-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-03-01",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nemuro_Nishi_HighSchool.JPG/960px-Nemuro_Nishi_HighSchool.JPG",
+    "alt": "北海道根室西高等学校の写真",
+    "credit": "Asasa198 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nemuro_Nishi_HighSchool.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道根室西高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道根室西高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

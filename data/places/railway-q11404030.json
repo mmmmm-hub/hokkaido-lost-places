@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404030",
+  "name": "北見平和駅",
+  "kana": "きたみへいわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.03992,
+    "lng": 144.09944,
+    "precision": "approximate"
+  },
+  "opened": "1949-10-20",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1949年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1949-10-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%E5%8C%97%E8%A6%8B%E5%B9%B3%E5%92%8C%E9%A7%85.jpg/960px-%E5%8C%97%E8%A6%8B%E5%B9%B3%E5%92%8C%E9%A7%85.jpg",
+    "alt": "北見平和駅の写真",
+    "credit": "加藤好啓 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E8%A6%8B%E5%B9%B3%E5%92%8C%E9%A7%85.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見平和駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見平和駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

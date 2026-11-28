@@ -1,0 +1,56 @@
+{
+  "id": "railway-q899969",
+  "name": "初田牛駅",
+  "kana": "はったうし",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.20453,
+    "lng": 145.32274,
+    "precision": "approximate"
+  },
+  "opened": "1920-11-10",
+  "closed": "2019-03-16",
+  "summary": "根室本線（花咲線）の駅。1920年に開業し、2019年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1920-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-03-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/JR_Nemuro-Main-Line_Hattaushi_Station_building.jpg/960px-JR_Nemuro-Main-Line_Hattaushi_Station_building.jpg",
+    "alt": "初田牛駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Nemuro-Main-Line_Hattaushi_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "初田牛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/初田牛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線（花咲線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

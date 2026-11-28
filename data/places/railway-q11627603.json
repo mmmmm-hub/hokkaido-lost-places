@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11627603",
+  "name": "西室蘭駅",
+  "kana": "にしむろらん",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.33208,
+    "lng": 140.96428,
+    "precision": "approximate"
+  },
+  "opened": "1960-05-10",
+  "closed": "1985-03-14",
+  "summary": "室蘭本線貨物支線の駅。1960年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-05-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-03-14",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/NishiMuroran_kamotsu_eki.jpg/960px-NishiMuroran_kamotsu_eki.jpg",
+    "alt": "西室蘭駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:NishiMuroran_kamotsu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西室蘭駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西室蘭駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "室蘭本線貨物支線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

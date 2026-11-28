@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11631073",
+  "name": "訓子府駅",
+  "kana": "くんねっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "訓子府町",
+  "coordinates": {
+    "lat": 43.72868,
+    "lng": 143.73813,
+    "precision": "approximate"
+  },
+  "opened": "1911-09-25",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1911年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1911-09-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Inside_of_Chihoku_Line_Kunneppu_Station.jpg/960px-Inside_of_Chihoku_Line_Kunneppu_Station.jpg",
+    "alt": "訓子府駅の写真",
+    "credit": "ガタステノ / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Inside_of_Chihoku_Line_Kunneppu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "訓子府駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/訓子府駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

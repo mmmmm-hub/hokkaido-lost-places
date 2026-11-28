@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17229911",
+  "name": "東瓜幕駅",
+  "kana": "ひがしうりまく",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "鹿追町",
+  "coordinates": {
+    "lat": 43.16349,
+    "lng": 143.10858,
+    "precision": "approximate"
+  },
+  "opened": "1929-11-26",
+  "closed": "1967-10-01",
+  "summary": "北海道拓殖鉄道線の駅。1929年に開業し、1967年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-11-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1967-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東瓜幕駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東瓜幕駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

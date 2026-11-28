@@ -1,0 +1,48 @@
+{
+  "id": "school-q11402915",
+  "name": "北海道留萌工業高等学校",
+  "kana": "ほっかいどうるもいこうぎょうこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.931,
+    "lng": 141.66217,
+    "precision": "approximate"
+  },
+  "opened": "1966",
+  "closed": "1998",
+  "summary": "留萌市にあった学校。1966年に開校し、1998年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1966",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1998",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道留萌工業高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道留萌工業高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

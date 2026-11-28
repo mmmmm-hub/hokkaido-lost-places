@@ -1,0 +1,47 @@
+{
+  "id": "school-q55528581",
+  "name": "白老町立緑丘小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "白老町",
+  "coordinates": {
+    "lat": 42.56011,
+    "lng": 141.35141,
+    "precision": "approximate"
+  },
+  "opened": "1973-02-01",
+  "closed": "2016-03-31",
+  "summary": "白老町にあった学校。1973年に開校し、2016年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1973-02-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "白老町立緑丘小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/白老町立緑丘小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

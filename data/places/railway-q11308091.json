@@ -1,0 +1,55 @@
+{
+  "id": "railway-q11308091",
+  "name": "シューパロ湖駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.03375,
+    "lng": 142.09989,
+    "precision": "approximate"
+  },
+  "opened": "1962-06-01",
+  "closed": "1969-10-01",
+  "summary": "大夕張鉄道線の駅。1962年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-06-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%91%E3%83%AD%E6%B9%96%E9%A7%85%E7%9C%8B%E6%9D%BF.jpg",
+    "alt": "シューパロ湖駅の写真",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%91%E3%83%AD%E6%B9%96%E9%A7%85%E7%9C%8B%E6%9D%BF.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "シューパロ湖駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/シューパロ湖駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

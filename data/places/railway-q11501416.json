@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11501416",
+  "name": "新内駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "新得町",
+  "coordinates": {
+    "lat": 43.15917,
+    "lng": 142.81556,
+    "precision": "approximate"
+  },
+  "opened": "1907-09-08",
+  "closed": "1966-10-01",
+  "summary": "駅。1907年に開業し、1966年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1907-09-08",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1966-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Niinai_Stn.JPG/960px-Niinai_Stn.JPG",
+    "alt": "新内駅の写真",
+    "credit": "星組背番号10 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Niinai_Stn.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11501416 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11501416",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

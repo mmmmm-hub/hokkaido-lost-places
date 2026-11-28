@@ -1,0 +1,61 @@
+{
+  "id": "railway-q17220857",
+  "name": "東明駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.33414,
+    "lng": 141.90297,
+    "precision": "approximate"
+  },
+  "opened": "1948-01-10",
+  "closed": "1972-06-01",
+  "summary": "駅。1948年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-01-10",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1972-06-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Toumei_Station_on_the_Bibai_Railway.jpg/960px-Toumei_Station_on_the_Bibai_Railway.jpg",
+    "alt": "東明駅の写真",
+    "credit": "ブルーノ・プラス / CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Toumei_Station_on_the_Bibai_Railway.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東明駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東明駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q17220857 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17220857",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

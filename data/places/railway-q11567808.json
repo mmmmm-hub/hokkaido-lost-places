@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11567808",
+  "name": "熊の湯信号場",
+  "kana": "くまのゆ",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "七飯町",
+  "coordinates": {
+    "lat": 41.94142,
+    "lng": 140.64044,
+    "precision": "approximate"
+  },
+  "opened": "1962-07-25",
+  "closed": "1966-09-30",
+  "summary": "函館本線の信号場。1962年に開業し、1966年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-07-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1966-09-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kumanoyu_shingojo_ato.jpg/960px-Kumanoyu_shingojo_ato.jpg",
+    "alt": "熊の湯信号場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Kumanoyu_shingojo_ato.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "熊の湯信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/熊の湯信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

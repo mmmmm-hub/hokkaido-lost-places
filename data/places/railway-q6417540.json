@@ -1,0 +1,56 @@
+{
+  "id": "railway-q6417540",
+  "name": "北日ノ出駅",
+  "kana": "きたひので",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.78186,
+    "lng": 142.46611,
+    "precision": "approximate"
+  },
+  "opened": "1960-05-02",
+  "closed": "2021-03-13",
+  "summary": "石北本線の駅。1960年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-05-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/JR_Sekihoku-Main-Line_Kita-Hinode_Station_building.jpg/960px-JR_Sekihoku-Main-Line_Kita-Hinode_Station_building.jpg",
+    "alt": "北日ノ出駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sekihoku-Main-Line_Kita-Hinode_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北日ノ出駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北日ノ出駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

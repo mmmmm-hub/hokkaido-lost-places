@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11371252",
+  "name": "二ノ橋駅",
+  "kana": "にのはし",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "下川町",
+  "coordinates": {
+    "lat": 44.30722,
+    "lng": 142.69444,
+    "precision": "approximate"
+  },
+  "opened": "1947-12-25",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1947年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/NinoHashi_eki.jpg",
+    "alt": "二ノ橋駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:NinoHashi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "二ノ橋駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/二ノ橋駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

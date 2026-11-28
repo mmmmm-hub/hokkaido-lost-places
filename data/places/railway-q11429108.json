@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11429108",
+  "name": "境野駅",
+  "kana": "さかいの",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "置戸町",
+  "coordinates": {
+    "lat": 43.71424,
+    "lng": 143.66013,
+    "precision": "approximate"
+  },
+  "opened": "1922-08-01",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1922年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-08-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sakaino_station.jpg/960px-Sakaino_station.jpg",
+    "alt": "境野駅の写真",
+    "credit": "Kei365 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sakaino_station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "境野駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/境野駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

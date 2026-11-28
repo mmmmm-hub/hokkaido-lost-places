@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11565046",
+  "name": "滝の沢駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.96056,
+    "lng": 141.22794,
+    "precision": "approximate"
+  },
+  "opened": "1924-01",
+  "closed": "1969-11-01",
+  "summary": "駅。1924年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Twin_Sakura_of_Takinosawa.jpg/960px-Twin_Sakura_of_Takinosawa.jpg",
+    "alt": "滝の沢駅の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Twin_Sakura_of_Takinosawa.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "滝の沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/滝の沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11565046 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11565046",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

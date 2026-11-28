@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11485741",
+  "name": "広郷駅",
+  "kana": "ひろさと",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.74372,
+    "lng": 143.80843,
+    "precision": "approximate"
+  },
+  "opened": "1955-09",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1955年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-09",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%A1%E3%81%BB%E3%81%8F%E9%AB%98%E5%8E%9F%E9%89%84%E9%81%93%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%8A%80%E6%B2%B3%E7%B7%9A%E5%BA%83%E9%83%B7%E9%A7%85.jpg/960px-%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%A1%E3%81%BB%E3%81%8F%E9%AB%98%E5%8E%9F%E9%89%84%E9%81%93%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%8A%80%E6%B2%B3%E7%B7%9A%E5%BA%83%E9%83%B7%E9%A7%85.jpg",
+    "alt": "広郷駅の写真",
+    "credit": "Nzrst1jx / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%A1%E3%81%BB%E3%81%8F%E9%AB%98%E5%8E%9F%E9%89%84%E9%81%93%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%8A%80%E6%B2%B3%E7%B7%9A%E5%BA%83%E9%83%B7%E9%A7%85.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "広郷駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/広郷駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "school-q11462158",
+  "name": "小樽市立量徳小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.18592,
+    "lng": 141.00736,
+    "precision": "approximate"
+  },
+  "opened": "1873-09",
+  "closed": "2012-03-31",
+  "summary": "小樽市にあった学校。1873年に開校し、2012年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1873-09",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2012-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ryotoku_Elementary_School.jpg/960px-Ryotoku_Elementary_School.jpg",
+    "alt": "小樽市立量徳小学校の写真",
+    "credit": "小樽市役所 / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ryotoku_Elementary_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小樽市立量徳小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小樽市立量徳小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

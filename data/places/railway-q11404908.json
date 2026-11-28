@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404908",
+  "name": "十勝東和駅",
+  "kana": "とかちとうわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "大樹町",
+  "coordinates": {
+    "lat": 42.53225,
+    "lng": 143.27117,
+    "precision": "approximate"
+  },
+  "opened": "1960-04-15",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1960年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-04-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/TokachiTowa_eki.jpg",
+    "alt": "十勝東和駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:TokachiTowa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "十勝東和駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/十勝東和駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

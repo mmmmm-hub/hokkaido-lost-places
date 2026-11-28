@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11484382",
+  "name": "広尾駅",
+  "kana": "ひろお",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "広尾町",
+  "coordinates": {
+    "lat": 42.29608,
+    "lng": 143.30961,
+    "precision": "approximate"
+  },
+  "opened": "1932-11-05",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1932年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1932-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hiroo_station_01.jpg",
+    "alt": "広尾駅の写真",
+    "credit": "Photonica at Japanese Wikipedia / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hiroo_station_01.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "広尾駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/広尾駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

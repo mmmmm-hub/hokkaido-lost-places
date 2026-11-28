@@ -1,0 +1,56 @@
+{
+  "id": "railway-q900588",
+  "name": "糸魚沢駅",
+  "kana": "いといざわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "厚岸町",
+  "coordinates": {
+    "lat": 43.10351,
+    "lng": 144.92553,
+    "precision": "approximate"
+  },
+  "opened": "1919-11-25",
+  "closed": "2022-03-12",
+  "summary": "根室本線（花咲線）の駅。1919年に開業し、2022年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919-11-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-03-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/JR_Nemuro-Main-Line_Itoizawa_Station_building.jpg/960px-JR_Nemuro-Main-Line_Itoizawa_Station_building.jpg",
+    "alt": "糸魚沢駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Nemuro-Main-Line_Itoizawa_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "糸魚沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/糸魚沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線（花咲線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

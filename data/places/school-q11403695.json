@@ -1,0 +1,53 @@
+{
+  "id": "school-q11403695",
+  "name": "北海道釧路星園高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.98658,
+    "lng": 144.43108,
+    "precision": "approximate"
+  },
+  "opened": "1950-04-13",
+  "closed": "2009-03-31",
+  "summary": "釧路市にあった学校。1950年に開校し、2009年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950-04-13",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2009-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/%E6%97%A7%E9%87%A7%E8%B7%AF%E6%98%9F%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1.jpg/960px-%E6%97%A7%E9%87%A7%E8%B7%AF%E6%98%9F%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1.jpg",
+    "alt": "北海道釧路星園高等学校の写真",
+    "credit": "Tbman / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E9%87%A7%E8%B7%AF%E6%98%9F%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道釧路星園高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道釧路星園高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "railway-q11659763",
+  "name": "雨竜駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "雨竜町",
+  "coordinates": {
+    "lat": 43.64844,
+    "lng": 141.88631,
+    "precision": "approximate"
+  },
+  "opened": "1931-10-10",
+  "closed": "1972-06-19",
+  "summary": "駅。1931年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1931-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1972-06-19",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "雨竜駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/雨竜駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11659763 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11659763",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

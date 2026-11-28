@@ -1,0 +1,55 @@
+{
+  "id": "railway-q11620535",
+  "name": "萱野駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.22939,
+    "lng": 141.82556,
+    "precision": "approximate"
+  },
+  "opened": "1913-09-11",
+  "closed": "1987-07-13",
+  "summary": "駅。1913年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-09-11",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1987-07-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "萱野駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/萱野駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11620535 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11620535",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

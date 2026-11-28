@@ -1,0 +1,56 @@
+{
+  "id": "railway-q17228703",
+  "name": "鹿追駅",
+  "kana": "しかおい",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "鹿追町",
+  "coordinates": {
+    "lat": 43.10634,
+    "lng": 142.99471,
+    "precision": "approximate"
+  },
+  "opened": "1928-12-15",
+  "closed": "1968-10-01",
+  "summary": "北海道拓殖鉄道線の駅。1928年に開業し、1968年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1928-12-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1968-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Hokkaido_takushoku_railway_8622.JPG/960px-Hokkaido_takushoku_railway_8622.JPG",
+    "alt": "鹿追駅の写真",
+    "credit": "100yen / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_takushoku_railway_8622.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鹿追駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鹿追駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

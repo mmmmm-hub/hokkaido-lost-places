@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11659246",
+  "name": "雄鉄昭和駅",
+  "kana": "ゆうてつしょうわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.01731,
+    "lng": 144.36492,
+    "precision": "approximate"
+  },
+  "opened": "1968-01-20",
+  "closed": "1970-04-16",
+  "summary": "雄別本線の駅。1968年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968-01-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-04-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "雄鉄昭和駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/雄鉄昭和駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "雄別本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

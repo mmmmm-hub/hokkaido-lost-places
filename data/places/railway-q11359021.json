@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11359021",
+  "name": "上志文駅",
+  "kana": "かみしぶん",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.16247,
+    "lng": 141.81103,
+    "precision": "approximate"
+  },
+  "opened": "1914-11-11",
+  "closed": "1985-04-01",
+  "summary": "万字線の駅。1914年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-11-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/KamiShibun_eki.jpg/960px-KamiShibun_eki.jpg",
+    "alt": "上志文駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:KamiShibun_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上志文駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上志文駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "万字線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11580294",
+  "name": "白糸の滝停留所",
+  "kana": "しらいとのたき",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.96869,
+    "lng": 141.17025,
+    "precision": "approximate"
+  },
+  "opened": "1933-01-07",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1933年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1933-01-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "白糸の滝停留所 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/白糸の滝停留所",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

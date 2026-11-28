@@ -1,0 +1,53 @@
+{
+  "id": "school-q107631833",
+  "name": "小樽市立緑小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.18728,
+    "lng": 140.98982,
+    "precision": "approximate"
+  },
+  "opened": "1920-04",
+  "closed": "2018-03-31",
+  "summary": "小樽市にあった学校。1920年に開校し、2018年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1920-04",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2018-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Traces_of_Otaru_City_Midori_Elementary_School_20210417.jpg",
+    "alt": "小樽市立緑小学校の写真",
+    "credit": "逃亡者 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Traces_of_Otaru_City_Midori_Elementary_School_20210417.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小樽市立緑小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小樽市立緑小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

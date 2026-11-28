@@ -1,0 +1,61 @@
+{
+  "id": "facility-q11402928",
+  "name": "北海道百年記念塔",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0565,
+    "lng": 141.49634,
+    "precision": "approximate"
+  },
+  "opened": "1970-07",
+  "closed": "2023-01-23",
+  "summary": "札幌市にあった施設。1970年に開設し、2023年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970-07",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2023-01-23",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HOKKAIDO_100YEARS_MEMORIAL_TOWER_-_panoramio.jpg/960px-HOKKAIDO_100YEARS_MEMORIAL_TOWER_-_panoramio.jpg",
+    "alt": "北海道百年記念塔の写真",
+    "credit": "t-konno / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:HOKKAIDO_100YEARS_MEMORIAL_TOWER_-_panoramio.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道百年記念塔 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道百年記念塔",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402928 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402928",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

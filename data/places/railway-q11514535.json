@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11514535",
+  "name": "晩翠駅",
+  "kana": "ばんすい",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "南幌町",
+  "coordinates": {
+    "lat": 43.06467,
+    "lng": 141.60931,
+    "precision": "approximate"
+  },
+  "opened": "1930-11-03",
+  "closed": "1975-04-01",
+  "summary": "夕張鉄道線の駅。1930年に開業し、1975年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1930-11-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1975-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%E6%99%A9%E7%BF%A0%E9%A7%85.jpg/960px-%E6%99%A9%E7%BF%A0%E9%A7%85.jpg",
+    "alt": "晩翠駅の写真",
+    "credit": "bansuitei / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%99%A9%E7%BF%A0%E9%A7%85.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "晩翠駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/晩翠駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

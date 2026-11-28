@@ -1,0 +1,54 @@
+{
+  "id": "school-q11377456",
+  "name": "今金町立美利河小学校",
+  "kana": "いまかねちょうりつぴりかしょうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "今金町",
+  "coordinates": {
+    "lat": 42.47842,
+    "lng": 140.20117,
+    "precision": "approximate"
+  },
+  "opened": "1902-09",
+  "closed": "2013-03",
+  "summary": "今金町にあった学校。1902年に開校し、2013年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1902-09",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-03",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pirika_Elementary_School.JPG/960px-Pirika_Elementary_School.JPG",
+    "alt": "今金町立美利河小学校の写真",
+    "credit": "まふ / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pirika_Elementary_School.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "今金町立美利河小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/今金町立美利河小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

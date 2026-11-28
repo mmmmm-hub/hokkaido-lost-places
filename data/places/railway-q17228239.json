@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17228239",
+  "name": "北笹川駅",
+  "kana": "きたささかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "鹿追町",
+  "coordinates": {
+    "lat": 43.13098,
+    "lng": 143.00164,
+    "precision": "approximate"
+  },
+  "opened": "1936-12-15",
+  "closed": "1960",
+  "summary": "北海道拓殖鉄道線の駅。1936年に開業し、1960年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-12-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1960",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北笹川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北笹川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11452197",
+  "name": "定山渓駅",
+  "kana": "じょうざんけい",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.96378,
+    "lng": 141.16306,
+    "precision": "approximate"
+  },
+  "opened": "1918-10-17",
+  "closed": "1969-11-01",
+  "summary": "定山渓鉄道線の駅。1918年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1918-10-17",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Remains_of_Jozankei_Station.jpg/960px-Remains_of_Jozankei_Station.jpg",
+    "alt": "定山渓駅の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Remains_of_Jozankei_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "定山渓駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/定山渓駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "定山渓鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

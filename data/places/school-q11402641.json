@@ -1,0 +1,48 @@
+{
+  "id": "school-q11402641",
+  "name": "北海道喜茂別高等学校",
+  "kana": "ほっかいどうきもべつこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "喜茂別町",
+  "coordinates": {
+    "lat": 42.79808,
+    "lng": 140.93792,
+    "precision": "approximate"
+  },
+  "opened": "1948-12",
+  "closed": "2010-03-31",
+  "summary": "喜茂別町にあった学校。1948年に開校し、2010年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-12",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2010-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道喜茂別高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道喜茂別高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

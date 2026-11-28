@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10911663",
+  "name": "及部駅",
+  "kana": "およべ",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "松前町",
+  "coordinates": {
+    "lat": 41.43072,
+    "lng": 140.13192,
+    "precision": "approximate"
+  },
+  "opened": "1957-01-25",
+  "closed": "1988-02-01",
+  "summary": "松前線の駅。1957年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-01-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Oyobe_eki.jpg",
+    "alt": "及部駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Oyobe_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "及部駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/及部駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "松前線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

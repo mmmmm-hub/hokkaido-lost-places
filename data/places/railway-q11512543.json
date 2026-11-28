@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11512543",
+  "name": "明石町駅",
+  "kana": "あかしちょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.06214,
+    "lng": 142.10192,
+    "precision": "approximate"
+  },
+  "opened": "1945-05-06",
+  "closed": "1973-12-16",
+  "summary": "大夕張鉄道線の駅。1945年に開業し、1973年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1945-05-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1973-12-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "明石町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/明石町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

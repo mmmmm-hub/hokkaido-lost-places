@@ -1,0 +1,56 @@
+{
+  "id": "railway-q875442",
+  "name": "流山温泉駅",
+  "kana": "ながれやまおんせん",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "七飯町",
+  "coordinates": {
+    "lat": 42.00348,
+    "lng": 140.71649,
+    "precision": "approximate"
+  },
+  "opened": "2002-04-27",
+  "closed": "2022-03-12",
+  "summary": "函館本線（砂原支線）の駅。2002年に開業し、2022年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2002-04-27",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-03-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/JR_Hakodate-Main-Line_Nagareyama-Onsen_Station_Overall.jpg/960px-JR_Hakodate-Main-Line_Nagareyama-Onsen_Station_Overall.jpg",
+    "alt": "流山温泉駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hakodate-Main-Line_Nagareyama-Onsen_Station_Overall.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "流山温泉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/流山温泉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線（砂原支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

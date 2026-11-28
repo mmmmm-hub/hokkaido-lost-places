@@ -1,0 +1,54 @@
+{
+  "id": "school-q106371399",
+  "name": "士別市立士別西小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "士別市",
+  "coordinates": {
+    "lat": 44.17167,
+    "lng": 142.38528,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2019",
+  "summary": "士別市にあった学校。2019年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2019",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Shibetsu-Nishi_Elementary_School%2C_Shibetsu-City_250824.jpg/960px-Shibetsu-Nishi_Elementary_School%2C_Shibetsu-City_250824.jpg",
+    "alt": "士別市立士別西小学校の写真",
+    "credit": "Yauchi / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibetsu-Nishi_Elementary_School,_Shibetsu-City_250824.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "士別市立士別西小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/士別市立士別西小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q106371399 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q106371399",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

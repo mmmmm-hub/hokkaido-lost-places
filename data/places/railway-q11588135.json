@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11588135",
+  "name": "礦業所前駅",
+  "kana": "こうぎょうしょまえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.01861,
+    "lng": 141.97975,
+    "precision": "approximate"
+  },
+  "opened": "1952-04-25",
+  "closed": "1971-11-15",
+  "summary": "夕張鉄道線の駅。1952年に開業し、1971年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952-04-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-11-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "礦業所前駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/礦業所前駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

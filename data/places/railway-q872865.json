@@ -1,0 +1,56 @@
+{
+  "id": "railway-q872865",
+  "name": "南比布駅",
+  "kana": "みなみぴっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "比布町",
+  "coordinates": {
+    "lat": 43.85347,
+    "lng": 142.46722,
+    "precision": "approximate"
+  },
+  "opened": "1955-12-02",
+  "closed": "2021-03-13",
+  "summary": "宗谷本線の駅。1955年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-12-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/JR_Soya-Main-Line_Minami-Pippu_Station_Overall.jpg/960px-JR_Soya-Main-Line_Minami-Pippu_Station_Overall.jpg",
+    "alt": "南比布駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Soya-Main-Line_Minami-Pippu_Station_Overall.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南比布駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南比布駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

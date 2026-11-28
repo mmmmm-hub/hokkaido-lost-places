@@ -1,0 +1,56 @@
+{
+  "id": "railway-q864348",
+  "name": "本石倉駅",
+  "kana": "ほんいしくら",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "森町",
+  "coordinates": {
+    "lat": 42.15967,
+    "lng": 140.47197,
+    "precision": "approximate"
+  },
+  "opened": "1944-09-10",
+  "closed": "2022-03-12",
+  "summary": "函館本線の駅。1944年に開業し、2022年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1944-09-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-03-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/JR_Hakodate-Main-Line_Hon-Ishikura_Station_Appearance.jpg/960px-JR_Hakodate-Main-Line_Hon-Ishikura_Station_Appearance.jpg",
+    "alt": "本石倉駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hakodate-Main-Line_Hon-Ishikura_Station_Appearance.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "本石倉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/本石倉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

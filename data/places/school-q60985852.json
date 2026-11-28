@@ -1,0 +1,47 @@
+{
+  "id": "school-q60985852",
+  "name": "白老町立萩野中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "白老町",
+  "coordinates": {
+    "lat": 42.52222,
+    "lng": 141.30442,
+    "precision": "approximate"
+  },
+  "opened": "1954-04-02",
+  "closed": "2013-03-31",
+  "summary": "白老町にあった学校。1954年に開校し、2013年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1954-04-02",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "白老町立萩野中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/白老町立萩野中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q4699420",
+  "name": "愛山駅",
+  "kana": "あいざん",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "愛別町",
+  "coordinates": {
+    "lat": 43.86643,
+    "lng": 142.68083,
+    "precision": "approximate"
+  },
+  "opened": "1960-05-02",
+  "closed": "2024-03-16",
+  "summary": "石北本線の駅。1960年に開業し、2024年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-05-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-03-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/JR_Sekihoku-Main-Line_Aizan_Station_Overall.jpg/960px-JR_Sekihoku-Main-Line_Aizan_Station_Overall.jpg",
+    "alt": "愛山駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sekihoku-Main-Line_Aizan_Station_Overall.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "愛山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/愛山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

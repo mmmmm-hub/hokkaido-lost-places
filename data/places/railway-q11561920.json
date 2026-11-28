@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11561920",
+  "name": "渡島福島駅",
+  "kana": "おしまふくしま",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "福島町",
+  "coordinates": {
+    "lat": 41.48378,
+    "lng": 140.25164,
+    "precision": "approximate"
+  },
+  "opened": "1942-11-01",
+  "closed": "1988-02-01",
+  "summary": "松前線の駅。1942年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1942-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/OshimaFukushima_eki.jpg",
+    "alt": "渡島福島駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:OshimaFukushima_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "渡島福島駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/渡島福島駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "松前線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

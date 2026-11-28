@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11083021",
+  "name": "新栄野駅",
+  "kana": "しんさかえの",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 44.02,
+    "lng": 143.45306,
+    "precision": "approximate"
+  },
+  "opened": "1946-12-01",
+  "closed": "2006-03-18",
+  "summary": "石北本線の駅。1946年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1946-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-03-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/%E6%96%B0%E6%A0%84%E9%87%8E%E9%A7%85%E5%85%A8%E4%BD%93.jpg",
+    "alt": "新栄野駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E6%A0%84%E9%87%8E%E9%A7%85%E5%85%A8%E4%BD%93.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新栄野駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新栄野駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11549881",
+  "name": "永住町駅",
+  "kana": "ながずみちょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.97806,
+    "lng": 144.42242,
+    "precision": "approximate"
+  },
+  "opened": "1953-04-16",
+  "closed": "1963-11-01",
+  "summary": "臨港線の駅。1953年に開業し、1963年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1953-04-16",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1963-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "永住町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/永住町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "臨港線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

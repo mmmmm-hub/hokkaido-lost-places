@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11511718",
+  "name": "旭川大町駅",
+  "kana": "あさひがわおおまち",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.78933,
+    "lng": 142.35686,
+    "precision": "approximate"
+  },
+  "opened": "1950-01-15",
+  "closed": "1978-10-02",
+  "summary": "函館本線貨物支線（大町岐線）の駅。1950年に開業し、1978年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950-01-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1978-10-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭川大町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭川大町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線貨物支線（大町岐線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

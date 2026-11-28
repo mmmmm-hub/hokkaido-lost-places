@@ -1,0 +1,53 @@
+{
+  "id": "school-q108887538",
+  "name": "室蘭市立絵鞆小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.33972,
+    "lng": 140.95083,
+    "precision": "approximate"
+  },
+  "opened": "1892",
+  "closed": "2015-03-31",
+  "summary": "室蘭市にあった学校。1892年に開校し、2015年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1892",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2015-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%E7%B5%B5%E9%9E%86%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%82%82%E9%96%89%E6%A0%A1%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99_%2816467677045%29.jpg/960px-%E7%B5%B5%E9%9E%86%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%82%82%E9%96%89%E6%A0%A1%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99_%2816467677045%29.jpg",
+    "alt": "室蘭市立絵鞆小学校の写真",
+    "credit": "Satoshi KINOKUNI / CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%B5%B5%E9%9E%86%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%82%82%E9%96%89%E6%A0%A1%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99_(16467677045).jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "室蘭市立絵鞆小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/室蘭市立絵鞆小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

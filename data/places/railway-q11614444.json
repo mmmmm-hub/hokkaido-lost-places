@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11614444",
+  "name": "色内仮乗降場",
+  "kana": "いろない",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19669,
+    "lng": 140.99969,
+    "precision": "approximate"
+  },
+  "opened": "1912-08-06",
+  "closed": "1962-05-15",
+  "summary": "手宮線の仮乗降場。1912年に開業し、1962年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1912-08-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1962-05-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ironai_Station_01.jpg/960px-Ironai_Station_01.jpg",
+    "alt": "色内仮乗降場の写真",
+    "credit": "Braveheart / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ironai_Station_01.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "色内仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/色内仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "手宮線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

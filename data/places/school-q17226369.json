@@ -1,0 +1,53 @@
+{
+  "id": "school-q17226369",
+  "name": "札幌市立大通小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06189,
+    "lng": 141.33967,
+    "precision": "approximate"
+  },
+  "opened": "1889-07",
+  "closed": "2004-03",
+  "summary": "札幌市にあった学校。1889年に開校し、2004年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1889-07",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004-03",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Sapporo_City_Odori_Elementary_School_-_gate_for_children.JPG/960px-Sapporo_City_Odori_Elementary_School_-_gate_for_children.JPG",
+    "alt": "札幌市立大通小学校の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sapporo_City_Odori_Elementary_School_-_gate_for_children.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌市立大通小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌市立大通小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

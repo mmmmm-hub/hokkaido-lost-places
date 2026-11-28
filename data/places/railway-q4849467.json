@@ -1,0 +1,56 @@
+{
+  "id": "railway-q4849467",
+  "name": "抜海駅",
+  "kana": "ばっかい",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.31686,
+    "lng": 141.64456,
+    "precision": "approximate"
+  },
+  "opened": "1924-06-25",
+  "closed": "2025-03-15",
+  "summary": "宗谷本線の駅。1924年に開業し、2025年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-06-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2025-03-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bakkai-STA.jpg/960px-Bakkai-STA.jpg",
+    "alt": "抜海駅の写真",
+    "credit": "MaedaAkihiko / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakkai-STA.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "抜海駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/抜海駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

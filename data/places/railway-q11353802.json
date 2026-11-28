@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11353802",
+  "name": "万字駅",
+  "kana": "まんじ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.14625,
+    "lng": 141.98225,
+    "precision": "approximate"
+  },
+  "opened": "1914-11-11",
+  "closed": "1985-04-01",
+  "summary": "万字線の駅。1914年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-11-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Manji_station_monument_and_Manji_Nakamachi_post_office.jpg/960px-Manji_station_monument_and_Manji_Nakamachi_post_office.jpg",
+    "alt": "万字駅の写真",
+    "credit": "Route275 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Manji_station_monument_and_Manji_Nakamachi_post_office.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "万字駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/万字駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "万字線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

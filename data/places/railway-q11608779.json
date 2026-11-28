@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11608779",
+  "name": "美利河駅",
+  "kana": "ぴりか",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "今金町",
+  "coordinates": {
+    "lat": 42.47175,
+    "lng": 140.20175,
+    "precision": "approximate"
+  },
+  "opened": "1929-12-13",
+  "closed": "1987-03-16",
+  "summary": "瀬棚線の駅。1929年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-12-13",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pirika_eki.jpg/960px-Pirika_eki.jpg",
+    "alt": "美利河駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Pirika_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美利河駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美利河駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "瀬棚線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

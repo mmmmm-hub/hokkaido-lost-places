@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11596395",
+  "name": "種川駅",
+  "kana": "たねかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "今金町",
+  "coordinates": {
+    "lat": 42.41886,
+    "lng": 140.06997,
+    "precision": "approximate"
+  },
+  "opened": "1930-10-30",
+  "closed": "1987-03-16",
+  "summary": "瀬棚線の駅。1930年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1930-10-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Tanekawa_eki.jpg/960px-Tanekawa_eki.jpg",
+    "alt": "種川駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Tanekawa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "種川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/種川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "瀬棚線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

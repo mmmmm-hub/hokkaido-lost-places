@@ -1,0 +1,55 @@
+{
+  "id": "facility-q22130224",
+  "name": "日本製紙釧路工場",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.00853,
+    "lng": 144.35933,
+    "precision": "approximate"
+  },
+  "opened": "1920-07",
+  "closed": "2021-10",
+  "summary": "釧路市にあった施設。1920年に開設し、2021年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1920-07",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2021-10",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "日本製紙釧路工場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日本製紙釧路工場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q22130224 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q22130224",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

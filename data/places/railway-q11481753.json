@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11481753",
+  "name": "幌内駅",
+  "kana": "ほろない",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.22775,
+    "lng": 141.90225,
+    "precision": "approximate"
+  },
+  "opened": "1882-11-13",
+  "closed": "1987-07-13",
+  "summary": "幌内線（支線）の駅。1882年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1882-11-13",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-07-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/JNR_Seki5102%26Seki8027.jpg/960px-JNR_Seki5102%26Seki8027.jpg",
+    "alt": "幌内駅の写真",
+    "credit": "Chatama / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JNR_Seki5102%26Seki8027.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幌内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幌内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "幌内線（支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

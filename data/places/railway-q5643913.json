@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5643913",
+  "name": "浜田浦駅",
+  "kana": "はまたうら",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.59066,
+    "lng": 141.88362,
+    "precision": "approximate"
+  },
+  "opened": "1959-12-18",
+  "closed": "2023-03-18",
+  "summary": "日高本線の駅。1959年に開業し、2023年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-12-18",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2023-03-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E6%B5%9C%E7%94%B0%E6%B5%A6%E9%A7%85%E5%85%A8%E4%BD%93.jpg",
+    "alt": "浜田浦駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%B5%9C%E7%94%B0%E6%B5%A6%E9%A7%85%E5%85%A8%E4%BD%93.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浜田浦駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浜田浦駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "日高本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

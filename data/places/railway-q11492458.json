@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11492458",
+  "name": "恵野駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "中頓別町",
+  "coordinates": {
+    "lat": 44.86333,
+    "lng": 142.25125,
+    "precision": "approximate"
+  },
+  "opened": "1956-05-01",
+  "closed": "1989-05-01",
+  "summary": "駅。1956年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Megumino_%28Tenpoku%29_eki.jpg",
+    "alt": "恵野駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Megumino_(Tenpoku)_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "恵野駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/恵野駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11492458 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11492458",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q876949",
+  "name": "池田園駅",
+  "kana": "いけだえん",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "七飯町",
+  "coordinates": {
+    "lat": 41.99066,
+    "lng": 140.70033,
+    "precision": "approximate"
+  },
+  "opened": "1945-06-01",
+  "closed": "2022-03-12",
+  "summary": "函館本線（砂原支線）の駅。1945年に開業し、2022年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1945-06-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-03-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/JR_Hakodate-Main-Line_Ikedaen_Station_building.jpg/960px-JR_Hakodate-Main-Line_Ikedaen_Station_building.jpg",
+    "alt": "池田園駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hakodate-Main-Line_Ikedaen_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "池田園駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/池田園駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線（砂原支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

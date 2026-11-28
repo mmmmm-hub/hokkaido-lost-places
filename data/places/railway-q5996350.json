@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5996350",
+  "name": "生野駅",
+  "kana": "いくの",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 43.96003,
+    "lng": 143.53291,
+    "precision": "approximate"
+  },
+  "opened": "1946-12-01",
+  "closed": "2021-03-13",
+  "summary": "石北本線の駅。1946年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1946-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ikuno_station01.JPG/960px-Ikuno_station01.JPG",
+    "alt": "生野駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ikuno_station01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "生野駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/生野駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

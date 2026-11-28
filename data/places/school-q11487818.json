@@ -1,0 +1,55 @@
+{
+  "id": "school-q11487818",
+  "name": "当別町立弁華別小学校",
+  "kana": "とうべつちょうりつべんけべつしょうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "当別町",
+  "coordinates": {
+    "lat": 43.26381,
+    "lng": 141.52908,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2016",
+  "summary": "当別町にあった学校。2016年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%E5%BC%81%E8%8F%AF%E5%88%A5%E5%B0%8F%E5%AD%A6%E6%A0%A1.jpg/960px-%E5%BC%81%E8%8F%AF%E5%88%A5%E5%B0%8F%E5%AD%A6%E6%A0%A1.jpg",
+    "alt": "当別町立弁華別小学校の写真",
+    "credit": "SA2012X / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%BC%81%E8%8F%AF%E5%88%A5%E5%B0%8F%E5%AD%A6%E6%A0%A1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "当別町立弁華別小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/当別町立弁華別小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11487818 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11487818",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

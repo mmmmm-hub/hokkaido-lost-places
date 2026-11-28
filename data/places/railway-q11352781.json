@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11352781",
+  "name": "一本松駅",
+  "kana": "いっぽんまつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.66258,
+    "lng": 141.66625,
+    "precision": "approximate"
+  },
+  "opened": "1968-12-03",
+  "closed": "1980",
+  "summary": "苫小牧港開発株式会社線の駅。1968年に開業し、1980年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968-12-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1980",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "一本松駅 (北海道苫小牧市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/一本松駅_(北海道苫小牧市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "苫小牧港開発株式会社線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

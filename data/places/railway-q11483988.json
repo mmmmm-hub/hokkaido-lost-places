@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11483988",
+  "name": "幸成駅",
+  "kana": "こうせい",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "下川町",
+  "coordinates": {
+    "lat": 44.31667,
+    "lng": 142.73361,
+    "precision": "approximate"
+  },
+  "opened": "1956-04-30",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1956年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-04-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kousei_eki.jpg",
+    "alt": "幸成駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Kousei_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幸成駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幸成駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

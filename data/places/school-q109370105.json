@@ -1,0 +1,48 @@
+{
+  "id": "school-q109370105",
+  "name": "旭川市立北都中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.76923,
+    "lng": 142.37618,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2015-03-31",
+  "summary": "旭川市にあった学校。2015年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2015-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭川市立北都中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭川市立北都中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q109370105 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q109370105",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

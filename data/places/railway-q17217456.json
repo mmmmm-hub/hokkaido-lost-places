@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17217456",
+  "name": "新尺別駅",
+  "kana": "しんしゃくべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.90577,
+    "lng": 143.83221,
+    "precision": "approximate"
+  },
+  "opened": "1942-11-03",
+  "closed": "1970-04-16",
+  "summary": "尺別鉄道線の駅。1942年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1942-11-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-04-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新尺別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新尺別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "尺別鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

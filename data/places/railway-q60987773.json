@@ -1,0 +1,50 @@
+{
+  "id": "railway-q60987773",
+  "name": "根室港駅",
+  "kana": "ねむろみなと",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.34192,
+    "lng": 145.58722,
+    "precision": "approximate"
+  },
+  "opened": "1934-08-12",
+  "closed": "1965-10-01",
+  "summary": "根室本線（貨物支線）の駅。1934年に開業し、1965年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1934-08-12",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1965-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "根室港駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/根室港駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線（貨物支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

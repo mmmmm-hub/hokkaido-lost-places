@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11558081",
+  "name": "浜釧路駅",
+  "kana": "はまくしろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.98233,
+    "lng": 144.38136,
+    "precision": "approximate"
+  },
+  "opened": "1917-12-01",
+  "closed": "1989-08-01",
+  "summary": "根室本線貨物支線の駅。1917年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1917-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-08-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浜釧路駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浜釧路駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線貨物支線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

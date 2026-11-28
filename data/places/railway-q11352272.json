@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11352272",
+  "name": "一の沢停留所",
+  "kana": "いちのさわていりゅうじょ",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.97061,
+    "lng": 141.20867,
+    "precision": "approximate"
+  },
+  "opened": "1926-08-15",
+  "closed": "1969-11-01",
+  "summary": "駅。1926年に開業し、1969年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-08-15",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1969-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "一の沢停留所 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/一の沢停留所",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11352272 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11352272",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

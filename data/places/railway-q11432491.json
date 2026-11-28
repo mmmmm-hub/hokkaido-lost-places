@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11432491",
+  "name": "大八湾駅",
+  "kana": "だいはちわん",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "七飯町",
+  "coordinates": {
+    "lat": 41.98853,
+    "lng": 140.68442,
+    "precision": "approximate"
+  },
+  "opened": "1929-01-25",
+  "closed": "1945-06-01",
+  "summary": "大沼電鉄線の駅。1929年に開業し、1945年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-01-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1945-06-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大八湾駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大八湾駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大沼電鉄線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

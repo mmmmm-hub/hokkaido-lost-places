@@ -1,0 +1,50 @@
+{
+  "id": "railway-q122166068",
+  "name": "森川信号場",
+  "kana": "もりかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "森町",
+  "coordinates": {
+    "lat": 42.09566,
+    "lng": 140.59346,
+    "precision": "approximate"
+  },
+  "opened": "1944-02-01",
+  "closed": "1945-12-01",
+  "summary": "函館本線の信号場。1944年に開業し、1945年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1944-02-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1945-12-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "森川信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/森川信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

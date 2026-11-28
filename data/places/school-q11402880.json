@@ -1,0 +1,56 @@
+{
+  "id": "school-q11402880",
+  "name": "北海道沼田高等学校",
+  "kana": "ほっかいどうぬまたこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "沼田町",
+  "coordinates": {
+    "lat": 43.80808,
+    "lng": 141.92489,
+    "precision": "approximate"
+  },
+  "opened": "1948-10-30",
+  "closed": "2010-03-31",
+  "summary": "沼田町にあった学校。1948年に開校し、2010年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-10-30",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2010-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道沼田高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道沼田高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402880 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402880",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

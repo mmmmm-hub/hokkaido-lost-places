@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11481744",
+  "name": "幌似駅",
+  "kana": "ほろに",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "共和町",
+  "coordinates": {
+    "lat": 42.98467,
+    "lng": 140.61375,
+    "precision": "approximate"
+  },
+  "opened": "1919-12-05",
+  "closed": "1985-07-01",
+  "summary": "岩内線の駅。1919年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919-12-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E5%B9%8C%E4%BC%BC%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92.JPG/960px-%E5%B9%8C%E4%BC%BC%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92.JPG",
+    "alt": "幌似駅の写真",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%B9%8C%E4%BC%BC%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幌似駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幌似駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "岩内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

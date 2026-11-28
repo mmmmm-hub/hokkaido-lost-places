@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11359102",
+  "name": "上更別駅",
+  "kana": "かみさらべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "更別村",
+  "coordinates": {
+    "lat": 42.60931,
+    "lng": 143.24656,
+    "precision": "approximate"
+  },
+  "opened": "1930-10-10",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1930年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1930-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%E4%B8%8A%E6%9B%B4%E5%88%A5%E9%A7%85%E8%B7%A11.jpg/960px-%E4%B8%8A%E6%9B%B4%E5%88%A5%E9%A7%85%E8%B7%A11.jpg",
+    "alt": "上更別駅の写真",
+    "credit": "光朝 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%9B%B4%E5%88%A5%E9%A7%85%E8%B7%A11.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上更別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上更別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

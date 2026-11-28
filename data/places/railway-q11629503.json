@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11629503",
+  "name": "西訓子府駅",
+  "kana": "にしくんねっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "訓子府町",
+  "coordinates": {
+    "lat": 43.71528,
+    "lng": 143.68,
+    "precision": "approximate"
+  },
+  "opened": "1956",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1956年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西訓子府駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西訓子府駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

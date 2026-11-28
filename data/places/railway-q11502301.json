@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11502301",
+  "name": "新成生駅",
+  "kana": "しんなりう",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 43.97778,
+    "lng": 142.15917,
+    "precision": "approximate"
+  },
+  "opened": "1955-08-20",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1955年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shinnariu_eki.jpg",
+    "alt": "新成生駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shinnariu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新成生駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新成生駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

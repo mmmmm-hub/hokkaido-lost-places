@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11457365",
+  "name": "寒別駅",
+  "kana": "かんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "倶知安町",
+  "coordinates": {
+    "lat": 42.89631,
+    "lng": 140.83458,
+    "precision": "approximate"
+  },
+  "opened": "1919-11-15",
+  "closed": "1986-11-01",
+  "summary": "胆振線の駅。1919年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919-11-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E5%9B%BD%E9%89%84%E8%83%86%E6%8C%AF%E7%B7%9A%E5%AF%92%E5%88%A5%E9%A7%85%E8%B7%A1.JPG/960px-%E5%9B%BD%E9%89%84%E8%83%86%E6%8C%AF%E7%B7%9A%E5%AF%92%E5%88%A5%E9%A7%85%E8%B7%A1.JPG",
+    "alt": "寒別駅の写真",
+    "credit": "Own work / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E9%89%84%E8%83%86%E6%8C%AF%E7%B7%9A%E5%AF%92%E5%88%A5%E9%A7%85%E8%B7%A1.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "寒別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/寒別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "胆振線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

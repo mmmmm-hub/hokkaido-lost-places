@@ -1,0 +1,61 @@
+{
+  "id": "railway-q11527281",
+  "name": "東札幌駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05533,
+    "lng": 141.38386,
+    "precision": "approximate"
+  },
+  "opened": "1926-08-21",
+  "closed": "1986-11-01",
+  "summary": "駅。1926年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-08-21",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Higashisapporo_Station_Memorial_Object.jpg/960px-Higashisapporo_Station_Memorial_Object.jpg",
+    "alt": "東札幌駅の写真",
+    "credit": "Ozizo / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Higashisapporo_Station_Memorial_Object.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東札幌駅 (国鉄) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東札幌駅_(国鉄)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11527281 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11527281",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

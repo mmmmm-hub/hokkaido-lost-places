@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11408747",
+  "name": "南雨竜仮乗降場",
+  "kana": "みなみうりゅう",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "雨竜町",
+  "coordinates": {
+    "lat": 43.63142,
+    "lng": 141.87253,
+    "precision": "approximate"
+  },
+  "opened": "1956-11-16",
+  "closed": "1972-06-19",
+  "summary": "札沼線の仮乗降場。1956年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-11-16",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-06-19",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南雨竜仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南雨竜仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

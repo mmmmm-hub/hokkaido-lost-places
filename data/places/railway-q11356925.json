@@ -1,0 +1,54 @@
+{
+  "id": "railway-q11356925",
+  "name": "三笠駅",
+  "kana": "みかさ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.24092,
+    "lng": 141.87847,
+    "precision": "approximate"
+  },
+  "opened": "1882-11-13",
+  "closed": "1987-07-13",
+  "summary": "駅。1882年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1882-11-13",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-07-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Crawford_park.JPG/960px-Crawford_park.JPG",
+    "alt": "三笠駅の写真",
+    "credit": "100yen 14:56, 10 May 2007 (UTC) / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Crawford_park.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "三笠駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/三笠駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11401119",
+  "name": "北住吉駅",
+  "kana": "きたすみよし",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "今金町",
+  "coordinates": {
+    "lat": 42.4225,
+    "lng": 140.10478,
+    "precision": "approximate"
+  },
+  "opened": "1956-12-25",
+  "closed": "1987-03-16",
+  "summary": "瀬棚線の駅。1956年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/KitaSumiyoshi_eki.jpg",
+    "alt": "北住吉駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:KitaSumiyoshi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北住吉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北住吉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "瀬棚線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

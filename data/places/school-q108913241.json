@@ -1,0 +1,47 @@
+{
+  "id": "school-q108913241",
+  "name": "札幌市立真駒内南小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.98472,
+    "lng": 141.35544,
+    "precision": "approximate"
+  },
+  "opened": "1966",
+  "closed": "2012",
+  "summary": "札幌市にあった学校。1966年に開校し、2012年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1966",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2012",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌市立真駒内南小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌市立真駒内南小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

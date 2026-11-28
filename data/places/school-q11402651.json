@@ -1,0 +1,62 @@
+{
+  "id": "school-q11402651",
+  "name": "北海道増毛高等学校",
+  "kana": "ほっかいどうましけこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "増毛町",
+  "coordinates": {
+    "lat": 43.85178,
+    "lng": 141.51653,
+    "precision": "approximate"
+  },
+  "opened": "1940-03-06",
+  "closed": "2011-03-31",
+  "summary": "増毛町にあった学校。1940年に開校し、2011年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1940-03-06",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2011-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Monument_to_Closing_of_Mashike_High_School.jpg/960px-Monument_to_Closing_of_Mashike_High_School.jpg",
+    "alt": "北海道増毛高等学校の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monument_to_Closing_of_Mashike_High_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道増毛高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道増毛高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402651 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402651",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

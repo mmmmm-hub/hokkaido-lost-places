@@ -1,0 +1,53 @@
+{
+  "id": "school-q11579110",
+  "name": "登別大谷高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "登別市",
+  "coordinates": {
+    "lat": 42.40469,
+    "lng": 141.09669,
+    "precision": "approximate"
+  },
+  "opened": "1963-04",
+  "closed": "2013-03",
+  "summary": "登別市にあった学校。1963年に開校し、2013年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-04",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-03",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Noboribetsu_Otani_High_School.jpg/960px-Noboribetsu_Otani_High_School.jpg",
+    "alt": "登別大谷高等学校の写真",
+    "credit": "Ozizo / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Noboribetsu_Otani_High_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "登別大谷高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/登別大谷高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

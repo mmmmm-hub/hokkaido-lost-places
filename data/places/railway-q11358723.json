@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11358723",
+  "name": "上士幌駅",
+  "kana": "かみしほろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.16203,
+    "lng": 143.24772,
+    "precision": "approximate"
+  },
+  "opened": "1926-07-10",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1926年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-07-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kamishihoro_remains.jpg/960px-Kamishihoro_remains.jpg",
+    "alt": "上士幌駅の写真",
+    "credit": "Purplepumpkins / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamishihoro_remains.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上士幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上士幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

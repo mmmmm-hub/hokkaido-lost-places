@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11481747",
+  "name": "幌内住吉駅",
+  "kana": "ほろないすみよし",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.23194,
+    "lng": 141.88703,
+    "precision": "approximate"
+  },
+  "opened": "1950-01-20",
+  "closed": "1972-11-01",
+  "summary": "幌内線（支線）の駅。1950年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950-01-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幌内住吉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幌内住吉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "幌内線（支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "school-q11403019",
+  "name": "北海道網走向陽高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.02769,
+    "lng": 144.248,
+    "precision": "approximate"
+  },
+  "opened": "1922",
+  "closed": "2008-03-31",
+  "summary": "網走市にあった学校。1922年に開校し、2008年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2008-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道網走向陽高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道網走向陽高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

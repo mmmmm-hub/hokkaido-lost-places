@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11504242",
+  "name": "新釧路駅",
+  "kana": "しんくしろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.99283,
+    "lng": 144.39556,
+    "precision": "approximate"
+  },
+  "opened": "1923-01-17",
+  "closed": "1970-04-16",
+  "summary": "雄別本線の駅。1923年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-01-17",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-04-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Yubetsu_tetsudo_steam_locomotive_8722_20070410.jpg/960px-Yubetsu_tetsudo_steam_locomotive_8722_20070410.jpg",
+    "alt": "新釧路駅の写真",
+    "credit": "ja:User:Ooyubari9201 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yubetsu_tetsudo_steam_locomotive_8722_20070410.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新釧路駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新釧路駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "雄別本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

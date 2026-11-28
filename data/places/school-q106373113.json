@@ -1,0 +1,47 @@
+{
+  "id": "school-q106373113",
+  "name": "室蘭市立水元小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.37428,
+    "lng": 141.03274,
+    "precision": "approximate"
+  },
+  "opened": "1965-04-01",
+  "closed": "2020-03-31",
+  "summary": "室蘭市にあった学校。1965年に開校し、2020年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965-04-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "室蘭市立水元小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/室蘭市立水元小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

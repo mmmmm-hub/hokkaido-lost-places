@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11407927",
+  "name": "南本別駅",
+  "kana": "みなみほんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "本別町",
+  "coordinates": {
+    "lat": 43.10549,
+    "lng": 143.54991,
+    "precision": "approximate"
+  },
+  "opened": "1962-12-01",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1962年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/MinamiHonbetsu_eki.jpg/960px-MinamiHonbetsu_eki.jpg",
+    "alt": "南本別駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:MinamiHonbetsu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南本別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南本別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

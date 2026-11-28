@@ -1,0 +1,56 @@
+{
+  "id": "school-q11402552",
+  "name": "北海道中札内高等学校",
+  "kana": "ほっかいどうなかさつないこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "中札内村",
+  "coordinates": {
+    "lat": 42.69683,
+    "lng": 143.13856,
+    "precision": "approximate"
+  },
+  "opened": "1955",
+  "closed": "2008-03-31",
+  "summary": "中札内村にあった学校。1955年に開校し、2008年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2008-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中札内高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中札内高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402552 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402552",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

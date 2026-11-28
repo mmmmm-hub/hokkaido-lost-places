@@ -1,0 +1,55 @@
+{
+  "id": "school-q11403069",
+  "name": "北海道豊浦高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "豊浦町",
+  "coordinates": {
+    "lat": 42.58639,
+    "lng": 140.71528,
+    "precision": "approximate"
+  },
+  "opened": "1950-04-01",
+  "closed": "2006-03-31",
+  "summary": "豊浦町にあった学校。1950年に開校し、2006年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950-04-01",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2006-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道豊浦高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道豊浦高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11403069 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11403069",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q8189327",
+  "name": "安牛駅",
+  "kana": "やすうし",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "幌延町",
+  "coordinates": {
+    "lat": 44.94958,
+    "lng": 141.89417,
+    "precision": "approximate"
+  },
+  "opened": "1925-07-20",
+  "closed": "2021-03-13",
+  "summary": "宗谷本線の駅。1925年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-07-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Jr_Yasuushi_sta._20161021.jpg/960px-Jr_Yasuushi_sta._20161021.jpg",
+    "alt": "安牛駅の写真",
+    "credit": "IRishikawa521 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jr_Yasuushi_sta._20161021.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "安牛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/安牛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "宗谷本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

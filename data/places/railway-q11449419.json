@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11449419",
+  "name": "宇摩駅",
+  "kana": "うま",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "深川市",
+  "coordinates": {
+    "lat": 43.83444,
+    "lng": 142.08028,
+    "precision": "approximate"
+  },
+  "opened": "1955-08-20",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1955年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Shinmeisen_Uma_Station%27s_name_1996-08.jpg",
+    "alt": "宇摩駅の写真",
+    "credit": "ガタステノ / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shinmeisen_Uma_Station%27s_name_1996-08.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "宇摩駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/宇摩駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

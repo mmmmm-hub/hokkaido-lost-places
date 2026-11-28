@@ -1,0 +1,47 @@
+{
+  "id": "school-q11403013",
+  "name": "北海道紋別南高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.33831,
+    "lng": 143.35825,
+    "precision": "approximate"
+  },
+  "opened": "1956",
+  "closed": "2007-03-31",
+  "summary": "紋別市にあった学校。1956年に開校し、2007年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2007-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道紋別南高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道紋別南高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

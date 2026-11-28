@@ -1,0 +1,48 @@
+{
+  "id": "school-q21655146",
+  "name": "羅臼町立春松中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "nemuro",
+  "municipality": "羅臼町",
+  "coordinates": {
+    "lat": 43.97604,
+    "lng": 145.15192,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2018-03-25",
+  "summary": "羅臼町にあった学校。2018年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2018-03-25",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "羅臼町立春松中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/羅臼町立春松中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q21655146 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21655146",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

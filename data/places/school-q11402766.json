@@ -1,0 +1,55 @@
+{
+  "id": "school-q11402766",
+  "name": "北海道教育大学附属釧路中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.96256,
+    "lng": 144.44314,
+    "precision": "approximate"
+  },
+  "opened": "1969",
+  "closed": "2021-03-31",
+  "summary": "釧路市にあった学校。1969年に開校し、2021年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2021-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道教育大学附属釧路中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道教育大学附属釧路中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402766 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402766",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

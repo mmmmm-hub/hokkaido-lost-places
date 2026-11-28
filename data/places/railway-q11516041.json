@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11516041",
+  "name": "月寒駅",
+  "kana": "つきさっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.04061,
+    "lng": 141.40356,
+    "precision": "approximate"
+  },
+  "opened": "1926-08-21",
+  "closed": "1976-10-01",
+  "summary": "千歳線の駅。1926年に開業し、1976年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-08-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1976-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tsukisappu_station_monument.JPG/960px-Tsukisappu_station_monument.JPG",
+    "alt": "月寒駅の写真",
+    "credit": "Route275 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tsukisappu_station_monument.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "月寒駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/月寒駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "千歳線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

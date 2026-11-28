@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10932527",
+  "name": "多和駅",
+  "kana": "たわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "標茶町",
+  "coordinates": {
+    "lat": 43.32194,
+    "lng": 144.61306,
+    "precision": "approximate"
+  },
+  "opened": "1961-04-10",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1961年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1961-04-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tawa_eki.jpg",
+    "alt": "多和駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Tawa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "多和駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/多和駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

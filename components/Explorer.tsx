@@ -32,6 +32,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
   const [locating, setLocating] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const cardsRef = useRef<HTMLUListElement>(null);
+  const [view, setView] = useState<[number, number, number, number] | null>(null);
 
   const go = (f: Filters, p: string | null) => {
     const qs = [filtersToQuery(f), p ? `p=${encodeURIComponent(p)}` : ""].filter(Boolean).join("&");
@@ -49,6 +50,19 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
   const decades = useMemo(() => closedDecades(places), [places]);
   const extra = (filters.regions.length ? 1 : 0) + (filters.closedDecade !== null ? 1 : 0);
 
+  // カードの列は、地図に映っている範囲の場所だけ(多すぎると選べないので最大50件)
+  const inView = useMemo(() => {
+    const list = view
+      ? visible.filter((p) => p.coordinates.lng >= view[0] && p.coordinates.lng <= view[2] && p.coordinates.lat >= view[1] && p.coordinates.lat <= view[3])
+      : visible;
+    const sel = selectedId ? visible.find((p) => p.id === selectedId) : undefined;
+    const top = list.slice(0, 50);
+    return sel && !top.includes(sel) ? [sel, ...top] : top;
+  }, [visible, view, selectedId]);
+  const inViewTotal = view
+    ? visible.filter((p) => p.coordinates.lng >= view[0] && p.coordinates.lng <= view[2] && p.coordinates.lat >= view[1] && p.coordinates.lat <= view[3]).length
+    : visible.length;
+
   // 地図のピンを選んだら、対応するカードを見える位置へ
   useEffect(() => {
     const card = cardsRef.current?.querySelector<HTMLElement>(`[data-id="${selectedId}"]`);
@@ -63,7 +77,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
       top: scroller === list ? 0 : c.top - s.top - 8,
       behavior: "smooth",
     });
-  }, [selectedId, visible]);
+  }, [selectedId, inView]);
 
   const locate = () => {
     if (here) {
@@ -125,6 +139,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
       <div className={styles.map}>
         <MapView
           places={visible}
+          onViewChange={setView}
           selectedId={selectedId}
           onSelect={select}
           userLocation={here}
@@ -148,7 +163,9 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
       </div>
 
       <div className={styles.cards}>
-        <h2 className="visually-hidden">表示している場所 {visible.length}件</h2>
+        <h2 className={styles.cardsHead}>
+          地図の範囲に <strong className="t-num">{inViewTotal}</strong>件{inViewTotal > 50 ? "(人気の50件を表示)" : ""}
+        </h2>
         {visible.length === 0 ? (
           <div className={styles.none}>
             <SearchX size={24} aria-hidden="true" />
@@ -159,7 +176,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
           </div>
         ) : (
           <ul ref={cardsRef}>
-            {visible.map((p) => (
+            {inView.map((p) => (
               <li key={p.id} data-id={p.id} className={styles.card} data-selected={p.id === selectedId}>
                 <Link href={`/places/${p.id}`} className={styles.cardMain}>
                   <Photo place={p} size="thumb" />

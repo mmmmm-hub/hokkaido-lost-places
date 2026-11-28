@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11472011",
+  "name": "岡女堂駅",
+  "kana": "おかめどう",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "本別町",
+  "coordinates": {
+    "lat": 43.1108,
+    "lng": 143.59468,
+    "precision": "approximate"
+  },
+  "opened": "1995-09-04",
+  "closed": "2006-04-21",
+  "summary": "ふるさと銀河線の駅。1995年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1995-09-04",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-04-21",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_platform_of_Okamedo_sta_Hokkaido%2C_JAPAN.jpg/960px-The_platform_of_Okamedo_sta_Hokkaido%2C_JAPAN.jpg",
+    "alt": "岡女堂駅の写真",
+    "credit": "Kei365 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_platform_of_Okamedo_sta_Hokkaido,_JAPAN.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "岡女堂駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/岡女堂駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ふるさと銀河線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

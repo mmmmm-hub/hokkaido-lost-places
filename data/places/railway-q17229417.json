@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17229417",
+  "name": "中音更駅",
+  "kana": "なかおとふけ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.18044,
+    "lng": 143.20969,
+    "precision": "approximate"
+  },
+  "opened": "1929-11-26",
+  "closed": "1949-09-01",
+  "summary": "北海道拓殖鉄道線の駅。1929年に開業し、1949年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-11-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1949-09-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中音更駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中音更駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "北海道拓殖鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

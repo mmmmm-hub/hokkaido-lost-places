@@ -1,0 +1,55 @@
+{
+  "id": "facility-q11404026",
+  "name": "北見市立瑞穂小中学校",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.88842,
+    "lng": 143.63314,
+    "precision": "approximate"
+  },
+  "opened": "2006-03-05",
+  "closed": "2018-03-31",
+  "summary": "北見市にあった施設。2006年に開設し、2018年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006-03-05",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2018-03-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見市立瑞穂小中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見市立瑞穂小中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11404026 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11404026",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

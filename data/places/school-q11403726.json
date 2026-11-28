@@ -1,0 +1,55 @@
+{
+  "id": "school-q11403726",
+  "name": "北海道風連高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.2915,
+    "lng": 142.42786,
+    "precision": "approximate"
+  },
+  "opened": "1950-11-13",
+  "closed": "2010-03-31",
+  "summary": "名寄市にあった学校。1950年に開校し、2010年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950-11-13",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2010-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道風連高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道風連高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11403726 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11403726",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

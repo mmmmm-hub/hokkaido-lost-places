@@ -1,0 +1,55 @@
+{
+  "id": "school-q11403682",
+  "name": "北海道遠軽郁凌高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 44.04689,
+    "lng": 143.50678,
+    "precision": "approximate"
+  },
+  "opened": "1955",
+  "closed": "2009-03-31",
+  "summary": "遠軽町にあった学校。1955年に開校し、2009年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955",
+      "label": "開校",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2009-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道遠軽郁凌高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道遠軽郁凌高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11403682 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11403682",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

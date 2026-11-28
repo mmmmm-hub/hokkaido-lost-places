@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11400861",
+  "name": "北上徳富駅",
+  "kana": "きたかみとっぷえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "新十津川町",
+  "coordinates": {
+    "lat": 43.60983,
+    "lng": 141.86192,
+    "precision": "approximate"
+  },
+  "opened": "1956-11-16",
+  "closed": "1972-06-19",
+  "summary": "駅。1956年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-11-16",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1972-06-19",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北上徳富駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北上徳富駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11400861 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11400861",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

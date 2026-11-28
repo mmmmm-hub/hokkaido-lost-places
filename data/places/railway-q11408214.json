@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11408214",
+  "name": "南清水沢駅",
+  "kana": "みなみしみずさわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 42.98527,
+    "lng": 142.00661,
+    "precision": "approximate"
+  },
+  "opened": "1962-12-25",
+  "closed": "2019-04-01",
+  "summary": "石勝線（夕張支線）の駅。1962年に開業し、2019年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Minami-shimizusawa_station01.JPG/960px-Minami-shimizusawa_station01.JPG",
+    "alt": "南清水沢駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Minami-shimizusawa_station01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "南清水沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/南清水沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石勝線（夕張支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

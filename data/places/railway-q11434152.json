@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11434152",
+  "name": "大夕張炭山駅",
+  "kana": "おおゆうばりたんざん",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.09128,
+    "lng": 142.09842,
+    "precision": "approximate"
+  },
+  "opened": "1929-01-22",
+  "closed": "1973-12-16",
+  "summary": "大夕張鉄道線の駅。1929年に開業し、1973年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-01-22",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1973-12-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ooyubarikogyosho.JPG",
+    "alt": "大夕張炭山駅の写真",
+    "credit": "投稿者名の記載なし / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ooyubarikogyosho.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大夕張炭山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大夕張炭山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "大夕張鉄道線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q898803",
+  "name": "下金山駅",
+  "kana": "しもかなやま",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "南富良野町",
+  "coordinates": {
+    "lat": 43.19731,
+    "lng": 142.41542,
+    "precision": "approximate"
+  },
+  "opened": "1913-10-01",
+  "closed": "2024-04-01",
+  "summary": "根室本線の駅。1913年に開業し、2024年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/JRH_Shimokanayama-STA.jpg/960px-JRH_Shimokanayama-STA.jpg",
+    "alt": "下金山駅の写真",
+    "credit": "MaedaAkihiko / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JRH_Shimokanayama-STA.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "下金山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/下金山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

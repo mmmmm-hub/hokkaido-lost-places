@@ -1,0 +1,53 @@
+{
+  "id": "school-q11402700",
+  "name": "北海道小樽商業高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.19042,
+    "lng": 140.98267,
+    "precision": "approximate"
+  },
+  "opened": "1913",
+  "closed": "2020-03-31",
+  "summary": "小樽市にあった学校。1913年に開校し、2020年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Otaru_syogyo.JPG/960px-Otaru_syogyo.JPG",
+    "alt": "北海道小樽商業高等学校の写真",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Otaru_syogyo.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小樽商業高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小樽商業高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

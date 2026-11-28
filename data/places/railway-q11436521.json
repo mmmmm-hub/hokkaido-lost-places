@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11436521",
+  "name": "大樹駅",
+  "kana": "たいき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "大樹町",
+  "coordinates": {
+    "lat": 42.48833,
+    "lng": 143.27533,
+    "precision": "approximate"
+  },
+  "opened": "1930-10-10",
+  "closed": "1987-02-02",
+  "summary": "広尾線の駅。1930年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1930-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/JNR_Taiki_sta_001.jpg/960px-JNR_Taiki_sta_001.jpg",
+    "alt": "大樹駅の写真",
+    "credit": "東京特許許可局 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JNR_Taiki_sta_001.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大樹駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大樹駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

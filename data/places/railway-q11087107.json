@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11087107",
+  "name": "旭浜駅",
+  "kana": "あさひはま",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "長万部町",
+  "coordinates": {
+    "lat": 42.54933,
+    "lng": 140.41606,
+    "precision": "approximate"
+  },
+  "opened": "1969-09-20",
+  "closed": "2006-03-18",
+  "summary": "■室蘭本線の駅。1969年に開業し、2006年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969-09-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2006-03-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Asahihama.JPG",
+    "alt": "旭浜駅の写真",
+    "credit": "Laurel04spl at Japanese Wikipedia / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Asahihama.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭浜駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭浜駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "■室蘭本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

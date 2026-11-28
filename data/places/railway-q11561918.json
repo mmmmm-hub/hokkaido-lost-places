@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11561918",
+  "name": "渡島知内駅",
+  "kana": "おしましりうち",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "知内町",
+  "coordinates": {
+    "lat": 41.60583,
+    "lng": 140.42436,
+    "precision": "approximate"
+  },
+  "opened": "1937-10-12",
+  "closed": "1988-02-01",
+  "summary": "松前線の駅。1937年に開業し、1988年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-10-12",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/OshimaShiriuchi_eki.jpg",
+    "alt": "渡島知内駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:OshimaShiriuchi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "渡島知内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/渡島知内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "松前線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

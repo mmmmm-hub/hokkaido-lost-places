@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11397776",
+  "name": "前田駅",
+  "kana": "まえだえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "共和町",
+  "coordinates": {
+    "lat": 42.99111,
+    "lng": 140.57756,
+    "precision": "approximate"
+  },
+  "opened": "1912-11-01",
+  "closed": "1985-07-01",
+  "summary": "駅。1912年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1912-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "前田駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/前田駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11397776 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11397776",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

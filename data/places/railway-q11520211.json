@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11520211",
+  "name": "本岐駅",
+  "kana": "ほんき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "津別町",
+  "coordinates": {
+    "lat": 43.64875,
+    "lng": 143.99186,
+    "precision": "approximate"
+  },
+  "opened": "1925-11-15",
+  "closed": "1985-04-01",
+  "summary": "相生線の駅。1925年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-11-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Honki_eki.jpg",
+    "alt": "本岐駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Honki_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "本岐駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/本岐駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "相生線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

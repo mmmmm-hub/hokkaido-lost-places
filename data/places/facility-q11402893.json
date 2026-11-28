@@ -1,0 +1,54 @@
+{
+  "id": "facility-q11402893",
+  "name": "北海道済生会西小樽病院",
+  "kana": "ほっかいどうさいせいかいにしおたるびょういん",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.21528,
+    "lng": 140.98194,
+    "precision": "approximate"
+  },
+  "opened": "2002-10-01",
+  "closed": "2020-08-31",
+  "summary": "小樽市にあった施設。2002年に開設し、2020年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2002-10-01",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-08-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Saiseikai_Nishi_Otaru_Hospital.jpg/960px-Saiseikai_Nishi_Otaru_Hospital.jpg",
+    "alt": "北海道済生会西小樽病院の写真",
+    "credit": "Ozizo / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Saiseikai_Nishi_Otaru_Hospital.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道済生会西小樽病院 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道済生会西小樽病院",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

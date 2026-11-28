@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11543703",
+  "name": "樽岸駅",
+  "kana": "たるきし",
+  "aliases": [],
+  "category": "railway",
+  "region": "shiribeshi",
+  "municipality": "寿都町",
+  "coordinates": {
+    "lat": 42.76631,
+    "lng": 140.24822,
+    "precision": "approximate"
+  },
+  "opened": "1920-10-24",
+  "closed": "1972-05-11",
+  "summary": "寿都鉄道の駅。1920年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1920-10-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-05-11",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "樽岸駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/樽岸駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "寿都鉄道"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

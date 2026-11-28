@@ -1,0 +1,54 @@
+{
+  "id": "school-q11402843",
+  "name": "北海道札幌稲西高等学校",
+  "kana": "ほっかいどうさっぽろとうせいこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.14328,
+    "lng": 141.19928,
+    "precision": "approximate"
+  },
+  "opened": "1983-04-01",
+  "closed": "2013-03-31",
+  "summary": "札幌市にあった学校。1983年に開校し、2013年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1983-04-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hokkaido-Sapporo-Tohsei.H-school01.JPG/960px-Hokkaido-Sapporo-Tohsei.H-school01.JPG",
+    "alt": "北海道札幌稲西高等学校の写真",
+    "credit": "RJD / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido-Sapporo-Tohsei.H-school01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道札幌稲西高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道札幌稲西高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

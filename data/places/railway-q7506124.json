@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7506124",
+  "name": "将軍山駅",
+  "kana": "しょうぐんざん",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "当麻町",
+  "coordinates": {
+    "lat": 43.85729,
+    "lng": 142.52154,
+    "precision": "approximate"
+  },
+  "opened": "1960-05-02",
+  "closed": "2021-03-13",
+  "summary": "石北本線の駅。1960年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-05-02",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-13",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/JR_Sekihoku-Main-Line_Shogunzan_Station_Overall.jpg/960px-JR_Sekihoku-Main-Line_Shogunzan_Station_Overall.jpg",
+    "alt": "将軍山駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sekihoku-Main-Line_Shogunzan_Station_Overall.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "将軍山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/将軍山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

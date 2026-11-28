@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11613312",
+  "name": "臼谷駅",
+  "kana": "うすや",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "小平町",
+  "coordinates": {
+    "lat": 43.99944,
+    "lng": 141.65625,
+    "precision": "approximate"
+  },
+  "opened": "1947-12-25",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1947年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Usuya_eki.jpg",
+    "alt": "臼谷駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Usuya_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "臼谷駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/臼谷駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

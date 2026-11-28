@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11522640",
+  "name": "材木町駅",
+  "kana": "ざいもくちょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.98869,
+    "lng": 144.39844,
+    "precision": "approximate"
+  },
+  "opened": "1961-05-24",
+  "closed": "1963-11-01",
+  "summary": "釧路臨港鉄道の駅。1961年に開業し、1963年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1961-05-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1963-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kusiro_zaimokutyou_sta._001.jpg/960px-Kusiro_zaimokutyou_sta._001.jpg",
+    "alt": "材木町駅の写真",
+    "credit": "ゆずかわしゅうと / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kusiro_zaimokutyou_sta._001.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "材木町駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/材木町駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "釧路臨港鉄道"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "school-q11402685",
+  "name": "北海道室蘭商業高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.36131,
+    "lng": 141.00694,
+    "precision": "approximate"
+  },
+  "opened": "1923",
+  "closed": "2008-03-31",
+  "summary": "室蘭市にあった学校。1923年に開校し、2008年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2008-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hokkaido_Muroran_Commercial_High_School.jpg",
+    "alt": "北海道室蘭商業高等学校の写真",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Muroran_Commercial_High_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道室蘭商業高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道室蘭商業高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}
