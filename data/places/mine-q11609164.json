@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "1966",
-  "summary": "岩見沢市にあった鉱山。1966年に閉山した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "岩見沢市栗沢町にあった北炭の炭鉱。1918年に開かれ、万字線で石炭を運んだ。1966年に閉山した。",
+  "currentStatus": "施設の多くは解体された。",
+  "nowShort": "施設の多くは解体",
   "timeline": [
     {
       "date": "1966",
@@ -34,7 +35,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

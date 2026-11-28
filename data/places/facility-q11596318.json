@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "2006-03-21",
-  "summary": "稚内市にあったスキー場。2006年に閉鎖した。",
+  "summary": "稚内公園の中にあったスキー場。老朽化のため2006年に廃止された。",
   "currentStatus": "今のようすは、まだ確認していません。",
+  "nowShort": "確認できていない",
   "timeline": [
     {
       "date": "2006-03-21",
@@ -34,7 +35,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

@@ -12,8 +12,9 @@
   },
   "opened": "2009-03-26",
   "closed": "2020-05-17",
-  "summary": "札幌市にあった商業施設。2009年に開設し、2020年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "すすきのにあった商業施設。2009年に開業し、2020年に閉じて建て替えられた。",
+  "currentStatus": "跡地には2023年11月に「COCONO SUSUKINO」が開業した。",
+  "nowShort": "COCONO SUSUKINOに",
   "timeline": [
     {
       "date": "2009-03-26",
@@ -47,7 +48,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

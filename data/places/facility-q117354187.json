@@ -13,8 +13,9 @@
   },
   "opened": "1965",
   "closed": "2023-03-31",
-  "summary": "小樽市にあった施設。1965年に開設し、2023年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "小樽市花園にあった、北海道で最も古い鉄道高架下の飲食店街。2023年に閉じた。",
+  "currentStatus": "古い高架橋の補修や耐震工事のため、閉じることになった。",
+  "nowShort": "高架の工事で閉鎖",
   "timeline": [
     {
       "date": "1965",
@@ -56,7 +57,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

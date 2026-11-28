@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "2024",
-  "summary": "東川町にあった施設。2024年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "天人峡温泉にあった老舗の旅館。2018年に休館し、再開されないまま残った。",
+  "currentStatus": "自治体の判断で撤去が決まり、2024年12月までに建物は解体された。",
+  "nowShort": "解体された",
   "timeline": [
     {
       "date": "2024",
@@ -48,7 +49,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

@@ -13,8 +13,9 @@
   },
   "opened": null,
   "closed": "1990-03",
-  "summary": "夕張市にあった鉱山。1990年に閉山した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "夕張市南部にあった三菱の炭鉱。最新の機械を使ったが、1985年のガス爆発事故を経て1990年に閉山した。",
+  "currentStatus": "ダム工事にあわせて、旧炭住街はすべて撤去された。",
+  "nowShort": "炭住街は撤去された",
   "timeline": [
     {
       "date": "1990-03",
@@ -41,7 +42,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

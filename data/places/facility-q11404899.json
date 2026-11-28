@@ -13,8 +13,9 @@
   },
   "opened": null,
   "closed": "2013-02-01",
-  "summary": "浦幌町にあった施設。2013年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "浦幌町にあった、船の位置を知らせる電波「ロランC」の送信所。巨大な鉄塔があった。2013年に廃止された。",
+  "currentStatus": "2013年2月、鉄塔を支えるワイヤーを爆破して倒し、解体した。",
+  "nowShort": "鉄塔は爆破解体",
   "timeline": [
     {
       "date": "2013-02-01",
@@ -43,7 +44,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

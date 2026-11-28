@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "2014-03",
-  "summary": "旭川市にあった施設。2014年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "旭川市にあった東海大学のキャンパス。もとは工芸短期大学で、のちに北海道東海大学のキャンパスになった。2014年に閉じた。",
+  "currentStatus": "跡地は旭川市に寄付されたが、長く使い道が決まらなかった。",
+  "nowShort": "跡地は旭川市に",
   "timeline": [
     {
       "date": "2014-03",
@@ -48,7 +49,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

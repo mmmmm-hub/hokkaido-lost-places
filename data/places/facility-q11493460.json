@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "2013-12-31",
-  "summary": "愛別町にあった施設。2013年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "愛別町にあった、小型機専用の飛行場。2013年に閉鎖した。",
+  "currentStatus": "今は車のドラッグレースの会場として使われている。",
+  "nowShort": "ドラッグレース会場に",
   "timeline": [
     {
       "date": "2013-12-31",
@@ -48,7 +49,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

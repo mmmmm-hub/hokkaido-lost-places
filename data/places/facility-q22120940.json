@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "1945",
-  "summary": "札幌市にあった空港。1945年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "札幌市北区の北24条付近にあった飛行場。戦前は北海道と東京を結ぶただ一つの空の路線があった。1945年の終戦とともに閉鎖された。",
+  "currentStatus": "戦後、跡地では進駐軍が落下傘の訓練をした。",
+  "nowShort": "進駐軍の訓練に使われた",
   "timeline": [
     {
       "date": "1945",
@@ -40,7 +41,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

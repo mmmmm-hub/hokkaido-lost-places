@@ -3,7 +3,7 @@
   "name": "元山",
   "kana": "もとやま",
   "aliases": [],
-  "category": "facility",
+  "category": "settlement",
   "region": "ishikari",
   "municipality": "札幌市",
   "coordinates": {
@@ -13,8 +13,9 @@
   },
   "opened": "1914",
   "closed": "2006",
-  "summary": "札幌市にあった施設。1914年に開設し、2006年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "豊羽鉱山の事業所が置かれた、札幌市南区定山渓の鉱山の町。最盛期には定山渓温泉よりもにぎわったという。鉱山の閉山とともに町は消えた。",
+  "currentStatus": "集落はなくなり、建物もすべて解体された。",
+  "nowShort": "建物はすべて解体",
   "timeline": [
     {
       "date": "1914",
@@ -56,7 +57,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

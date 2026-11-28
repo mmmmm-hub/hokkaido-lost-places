@@ -11,23 +11,31 @@
     "lng": 141.4125,
     "precision": "approximate"
   },
-  "opened": "1972",
-  "closed": "2018",
-  "summary": "札幌市にあった施設。1972年に開設し、2018年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "opened": "1972-07",
+  "closed": "2016-03-31",
+  "summary": "札幌市豊平区にあった道立の展示施設。「月寒グリーンドーム」の愛称で、展示会やコンサートに使われた。2016年に閉鎖した。",
+  "currentStatus": "建物は2018年までに解体され、跡地には商業施設「ブランチ札幌月寒」ができた。",
+  "nowShort": "ブランチ札幌月寒に",
   "timeline": [
     {
-      "date": "1972",
-      "label": "開設",
+      "date": "1972-07",
+      "label": "開場",
       "sourceIds": [
-        "s2"
+        "s1"
       ]
     },
     {
-      "date": "2018",
+      "date": "2016-03-31",
       "label": "閉鎖",
       "sourceIds": [
-        "s2"
+        "s1"
+      ]
+    },
+    {
+      "date": "2018-04",
+      "label": "このころまでに建物を解体",
+      "sourceIds": [
+        "s1"
       ]
     }
   ],
@@ -43,20 +51,12 @@
       "title": "北海道立産業共進会場 - Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/北海道立産業共進会場",
       "publisher": "ウィキペディア日本語版",
-      "accessed": "2026-11-28",
-      "note": "名前と位置の出典"
-    },
-    {
-      "id": "s2",
-      "title": "Q7850080 - Wikidata",
-      "url": "https://www.wikidata.org/wiki/Q7850080",
-      "publisher": "ウィキデータ",
       "accessed": "2026-11-28"
     }
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

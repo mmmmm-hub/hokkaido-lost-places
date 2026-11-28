@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "2006-02",
-  "summary": "鷹栖町にあったスキー場。2006年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "旭川市が運営していた、鷹栖町の市民スキー場。お金の問題で2006年に閉鎖した。",
+  "currentStatus": "跡地は一部を自然公園にし、残りを森に戻す方向で検討された。",
+  "nowShort": "森に戻す方向",
   "timeline": [
     {
       "date": "2006-02",
@@ -40,7 +41,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

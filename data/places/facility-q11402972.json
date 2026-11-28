@@ -13,8 +13,9 @@
   },
   "opened": "1948",
   "closed": "2011",
-  "summary": "紋別市にあった施設。1948年に開設し、2011年に閉鎖した。",
+  "summary": "紋別市にあった道立の病院。看護学校に併設していた。2011年に廃止された。",
   "currentStatus": "今のようすは、まだ確認していません。",
+  "nowShort": "確認できていない",
   "timeline": [
     {
       "date": "1948",
@@ -42,7 +43,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

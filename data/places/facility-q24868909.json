@@ -10,14 +10,22 @@
     "lng": 141.35016,
     "precision": "approximate"
   },
-  "opened": null,
-  "closed": "1977",
-  "summary": "札幌市にあった商業施設。1977年に閉鎖した。",
+  "opened": "1977",
+  "closed": "2014",
+  "summary": "札幌・狸小路6丁目にあった、ロシア料理の店と酒場。1977年に開店し、長く愛されたが2014年に閉店した。",
   "currentStatus": "今のようすは、まだ確認していません。",
+  "nowShort": "確認できていない",
   "timeline": [
     {
       "date": "1977",
-      "label": "閉鎖",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014",
+      "label": "閉店",
       "sourceIds": [
         "s1"
       ]
@@ -34,7 +42,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

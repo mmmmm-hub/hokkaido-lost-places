@@ -12,8 +12,9 @@
   },
   "opened": "1974",
   "closed": "2015",
-  "summary": "和寒町にあった施設。1974年に開設し、2015年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "塩狩峠の近く、和寒町にあったユースホステル。旅人の宿として親しまれた。",
+  "currentStatus": "閉館後しばらく放置され、2015年秋に解体された。",
+  "nowShort": "解体された",
   "timeline": [
     {
       "date": "1974",
@@ -55,7 +56,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

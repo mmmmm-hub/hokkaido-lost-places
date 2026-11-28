@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "2014-11-30",
-  "summary": "小樽市にあった施設。2014年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "小樽市にあった市立病院。2014年に市立小樽病院と一つになり、小樽市立病院になった。",
+  "currentStatus": "役割は小樽市立病院に引き継がれた。",
+  "nowShort": "小樽市立病院に統合",
   "timeline": [
     {
       "date": "2014-11-30",
@@ -48,7 +49,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

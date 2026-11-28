@@ -12,8 +12,9 @@
   },
   "opened": null,
   "closed": "1943",
-  "summary": "恵庭市にあった鉱山。1943年に閉山した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "恵庭市の漁川の上流にあった金山。1939年から本格的に掘ったが、国の方針で1943年に閉山した。",
+  "currentStatus": "山の中に小学校の跡や、社宅が並んでいた平地が残る。",
+  "nowShort": "山中に町の跡が残る",
   "timeline": [
     {
       "date": "1943",
@@ -34,7 +35,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

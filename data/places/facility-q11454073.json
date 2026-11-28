@@ -12,8 +12,9 @@
   },
   "opened": "2005-04-23",
   "closed": "2018-09-30",
-  "summary": "伊達市にあった博物館。2005年に開設し、2018年に閉鎖した。",
+  "summary": "伊達市にあった、作家宮尾登美子の文学館。2018年に閉館した。",
   "currentStatus": "今のようすは、まだ確認していません。",
+  "nowShort": "確認できていない",
   "timeline": [
     {
       "date": "2005-04-23",
@@ -47,7 +48,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }

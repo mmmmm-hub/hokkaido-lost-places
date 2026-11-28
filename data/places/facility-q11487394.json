@@ -13,8 +13,9 @@
   },
   "opened": null,
   "closed": "2009-09-24",
-  "summary": "弟子屈町にあった空港。2009年に閉鎖した。",
-  "currentStatus": "今のようすは、まだ確認していません。",
+  "summary": "弟子屈町の摩周温泉の外れにあった、全国でただ一つの町営の飛行場。2009年に廃止された。",
+  "currentStatus": "かつてのターミナルと格納庫は残っている。",
+  "nowShort": "ターミナルが残る",
   "timeline": [
     {
       "date": "2009-09-24",
@@ -41,7 +42,7 @@
   ],
   "disputes": [],
   "tags": [],
-  "review": "auto",
+  "review": "checked",
   "createdAt": "2026-11-28",
   "updatedAt": "2026-11-28"
 }
