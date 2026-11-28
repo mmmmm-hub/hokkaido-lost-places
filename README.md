@@ -1,7 +1,6 @@
 # 北海道 消えた場所アーカイブ
 
-<!-- 公開したら、次の行の OWNER をリポジトリの持ち主に変えて、コメントを外す -->
-<!-- [![CI](https://github.com/OWNER/hokkaido-lost-places/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/hokkaido-lost-places/actions/workflows/ci.yml) -->
+[![CI](https://github.com/mmmmm-hub/hokkaido-lost-places/actions/workflows/ci.yml/badge.svg)](https://github.com/mmmmm-hub/hokkaido-lost-places/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d4b70.svg)](LICENSE)
 [![Tests: Vitest](https://img.shields.io/badge/tests-Vitest-1d4b70.svg)](test/)
 [![Node.js 20.9+](https://img.shields.io/badge/node-%3E%3D20.9-1d4b70.svg)](package.json)
@@ -16,7 +15,7 @@
   <img src="docs/images/detail-mobile.jpg" alt="スマホでの詳細画面。夕張北高校の閉校日が出典によって違うことを、両方の日付と出典で示している" width="200">
 </p>
 
-**デモ:** 準備中(公開したらここに URL を書きます)
+**デモ:** https://mmmmm-hub.github.io/hokkaido-lost-places/
 
 ## 目的
 
@@ -43,7 +42,7 @@
 必要なもの: Node.js 20.9 以上、npm
 
 ```sh
-git clone https://github.com/OWNER/hokkaido-lost-places.git
+git clone https://github.com/mmmmm-hub/hokkaido-lost-places.git
 cd hokkaido-lost-places
 npm ci
 npm run dev
@@ -59,7 +58,7 @@ http://localhost:3141 を開きます。
 | `npm run check` | 型チェック・データ検査・テストをまとめて実行 |
 | `npm run build` / `npm start` | 本番ビルドと起動 |
 
-公開するときは、Node.js が動く環境(Vercel など)に置きます。`NEXT_PUBLIC_REPO_URL` にこのリポジトリの URL を入れると、詳細ページに「誤りを報告する」ボタンが出ます。
+デモは GitHub Pages に静的ファイルとして書き出しています(`.github/workflows/pages.yml`。`main` への push で更新。確認画面は含みません)。Node.js が動く環境(Vercel など)にも置けます。`NEXT_PUBLIC_REPO_URL` にこのリポジトリの URL を入れると、詳細ページに「誤りを報告する」ボタンが出ます。
 
 ## データの追加方法
 
