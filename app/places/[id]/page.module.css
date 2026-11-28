@@ -1,0 +1,246 @@
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--fs-sm);
+  color: var(--c-text-sub);
+}
+
+.crumbs li[aria-current="page"] {
+  color: var(--c-text);
+}
+
+.header {
+  margin-top: var(--s-3);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+  margin-bottom: var(--s-1);
+}
+
+.facts {
+  display: grid;
+  gap: var(--s-1);
+  margin-top: var(--s-2);
+  font-size: var(--fs-sm);
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: 7em 1fr;
+  gap: var(--s-2);
+}
+
+.facts dt {
+  color: var(--c-text-sub);
+}
+
+.facts dd .t-muted {
+  margin-left: 4px;
+}
+
+.columns {
+  display: grid;
+  gap: var(--s-4);
+  margin-top: var(--s-4);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  min-width: 0;
+}
+
+.noticeTitle {
+  font-size: var(--fs-md);
+  color: var(--c-accent);
+  margin-bottom: 4px;
+}
+
+.disputes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.disputeField {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.disputeNote {
+  margin-top: 4px;
+  color: var(--c-text-sub);
+}
+
+.refs {
+  margin-left: 4px;
+}
+
+.ref {
+  font-size: var(--fs-xs);
+  text-decoration: none;
+  vertical-align: 1px;
+  margin-right: 2px;
+}
+
+.ref:hover {
+  text-decoration: underline;
+}
+
+/* 年表: 左に日付、右に出来事。開設・閉鎖は塗りつぶしの点で目立たせる */
+.timeline {
+  margin-top: var(--s-2);
+  border-left: 2px solid var(--c-line);
+  margin-left: 4px;
+}
+
+.event {
+  position: relative;
+  display: grid;
+  gap: 0;
+  padding: 0 0 var(--s-2) var(--s-3);
+}
+
+.event::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 7px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--c-base);
+  border-radius: 50%;
+  background: var(--c-surface);
+}
+
+.event[data-milestone="true"]::before {
+  background: var(--c-base);
+}
+
+.eventDate {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--c-base-strong);
+}
+
+.eventBody {
+  font-size: var(--fs-md);
+}
+
+.sourceMeta {
+  display: block;
+}
+
+.sources ol {
+  margin-top: var(--s-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.source {
+  display: grid;
+  grid-template-columns: 2.5em 1fr;
+  font-size: var(--fs-sm);
+  scroll-margin-top: 96px;
+}
+
+.source:target {
+  background: var(--c-base-tint);
+}
+
+.sourceNum {
+  color: var(--c-text-sub);
+}
+
+.sourceLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.sourceLink svg {
+  flex: none;
+}
+
+.report {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-1);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--c-line);
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.sideTitle {
+  font-size: var(--fs-md);
+}
+
+.mapBox {
+  height: 240px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.near {
+  display: grid;
+  grid-template-columns: 16px 1fr auto;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: var(--s-6);
+  border-bottom: 1px solid var(--c-line);
+  text-decoration: none;
+}
+
+.nearMark {
+  color: var(--c-base);
+}
+
+.nearName {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.near:hover .nearName {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .event {
+    grid-template-columns: 9.5em 1fr;
+    gap: var(--s-2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: var(--s-6);
+    align-items: start;
+  }
+  .side {
+    position: sticky;
+    top: calc(65px + var(--s-3));
+  }
+  .mapBox {
+    height: 280px;
+  }
+}

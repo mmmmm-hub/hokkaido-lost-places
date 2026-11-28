@@ -1,0 +1,247 @@
+/*
+ * スマホ: 見出し → 絞り込み(開閉)→ 地図 → 選んだ場所 → タイムマシン → 一覧 の縦並び
+ *   (地図を早く見せ、年のつまみは地図のすぐ下で動かせるようにする)
+ * PC(1024px〜): 左に「見出し・絞り込み・タイムマシン・一覧」、右に地図を画面いっぱいに
+ */
+.explorer {
+  display: flex;
+  flex-direction: column;
+}
+
+.aside {
+  display: contents;
+}
+
+.head {
+  order: 1;
+  padding: var(--s-2) var(--s-2) 0;
+}
+
+@media (max-width: 1023px) {
+  /* 見出しは1行で、その下に「件数」と「絞り込み」ボタンを横に並べる */
+  .head {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: var(--s-1) var(--s-2);
+  }
+  .title {
+    grid-column: 1 / -1;
+  }
+  .count {
+    margin-top: 0;
+  }
+  .headActions {
+    margin-top: 0;
+  }
+}
+
+.title {
+  font-size: var(--fs-lg);
+}
+
+.count {
+  margin-top: 4px;
+  font-size: var(--fs-sm);
+  color: var(--c-text-sub);
+}
+
+.count strong {
+  color: var(--c-text);
+}
+
+.headActions {
+  display: flex;
+  gap: var(--s-1);
+  margin-top: var(--s-2);
+}
+
+.filters {
+  order: 2;
+  display: none;
+  padding: var(--s-2) var(--s-2) 0;
+}
+
+.filters[data-open="true"] {
+  display: block;
+}
+
+.mapArea {
+  order: 3;
+  position: relative;
+  margin-top: var(--s-2);
+}
+
+.time {
+  order: 4;
+  padding: var(--s-2);
+}
+
+.mapBox {
+  height: 52svh;
+  min-height: 300px;
+  border-top: 1px solid var(--c-line);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.list {
+  order: 5;
+  padding: 0 var(--s-2) var(--s-4);
+}
+
+.rowButton {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--c-line);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.rowButton[aria-pressed="true"] {
+  box-shadow: inset 4px 0 0 var(--c-accent);
+  padding-left: var(--s-1);
+}
+
+.selected {
+  padding: var(--s-2);
+  border-bottom: 1px solid var(--c-line);
+  background: var(--c-surface);
+}
+
+.selectedHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.close {
+  width: var(--control-h);
+  padding: 0;
+}
+
+.selectedName {
+  margin-top: var(--s-1);
+  font-size: var(--fs-lg);
+}
+
+.selectedMeta {
+  margin-top: 4px;
+  font-size: var(--fs-sm);
+  color: var(--c-text-sub);
+}
+
+.selectedSummary {
+  margin: var(--s-1) 0 var(--s-2);
+  font-size: var(--fs-sm);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.legend {
+  display: none;
+}
+
+.filterToggle[aria-expanded="true"] {
+  border-color: var(--c-base);
+  background: var(--c-base-tint);
+}
+
+@media (min-width: 1024px) {
+  .explorer {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    height: calc(100svh - 65px);
+    min-height: 560px;
+  }
+
+  .aside {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    border-right: 1px solid var(--c-line);
+  }
+
+  .head {
+    padding: var(--s-3) var(--s-3) 0;
+  }
+
+  .title {
+    font-size: var(--fs-xl);
+  }
+
+  .filterToggle {
+    display: none;
+  }
+
+  .headActions {
+    margin-top: var(--s-1);
+  }
+
+  .headActions:not(:has(.clearBtn)) {
+    display: none;
+  }
+
+  .filters,
+  .filters[data-open="true"] {
+    display: block;
+    padding: var(--s-2) var(--s-3) 0;
+  }
+
+  .time {
+    padding: var(--s-3);
+  }
+
+  .list {
+    padding: 0 var(--s-3) var(--s-4);
+    border-top: 1px solid var(--c-line);
+  }
+
+  .mapBox {
+    position: absolute;
+    inset: 0;
+    height: auto;
+    border: 0;
+  }
+
+  .selected {
+    position: absolute;
+    left: var(--s-3);
+    bottom: var(--s-4);
+    width: 360px;
+    border: 1px solid var(--c-line-strong);
+    border-radius: var(--radius);
+    padding: var(--s-2) var(--s-3) var(--s-3);
+    z-index: 3;
+  }
+
+  .legend {
+    position: absolute;
+    top: var(--s-2);
+    left: var(--s-2);
+    display: flex;
+    align-items: center;
+    gap: var(--s-1);
+    padding: 4px var(--s-1);
+    border: 1px solid var(--c-line-strong);
+    border-radius: var(--radius);
+    background: var(--c-surface);
+    font-size: var(--fs-xs);
+    color: var(--c-text-sub);
+    z-index: 2;
+  }
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c-base);
+}
+
+.legendDot[data-kind="accent"] {
+  margin-left: var(--s-1);
+  background: var(--c-accent);
+}

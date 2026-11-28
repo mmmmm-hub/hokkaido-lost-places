@@ -38,7 +38,10 @@ export function existedIn(place: Pick<Place, "opened" | "closed">, year: number)
   return true;
 }
 
-export function matchesQuery(place: Place, q: string): boolean {
+/** 絞り込みに要る項目(Place と、画面用の PlaceSummary のどちらでも使えるように) */
+export type Filterable = Pick<Place, "category" | "region" | "opened" | "closed" | "name" | "kana" | "aliases" | "municipality" | "tags">;
+
+export function matchesQuery(place: Filterable, q: string): boolean {
   const nq = normalizeName(q);
   if (!nq) return true;
   const haystack = [place.name, place.kana ?? "", ...place.aliases, place.municipality, ...place.tags]
@@ -47,7 +50,7 @@ export function matchesQuery(place: Place, q: string): boolean {
   return haystack.includes(nq);
 }
 
-export function filterPlaces(places: Place[], f: Filters): Place[] {
+export function filterPlaces<T extends Filterable>(places: T[], f: Filters): T[] {
   return places.filter((p) => {
     if (f.categories.length > 0 && !f.categories.includes(p.category)) return false;
     if (f.regions.length > 0 && !f.regions.includes(p.region)) return false;
@@ -66,7 +69,7 @@ export function hasActiveFilters(f: Filters): boolean {
 }
 
 /** データに含まれる閉鎖年代の一覧(新しい順ではなく古い順) */
-export function closedDecades(places: Place[]): number[] {
+export function closedDecades(places: Pick<Place, "closed">[]): number[] {
   const set = new Set<number>();
   for (const p of places) {
     const y = yearOf(p.closed);
@@ -134,11 +137,11 @@ export function nearbyPlaces(target: Place, places: Place[], limit = 5, maxKm = 
 
 export type SortKey = "closed-desc" | "closed-asc" | "name";
 
-export function sortPlaces(places: Place[], key: SortKey): Place[] {
+export function sortPlaces<T extends Pick<Place, "name" | "kana" | "closed">>(places: T[], key: SortKey): T[] {
   const copy = [...places];
-  const byName = (a: Place, b: Place) => (a.kana ?? a.name).localeCompare(b.kana ?? b.name, "ja");
+  const byName = (a: T, b: T) => (a.kana ?? a.name).localeCompare(b.kana ?? b.name, "ja");
   // 閉鎖年が分からない場所は、どちらの並びでも最後に置く
-  const byClosed = (dir: 1 | -1) => (a: Place, b: Place) => {
+  const byClosed = (dir: 1 | -1) => (a: T, b: T) => {
     const ya = yearOf(a.closed);
     const yb = yearOf(b.closed);
     if (ya === null && yb === null) return byName(a, b);

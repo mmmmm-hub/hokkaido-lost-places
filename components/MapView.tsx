@@ -1,0 +1,217 @@
+"use client";
+
+import "maplibre-gl/dist/maplibre-gl.css";
+import type { Map as MlMap, Marker } from "maplibre-gl";
+import { LoaderCircle, TriangleAlert } from "lucide-react";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { CATEGORIES } from "@/lib/categories";
+import { HOKKAIDO_VIEW, MAP_TILES } from "@/lib/site";
+import type { PlaceSummary } from "@/lib/view";
+import { shapeSvgString } from "./CategoryMark";
+import styles from "./MapView.module.css";
+
+const COLOR_BASE = "#1d4b70";
+const COLOR_ACCENT = "#b3401f";
+
+type Status = "loading" | "ready" | "error";
+
+/**
+ * 地図。ピンは HTML 要素(ボタン)で置くので、キーボードと読み上げでも選べる。
+ * 同じ位置に複数の場所があるときは、少しずらして並べる。
+ */
+export function MapView({
+  places,
+  selectedId,
+  onSelect,
+  className,
+  interactive = true,
+  initialZoom,
+}: {
+  places: PlaceSummary[];
+  selectedId: string | null;
+  onSelect?: (id: string | null) => void;
+  className?: string;
+  interactive?: boolean;
+  /** 指定すると、選んだ場所を中心にこの縮尺で開く(詳細ページの小さな地図) */
+  initialZoom?: number;
+}) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const mapRef = useRef<MlMap | null>(null);
+  const markersRef = useRef<Map<string, { marker: Marker; el: HTMLButtonElement }>>(new Map());
+  const onSelectRef = useRef(onSelect);
+  onSelectRef.current = onSelect;
+  const [status, setStatus] = useState<Status>("loading");
+  const [libReady, setLibReady] = useState(false);
+  const libRef = useRef<typeof import("maplibre-gl") | null>(null);
+
+  // 地図の初期化(1回だけ)
+  useEffect(() => {
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    (async () => {
+      try {
+        const lib = await import("maplibre-gl");
+        if (cancelled || !containerRef.current) return;
+        libRef.current = lib;
+        const center = selectedId ? places.find((p) => p.id === selectedId)?.coordinates : undefined;
+        const map = new lib.Map({
+          container: containerRef.current,
+          style: {
+            version: 8,
+            sources: {
+              gsi: { type: "raster", tiles: [MAP_TILES.url], tileSize: 256, maxzoom: MAP_TILES.maxzoom, attribution: MAP_TILES.attribution },
+            },
+            layers: [{ id: "gsi", type: "raster", source: "gsi" }],
+          },
+          ...(initialZoom && center
+            ? { center: [center.lng, center.lat] as [number, number], zoom: initialZoom }
+            : { bounds: HOKKAIDO_VIEW, fitBoundsOptions: { padding: 16 } }),
+          maxBounds: [
+            [136, 39.5],
+            [149.5, 47.5],
+          ],
+          attributionControl: { compact: false },
+          dragRotate: false,
+          pitchWithRotate: false,
+          touchPitch: false,
+          interactive,
+          // スマホでは1本指の操作をページのスクロールに使い、地図は2本指で動かす(地図の下の一覧に進めるように)
+          cooperativeGestures: interactive && window.matchMedia("(max-width: 1023px)").matches,
+          locale: {
+            "CooperativeGesturesHandler.WindowsHelpText": "Ctrl キーを押しながらスクロールすると、地図を拡大・縮小できます",
+            "CooperativeGesturesHandler.MacHelpText": "⌘ キーを押しながらスクロールすると、地図を拡大・縮小できます",
+            "CooperativeGesturesHandler.MobileHelpText": "地図は2本の指で動かせます",
+            "NavigationControl.ZoomIn": "拡大",
+            "NavigationControl.ZoomOut": "縮小",
+          },
+        });
+        map.touchZoomRotate.disableRotation();
+        if (interactive) map.addControl(new lib.NavigationControl({ showCompass: false }), "top-right");
+        map.on("load", () => {
+          if (timer) clearTimeout(timer);
+          setStatus("ready");
+        });
+        map.on("click", (e) => {
+          // ピン以外を押したら選択を外す
+          if (!(e.originalEvent.target as HTMLElement).closest("button")) onSelectRef.current?.(null);
+        });
+        timer = setTimeout(() => {
+          if (!map.loaded()) setStatus((s) => (s === "loading" ? "error" : s));
+        }, 20000);
+        mapRef.current = map;
+        setLibReady(true);
+      } catch {
+        // WebGL が使えない端末など
+        setStatus("error");
+      }
+    })();
+    return () => {
+      cancelled = true;
+      if (timer) clearTimeout(timer);
+      mapRef.current?.remove();
+      mapRef.current = null;
+      markersRef.current.clear();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // ピンの追加・削除
+  useEffect(() => {
+    const map = mapRef.current;
+    const lib = libRef.current;
+    if (!map || !lib) return;
+    const current = markersRef.current;
+    const wanted = new Set(places.map((p) => p.id));
+    for (const [id, m] of current) {
+      if (!wanted.has(id)) {
+        m.marker.remove();
+        current.delete(id);
+      }
+    }
+    // 同じ位置のものをずらす
+    const groups = new Map<string, PlaceSummary[]>();
+    for (const p of places) {
+      const key = `${p.coordinates.lat.toFixed(3)},${p.coordinates.lng.toFixed(3)}`;
+      groups.set(key, [...(groups.get(key) ?? []), p]);
+    }
+    for (const group of groups.values()) {
+      group.forEach((p, i) => {
+        const offset: [number, number] = group.length > 1 ? [(i - (group.length - 1) / 2) * 22, 0] : [0, 0];
+        const existing = current.get(p.id);
+        if (existing) {
+          existing.marker.setOffset(offset);
+          return;
+        }
+        const el = document.createElement("button");
+        el.type = "button";
+        el.className = styles.pin;
+        el.setAttribute("aria-label", `${p.name}(${CATEGORIES[p.category].label})`);
+        el.title = p.name;
+        el.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          onSelectRef.current?.(p.id);
+        });
+        const marker = new lib.Marker({ element: el, anchor: "center", offset }).setLngLat([p.coordinates.lng, p.coordinates.lat]).addTo(map);
+        current.set(p.id, { marker, el });
+      });
+    }
+    paint();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [places, libReady]);
+
+  // 選択中のピンの見た目と、その場所への移動
+  function paint() {
+    for (const [id, { el }] of markersRef.current) {
+      const p = places.find((x) => x.id === id);
+      if (!p) continue;
+      const selected = id === selectedId;
+      const size = selected ? 26 : 18;
+      el.innerHTML = shapeSvgString(CATEGORIES[p.category].shape, size, selected ? COLOR_ACCENT : COLOR_BASE, "#ffffff");
+      el.dataset.selected = String(selected);
+      el.setAttribute("aria-pressed", String(selected));
+      el.style.zIndex = selected ? "2" : "1";
+    }
+  }
+
+  useEffect(() => {
+    paint();
+    const map = mapRef.current;
+    const p = selectedId ? places.find((x) => x.id === selectedId) : undefined;
+    if (map && p && interactive) {
+      const target: [number, number] = [p.coordinates.lng, p.coordinates.lat];
+      const bounds = map.getBounds();
+      if (!bounds.contains(target) || map.getZoom() < 7) {
+        map.easeTo({ center: target, zoom: Math.max(map.getZoom(), 9), duration: 600 });
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selectedId, libReady]);
+
+  return (
+    <div className={`${styles.wrap} ${className ?? ""}`}>
+      <div ref={containerRef} className={styles.map} aria-label="地図" role="region" />
+      {status === "loading" ? (
+        <div className={styles.overlay} role="status">
+          <LoaderCircle size={24} className={styles.spin} aria-hidden="true" />
+          <span>地図を読み込んでいます</span>
+        </div>
+      ) : null}
+      {status === "error" ? (
+        <div className={styles.overlay} role="alert">
+          <TriangleAlert size={32} aria-hidden="true" strokeWidth={1.5} />
+          <p className={styles.errorTitle}>地図を表示できませんでした</p>
+          <p className={styles.errorBody}>通信の状態か、ブラウザの設定(WebGL)が原因のことがあります。場所の情報は一覧から見られます。</p>
+          <div className={styles.errorActions}>
+            <button type="button" className="btn btn-secondary" onClick={() => window.location.reload()}>
+              再読み込み
+            </button>
+            <Link href="/places" className="btn">
+              一覧で見る
+            </Link>
+          </div>
+        </div>
+      ) : null}
+    </div>
+  );
+}

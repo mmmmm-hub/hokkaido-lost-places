@@ -17,6 +17,8 @@ export function distanceKm(a: LatLng, b: LatLng): number {
 
 /** 画面表示用。1km 未満は m、それ以上は小数1桁の km。 */
 export function formatDistance(km: number): string {
+  // 座標が「おおよそ」で同じ点を使っている場所もあるので、0m とは書かない
+  if (km < 0.05) return "ほぼ同じ位置";
   if (km < 1) return `${Math.round(km * 1000)}m`;
   if (km < 10) return `${km.toFixed(1)}km`;
   return `${Math.round(km)}km`;

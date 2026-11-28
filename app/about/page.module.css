@@ -1,0 +1,50 @@
+.body {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.lead {
+  font-size: var(--fs-lg);
+  color: var(--c-text-sub);
+  margin-top: calc(var(--s-2) * -1);
+}
+
+.cats {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.cats li {
+  display: grid;
+  grid-template-columns: 16px 7em 1fr;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: var(--s-5);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.catMark {
+  color: var(--c-base);
+}
+
+.catName {
+  font-weight: 700;
+}
+
+.bullets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  padding-left: 1.2em;
+  list-style: disc;
+}
+
+.bullets li::marker {
+  color: var(--c-text-muted);
+}
+
+.back {
+  font-size: var(--fs-sm);
+}

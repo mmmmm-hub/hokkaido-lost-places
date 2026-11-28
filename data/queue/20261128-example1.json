@@ -1,0 +1,62 @@
+{
+  "id": "20261128-example1",
+  "status": "pending",
+  "createdAt": "2026-11-28T13:00:00.000Z",
+  "source": {
+    "url": "https://ja.wikipedia.org/wiki/三菱大夕張炭鉱",
+    "title": "三菱大夕張炭鉱 - Wikipedia",
+    "publisher": "ウィキペディア日本語版",
+    "accessed": "2026-11-28"
+  },
+  "extractor": {
+    "model": "manual-example",
+    "promptVersion": "1"
+  },
+  "extracted": {
+    "name": "三菱南大夕張炭鉱",
+    "aliases": [
+      "南大夕張炭鉱"
+    ],
+    "category": "mine",
+    "region": "sorachi",
+    "municipality": "夕張市",
+    "address": null,
+    "coordinates": null,
+    "opened": "1970",
+    "closed": "1990",
+    "summary": "夕張市にあった三菱系の炭鉱。1970年に営業出炭を始め、1985年のガス爆発事故を経て1990年に閉山した。",
+    "currentStatus": null,
+    "timeline": [
+      {
+        "date": "1970",
+        "label": "営業出炭を始める"
+      },
+      {
+        "date": "1985",
+        "label": "ガス爆発事故で62人が亡くなる"
+      },
+      {
+        "date": "1990",
+        "label": "閉山"
+      }
+    ]
+  },
+  "evidence": [],
+  "notes": [
+    "これは確認画面の動作を試すための見本の候補です(LLM の出力ではなく、手で作りました)。内容は出典の記事で確かめた事実だけです。",
+    "出典の記事には南大夕張炭鉱の座標がありません。新しい場所として登録するなら、別の資料で位置を確かめてください。"
+  ],
+  "duplicates": [
+    {
+      "placeId": "mitsubishi-oyubari-mine",
+      "name": "三菱大夕張炭鉱",
+      "level": "possible",
+      "distanceKm": null,
+      "reasons": [
+        "名前の一部が一致",
+        "カテゴリが同じ",
+        "座標なし・市町村が同じ"
+      ]
+    }
+  ]
+}

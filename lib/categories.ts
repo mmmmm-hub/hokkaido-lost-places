@@ -6,7 +6,7 @@
 export const CATEGORY_IDS = ["school", "railway", "mine", "facility", "settlement"] as const;
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
-export type MarkerShape = "circle" | "square" | "triangle" | "diamond" | "hexagon";
+export type MarkerShape = "circle" | "square" | "triangle" | "diamond" | "house";
 
 export interface CategoryInfo {
   id: CategoryId;
@@ -58,7 +58,7 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     label: "集落",
     openedVerb: "成立",
     closedVerb: "無人化",
-    shape: "hexagon",
+    shape: "house",
     duplicateRadiusKm: 5,
   },
 };

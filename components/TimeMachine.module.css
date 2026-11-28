@@ -1,0 +1,138 @@
+.root {
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  padding: var(--s-2);
+  background: var(--c-surface);
+}
+
+.root[data-on="true"] {
+  border-color: var(--c-base);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  font-size: var(--fs-md);
+  color: var(--c-text);
+}
+
+.title svg {
+  color: var(--c-base);
+}
+
+.off {
+  margin-top: var(--s-1);
+  font-size: var(--fs-sm);
+  color: var(--c-text-sub);
+}
+
+.body {
+  margin-top: var(--s-1);
+}
+
+.yearRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.year {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px;
+  color: var(--c-base-strong);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.year output {
+  font-size: var(--fs-xl);
+}
+
+.yearNote {
+  font-size: var(--fs-sm);
+  color: var(--c-text-sub);
+}
+
+.yearNote strong {
+  color: var(--c-text);
+}
+
+.range {
+  width: 100%;
+  height: var(--s-4);
+  margin: 0;
+  accent-color: var(--c-base);
+  cursor: pointer;
+}
+
+.scale {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-xs);
+  color: var(--c-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* スイッチ */
+.switch {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  cursor: pointer;
+}
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.track {
+  width: 48px;
+  height: 24px;
+  border: 1px solid var(--c-line-strong);
+  border-radius: 12px;
+  background: var(--c-surface-sub);
+  position: relative;
+}
+
+.track::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--c-text-muted);
+  transition: transform 0.15s;
+}
+
+.switch input:checked + .track {
+  background: var(--c-base);
+  border-color: var(--c-base);
+}
+
+.switch input:checked + .track::after {
+  transform: translateX(24px);
+  background: #fff;
+}
+
+.switch input:focus-visible + .track {
+  outline: 2px solid var(--c-base);
+  outline-offset: 2px;
+}

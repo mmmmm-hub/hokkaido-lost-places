@@ -46,6 +46,7 @@ describe("距離", () => {
   });
 
   it("表示用の書き方", () => {
+    expect(formatDistance(0)).toBe("ほぼ同じ位置");
     expect(formatDistance(0.42)).toBe("420m");
     expect(formatDistance(3.456)).toBe("3.5km");
     expect(formatDistance(42.4)).toBe("42km");
