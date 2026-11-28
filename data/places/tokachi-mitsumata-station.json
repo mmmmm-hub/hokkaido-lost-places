@@ -1,0 +1,71 @@
+{
+  "id": "tokachi-mitsumata-station",
+  "name": "十勝三股駅",
+  "kana": "とかちみつまたえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "上士幌町",
+  "address": "河東郡上士幌町字三股",
+  "coordinates": {
+    "lat": 43.50972,
+    "lng": 143.150139,
+    "precision": "exact"
+  },
+  "opened": "1939-11-18",
+  "closed": "1987-03-23",
+  "summary": "国鉄士幌線の終着駅。1978年に糠平〜十勝三股間の列車が止まり、バスによる代行輸送になった。1987年に士幌線とともに廃止された。",
+  "currentStatus": "広い構内の跡が残る。まわりには森林鉄道の車庫(一部倒壊)、旧郵便局、上士幌町立三股小中学校の跡地などがある。",
+  "timeline": [
+    {
+      "date": "1939-11-18",
+      "label": "士幌線の延伸に伴い、終着駅として開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1978-12-25",
+      "label": "糠平〜十勝三股間の列車を休止し、バスによる代行輸送になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-02-01",
+      "label": "荷物の取り扱いをやめ、無人駅になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "士幌線の廃止に伴い廃駅",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2003-09",
+      "label": "代行バスが終わり、路線バスの停留所に引き継がれる",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "十勝三股駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/十勝三股駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

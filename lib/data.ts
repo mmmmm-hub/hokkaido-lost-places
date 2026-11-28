@@ -1,0 +1,27 @@
+/**
+ * 画面(サーバーコンポーネント)からデータを読む入口。
+ * 読み込み時に検査し、エラーがあればビルドを止める(壊れたデータを公開しないため)。
+ */
+import "server-only";
+import { placesDir, readJsonDir, todayJst, DEFAULT_DATA_DIR } from "./files";
+import { validatePlaces } from "./validate";
+import type { Place } from "./schema";
+
+let cache: Place[] | null = null;
+
+export function loadPlaces(dataDir = DEFAULT_DATA_DIR): Place[] {
+  if (cache && dataDir === DEFAULT_DATA_DIR && process.env.NODE_ENV === "production") return cache;
+  const { places, issues } = validatePlaces(readJsonDir(placesDir(dataDir), "places"), todayJst());
+  const errors = issues.filter((i) => i.level === "error");
+  if (errors.length) {
+    const lines = errors.map((e) => `  ${e.file}: ${e.message}`).join("\n");
+    throw new Error(`data/places にエラーがあります。npm run validate で確認してください。\n${lines}`);
+  }
+  places.sort((a, b) => a.id.localeCompare(b.id));
+  if (dataDir === DEFAULT_DATA_DIR) cache = places;
+  return places;
+}
+
+export function getPlace(id: string): Place | undefined {
+  return loadPlaces().find((p) => p.id === id);
+}

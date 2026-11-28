@@ -1,0 +1,64 @@
+{
+  "id": "aikoku-station",
+  "name": "愛国駅",
+  "kana": "あいこくえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "address": "帯広市愛国町",
+  "coordinates": {
+    "lat": 42.837139,
+    "lng": 143.193694,
+    "precision": "exact"
+  },
+  "opened": "1929-11-02",
+  "closed": "1987-02-02",
+  "summary": "国鉄広尾線の駅。広尾線の帯広〜中札内間が開通したときに開業した。1974年に無人駅になり、1987年に広尾線とともに廃止された。",
+  "currentStatus": "帯広市の「愛国交通記念館」になっている。駅舎の中に閉塞器や乗車券などを展示し、構内には9600形蒸気機関車19671号機が置かれている。",
+  "timeline": [
+    {
+      "date": "1929-11-02",
+      "label": "広尾線 帯広〜中札内間の開通に伴い開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1974-12-15",
+      "label": "貨物・荷物の取り扱いをやめ、無人駅になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1979-08-01",
+      "label": "駅舎を改築",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "広尾線の廃止に伴い廃駅",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "愛国駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/愛国駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

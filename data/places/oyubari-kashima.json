@@ -1,0 +1,111 @@
+{
+  "id": "oyubari-kashima",
+  "name": "大夕張(鹿島地区)",
+  "kana": "おおゆうばり",
+  "aliases": [
+    "大夕張",
+    "鹿島地区"
+  ],
+  "category": "settlement",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "address": "夕張市鹿島",
+  "coordinates": {
+    "lat": 43.0906324,
+    "lng": 142.09557,
+    "precision": "approximate"
+  },
+  "opened": "1929",
+  "closed": "1998",
+  "summary": "三菱の大夕張炭鉱の開発で作られた炭鉱の街。1955年ごろには2万5000人近くが暮らした。1973年の閉山で人が減り、ダムの計画で1998年に全住民が移転した。座標は出典に地区の座標がないため、大夕張炭鉱の座標で代えている。",
+  "currentStatus": "2014年からの夕張シューパロダムの湛水で、山地を除く大部分が水に沈んだ。高台に建物の跡が一部残り、閉校記念碑や慰霊碑を集めた「鹿島眺望公園」がある。",
+  "timeline": [
+    {
+      "date": "1929",
+      "label": "三菱鉱業による大夕張炭鉱の開発で街区が作られる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1955",
+      "label": "最も人が多かった時期。2万5000人近く(鹿島2万人・南部5000人)",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1973",
+      "label": "大夕張炭鉱が閉山",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "date": "1974",
+      "label": "人口が約4000人に減る",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1991",
+      "label": "ダムの計画が公表され、鹿島地区の289戸に移転が求められる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1998",
+      "label": "全住民の移転が終わり、無人になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-03",
+      "label": "夕張シューパロダムの試験湛水が始まり、大部分が水没",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "date": "2015-03-07",
+      "label": "夕張シューパロダムが竣工",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大夕張 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大夕張",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "夕張シューパロダム - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/夕張シューパロダム",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    },
+    {
+      "id": "s3",
+      "title": "三菱大夕張炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/三菱大夕張炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張",
+    "ダム"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

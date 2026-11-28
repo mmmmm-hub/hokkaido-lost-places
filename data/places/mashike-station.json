@@ -1,0 +1,71 @@
+{
+  "id": "mashike-station",
+  "name": "増毛駅",
+  "kana": "ましけえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "増毛町",
+  "address": "増毛郡増毛町弁天町1丁目",
+  "coordinates": {
+    "lat": 43.85667,
+    "lng": 141.527556,
+    "precision": "exact"
+  },
+  "opened": "1921-11-05",
+  "closed": "2016-12-05",
+  "summary": "留萌本線の終着駅。1921年に開業した。1984年に無人駅になり、2016年に留萌〜増毛間が廃止されて駅もなくなった。",
+  "currentStatus": "増毛町がJR北海道から駅舎を譲り受け、開業当時に近い姿に改修した。2018年4月から観光・交流施設として使われ、地元の水産加工会社が売店を開いている。",
+  "timeline": [
+    {
+      "date": "1921-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1984-02-01",
+      "label": "荷物の取り扱いをやめ、無人駅(簡易委託)になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-04-01",
+      "label": "国鉄の分割民営化でJR北海道の駅になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-12-05",
+      "label": "留萌本線 留萌〜増毛間の廃止に伴い廃駅",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2018-04",
+      "label": "改修した駅舎が観光・交流施設として開業",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "増毛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/増毛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

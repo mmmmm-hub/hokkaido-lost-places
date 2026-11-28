@@ -1,0 +1,85 @@
+{
+  "id": "yubetsu-mine",
+  "name": "雄別炭鉱",
+  "kana": "ゆうべつたんこう",
+  "aliases": [],
+  "category": "mine",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "address": "釧路市阿寒町雄別",
+  "coordinates": {
+    "lat": 43.2097,
+    "lng": 144.07655,
+    "precision": "exact"
+  },
+  "opened": "1919-12-07",
+  "closed": "1970-02",
+  "summary": "釧路市阿寒町(合併前の阿寒町)の山あいにあった炭鉱。1924年からは三菱鉱業の炭鉱になった。1964年に最も多く石炭を掘ったが、1970年2月に閉山し、3737人の作業員が職を失った。",
+  "currentStatus": "閉山のあと、炭鉱の街はまもなく無人になった。病院などの建物が残っているが荒れている。跡地のほとんどは私有地で立ち入りは禁止されており、ヒグマのすむ地域でもある。2007年に近代化産業遺産に認定された。",
+  "timeline": [
+    {
+      "date": "1919-12-07",
+      "label": "北海炭礦鉄道株式会社が創業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1923-01-17",
+      "label": "鉄道が完成し、炭鉱の操業が始まる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1924",
+      "label": "三菱鉱業が買収",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1955-11-01",
+      "label": "坑内でガス爆発が起きる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1964",
+      "label": "最も多くの石炭を掘った年",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-02",
+      "label": "閉山。3737人の作業員が解雇される",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2007",
+      "label": "近代化産業遺産に認定",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "雄別炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/雄別炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "阿寒"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

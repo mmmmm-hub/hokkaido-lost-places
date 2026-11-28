@@ -1,0 +1,82 @@
+{
+  "id": "sumitomo-ponbetsu-mine",
+  "name": "住友奔別炭鉱",
+  "kana": "すみともぽんべつたんこう",
+  "aliases": [
+    "奔別炭鉱",
+    "奈良炭鉱"
+  ],
+  "category": "mine",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "address": "三笠市奔別町260",
+  "coordinates": {
+    "lat": 43.26484,
+    "lng": 141.95916,
+    "precision": "exact"
+  },
+  "opened": "1900",
+  "closed": "1971-10-25",
+  "summary": "三笠市の奔別にあった炭鉱。1900年に奈良炭鉱として開かれ、のちに住友の炭鉱になった。1960年に立坑の操業を始めたが、1971年のガス突出事故で出炭を続けられなくなり閉山した。",
+  "currentStatus": "高さ約51mの立坑櫓や炭鉱住宅が残っている。敷地の外から見たり撮ったりはできるが、敷地に入るには所有者などの許可が要る。",
+  "timeline": [
+    {
+      "date": "1900",
+      "label": "奈良炭鉱として開鉱",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1928",
+      "label": "住友に売却される",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1960-08",
+      "label": "立坑の操業を始める(櫓の高さ約51m、深さ約735m)",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1966-11-01",
+      "label": "ガスによる事故で16人が亡くなる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-10-10",
+      "label": "ガス突出事故。全面閉山が決まる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-10-25",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "住友奔別炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/住友奔別炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "三笠",
+    "住友"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

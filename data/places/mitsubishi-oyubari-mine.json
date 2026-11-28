@@ -1,0 +1,115 @@
+{
+  "id": "mitsubishi-oyubari-mine",
+  "name": "三菱大夕張炭鉱",
+  "kana": "みつびしおおゆうばりたんこう",
+  "aliases": [
+    "大夕張炭鉱"
+  ],
+  "category": "mine",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.0906324,
+    "lng": 142.09557,
+    "precision": "approximate"
+  },
+  "opened": "1888",
+  "closed": "1973",
+  "summary": "夕張川の上流にあった三菱系の炭鉱。炭鉱の街として大夕張(鹿島地区)が作られた。1973年に大夕張炭鉱が閉山したあとも、同じ三菱系の南大夕張炭鉱が1990年まで掘り続けた。",
+  "currentStatus": "炭鉱の街だった鹿島地区は、2014年に始まった夕張シューパロダムの湛水で大部分が水に沈んだ。",
+  "timeline": [
+    {
+      "date": "1888",
+      "label": "夕張川の川岸で石炭の露頭が見つかる(出典の基礎情報では開山の年)",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1911",
+      "label": "大夕張炭鉱専用鉄道が清水沢〜二股間で開通",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970",
+      "label": "南大夕張炭鉱が営業出炭を始める",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1973",
+      "label": "大夕張炭鉱が閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985",
+      "label": "南大夕張炭鉱でガス爆発事故、62人が亡くなる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1990",
+      "label": "南大夕張炭鉱が閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-03",
+      "label": "夕張シューパロダムの試験湛水で、炭鉱の街の大部分が水没",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "三菱大夕張炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/三菱大夕張炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "大夕張 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大夕張",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [
+    {
+      "field": "closed",
+      "note": "同じ出典の中で年が分かれている。1990年は南大夕張炭鉱の閉山の年で、大夕張炭鉱そのものの閉山は1973年とする記述が本文にある。",
+      "values": [
+        {
+          "value": "1973",
+          "sourceIds": [
+            "s1"
+          ],
+          "note": "本文の沿革"
+        },
+        {
+          "value": "1990",
+          "sourceIds": [
+            "s1"
+          ],
+          "note": "基礎情報の閉山年"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "夕張",
+    "三菱"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

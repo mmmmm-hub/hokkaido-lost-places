@@ -1,0 +1,65 @@
+{
+  "id": "ikutora-station",
+  "name": "幾寅駅",
+  "kana": "いくとらえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "南富良野町",
+  "address": "空知郡南富良野町字幾寅",
+  "coordinates": {
+    "lat": 43.161575,
+    "lng": 142.5694389,
+    "precision": "exact"
+  },
+  "opened": "1902-12-06",
+  "closed": "2024-04-01",
+  "summary": "根室本線の駅。映画『鉄道員(ぽっぽや)』のロケで「幌舞駅」として使われた。2016年から列車の代わりにバスが走るようになり、2024年に富良野〜新得間が廃止されて駅もなくなった。",
+  "currentStatus": "駅前に映画で使われたキハ40形の前の部分が置かれ、待合室には映画の写真や小道具、出演者のサインが展示されている。廃止後の駅舎の状態は出典では確認できていない。",
+  "timeline": [
+    {
+      "date": "1902-12-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2003-04-01",
+      "label": "簡易委託をやめ、完全な無人駅になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-10-17",
+      "label": "東鹿越〜落合間で列車の代わりのバスの運行が始まる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "label": "根室本線 富良野〜新得間の廃止に伴い廃駅",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幾寅駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幾寅駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線",
+    "鉄道員(ぽっぽや)"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

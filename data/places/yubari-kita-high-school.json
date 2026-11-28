@@ -1,0 +1,109 @@
+{
+  "id": "yubari-kita-high-school",
+  "name": "北海道夕張北高等学校",
+  "kana": "ほっかいどうゆうばりきたこうとうがっこう",
+  "aliases": [
+    "夕張北高校",
+    "夕張北高"
+  ],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "address": "夕張市鹿の谷山手町18",
+  "coordinates": {
+    "lat": 43.047194,
+    "lng": 141.960389,
+    "precision": "exact"
+  },
+  "opened": "1939",
+  "closed": "1994-03-31",
+  "summary": "夕張市の鹿の谷にあった道立高校。1939年に町立の中学校として開校し、1950年に夕張北高校になった。夕張市の人口が減り、夕張南高校と統合されて北海道夕張高校になった。",
+  "currentStatus": "校舎は市の宿泊施設として使われたあと、今は民間が「ホステルひまわり」として運営している。",
+  "timeline": [
+    {
+      "date": "1939",
+      "label": "夕張町立の北海道夕張中学校として開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1947",
+      "label": "道立に移り、北海道立夕張中学校になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1948",
+      "label": "学制改革で北海道立夕張高等学校になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1950",
+      "label": "北海道夕張北高等学校に校名を変更",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1992-04-01",
+      "label": "夕張南高校と統合し、北海道夕張高等学校になる",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1994-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道夕張北高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道夕張北高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    },
+    {
+      "id": "s2",
+      "title": "北海道夕張高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道夕張高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [
+    {
+      "field": "closed",
+      "note": "学校がなくなった日が、出典によって違う。どちらが正しいかは、学校や教育委員会の記録で確かめる必要がある。",
+      "values": [
+        {
+          "value": "1994-03-31",
+          "sourceIds": [
+            "s1"
+          ],
+          "note": "閉校日として記載"
+        },
+        {
+          "value": "1992-04-01",
+          "sourceIds": [
+            "s2"
+          ],
+          "note": "夕張南高校との統合日として記載"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "夕張"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

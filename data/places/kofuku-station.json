@@ -1,0 +1,64 @@
+{
+  "id": "kofuku-station",
+  "name": "幸福駅",
+  "kana": "こうふくえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "address": "帯広市幸福町東1線",
+  "coordinates": {
+    "lat": 42.74525,
+    "lng": 143.161778,
+    "precision": "exact"
+  },
+  "opened": "1956",
+  "closed": "1987-02-02",
+  "summary": "帯広市の南部を走っていた国鉄広尾線の駅。1956年に仮乗降場として開業し、同じ年の11月に駅になった。1987年に広尾線が廃止され、駅もなくなった。",
+  "currentStatus": "駅の跡は帯広市の交通公園になっている。2013年に、古くなった駅舎を旧駅舎の外壁の一部を使って建て替えた。キハ22形気動車2両などが置かれている。",
+  "timeline": [
+    {
+      "date": "1956",
+      "label": "国鉄広尾線の幸福仮乗降場として開業(月日は出典でも確定していない)",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1956-11-01",
+      "label": "仮乗降場から駅に昇格",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-02-02",
+      "label": "広尾線の廃止に伴い廃駅",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-11-16",
+      "label": "旧駅舎の外壁の一部を使った駅舎に建て替え",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幸福駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幸福駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "広尾線"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

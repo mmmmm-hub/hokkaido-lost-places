@@ -1,0 +1,71 @@
+/**
+ * カテゴリの定義。
+ * 画面ではカテゴリを色ではなく「ピンの形」と「線画アイコン」で見分ける(docs/decisions/0003-design-colors.md)。
+ * ここを変えたら docs/data-spec.md の表も同じコミットで直すこと。
+ */
+export const CATEGORY_IDS = ["school", "railway", "mine", "facility", "settlement"] as const;
+export type CategoryId = (typeof CATEGORY_IDS)[number];
+
+export type MarkerShape = "circle" | "square" | "triangle" | "diamond" | "hexagon";
+
+export interface CategoryInfo {
+  id: CategoryId;
+  label: string;
+  /** 開設のことば(年表と期間の表示に使う) */
+  openedVerb: string;
+  /** 閉鎖のことば */
+  closedVerb: string;
+  shape: MarkerShape;
+  /** 重複とみなす距離の上限(km)。docs/decisions/0002-merge-logic.md */
+  duplicateRadiusKm: number;
+}
+
+export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
+  railway: {
+    id: "railway",
+    label: "駅・鉄道",
+    openedVerb: "開業",
+    closedVerb: "廃止",
+    shape: "circle",
+    duplicateRadiusKm: 1,
+  },
+  school: {
+    id: "school",
+    label: "学校",
+    openedVerb: "開校",
+    closedVerb: "閉校",
+    shape: "square",
+    duplicateRadiusKm: 1,
+  },
+  mine: {
+    id: "mine",
+    label: "炭鉱",
+    openedVerb: "開坑",
+    closedVerb: "閉山",
+    shape: "triangle",
+    duplicateRadiusKm: 5,
+  },
+  facility: {
+    id: "facility",
+    label: "施設",
+    openedVerb: "開設",
+    closedVerb: "閉鎖",
+    shape: "diamond",
+    duplicateRadiusKm: 2,
+  },
+  settlement: {
+    id: "settlement",
+    label: "集落",
+    openedVerb: "成立",
+    closedVerb: "無人化",
+    shape: "hexagon",
+    duplicateRadiusKm: 5,
+  },
+};
+
+/** 画面に並べる順 */
+export const CATEGORY_ORDER: CategoryId[] = ["railway", "mine", "school", "facility", "settlement"];
+
+export function isCategoryId(value: string): value is CategoryId {
+  return (CATEGORY_IDS as readonly string[]).includes(value);
+}

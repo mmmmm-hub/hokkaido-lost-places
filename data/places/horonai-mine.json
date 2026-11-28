@@ -1,0 +1,85 @@
+{
+  "id": "horonai-mine",
+  "name": "幌内炭鉱",
+  "kana": "ほろないたんこう",
+  "aliases": [],
+  "category": "mine",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.2186,
+    "lng": 141.9103,
+    "precision": "exact"
+  },
+  "opened": "1879",
+  "closed": "1989-09-29",
+  "summary": "1879年に官営の炭鉱として開かれた、北海道でも早い時期の炭鉱。1889年に北海道炭礦汽船(北炭)に払い下げられた。1975年のガス突出事故を経て、1989年に閉山した。",
+  "currentStatus": "閉山後に多くの施設は解体されたが、音羽坑・常磐坑・選炭場などの遺構が残り、幌内炭鉱自然公園として整備が進んでいる。三笠ジオパークの見どころの一つで、日本遺産にも含まれる。跡地の一部は工業団地になった。",
+  "timeline": [
+    {
+      "date": "1879",
+      "label": "官営の炭鉱として開山",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1889",
+      "label": "北海道炭礦汽船(北炭)が払い下げを受け、民営になる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1917",
+      "label": "布引立坑が完成",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1975-11-27",
+      "label": "ガス突出事故で13人が亡くなる",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-07-12",
+      "label": "JR幌内線が廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-09-29",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004",
+      "label": "幌内炭鉱自然公園の整備が始まる",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幌内炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幌内炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "三笠",
+    "北炭"
+  ],
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

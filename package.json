@@ -1,0 +1,43 @@
+{
+  "name": "hokkaido-lost-places",
+  "version": "0.1.0",
+  "private": true,
+  "description": "北海道から姿を消した場所(閉校・廃駅・炭鉱・施設・集落)を1つの地図にまとめるアーカイブ",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev -p 3134",
+    "build": "next build",
+    "start": "next start -p 3134",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate": "tsx scripts/validate.ts",
+    "collect": "tsx scripts/collect.ts",
+    "queue": "tsx scripts/queue.ts",
+    "check": "npm run lint && npm run validate && npm test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.15",
+    "lucide-react": "^1.82.0",
+    "maplibre-gl": "^5.24.1",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
