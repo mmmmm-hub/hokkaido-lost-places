@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11616804",
+  "name": "苫前駅",
+  "kana": "とままえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "苫前町",
+  "coordinates": {
+    "lat": 44.30786,
+    "lng": 141.65961,
+    "precision": "approximate"
+  },
+  "opened": "1932-09-01",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1932年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1932-09-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tomamae_eki.jpg",
+    "alt": "苫前駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Tomamae_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "苫前駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/苫前駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

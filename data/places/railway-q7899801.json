@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7899801",
+  "name": "浦臼駅",
+  "kana": "うらうす",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "浦臼町",
+  "coordinates": {
+    "lat": 43.43086,
+    "lng": 141.81729,
+    "precision": "approximate"
+  },
+  "opened": "1934-10-10",
+  "closed": "2020-05-07",
+  "summary": "札沼線（学園都市線）の駅。1934年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1934-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Urausu_Station_20200418.jpg/960px-Urausu_Station_20200418.jpg",
+    "alt": "浦臼駅の写真",
+    "credit": "Rsa / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Urausu_Station_20200418.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浦臼駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浦臼駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線（学園都市線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

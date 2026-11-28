@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11627412",
+  "name": "西名寄駅",
+  "kana": "にしなよろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.34042,
+    "lng": 142.42486,
+    "precision": "approximate"
+  },
+  "opened": "1937-11-10",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1937年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shinmeisen_Nishinayoro.jpg/960px-Shinmeisen_Nishinayoro.jpg",
+    "alt": "西名寄駅の写真",
+    "credit": "Purplepumpkins / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shinmeisen_Nishinayoro.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西名寄駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西名寄駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

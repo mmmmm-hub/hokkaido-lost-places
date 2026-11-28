@@ -1,0 +1,50 @@
+{
+  "id": "railway-q55533772",
+  "name": "入山駅",
+  "kana": "いりやま",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.48156,
+    "lng": 142.16764,
+    "precision": "approximate"
+  },
+  "opened": "1958-01-20",
+  "closed": "1989-03-26",
+  "summary": "三井芦別鉄道の駅。1958年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958-01-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-03-26",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "入山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/入山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "三井芦別鉄道"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

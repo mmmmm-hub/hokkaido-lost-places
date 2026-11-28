@@ -1,0 +1,56 @@
+{
+  "id": "railway-q8061372",
+  "name": "湯ノ岱駅",
+  "kana": "ゆのたい",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "上ノ国町",
+  "coordinates": {
+    "lat": 41.7503,
+    "lng": 140.243,
+    "precision": "approximate"
+  },
+  "opened": "1935-12-10",
+  "closed": "2014-05-12",
+  "summary": "江差線の駅。1935年に開業し、2014年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-05-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Yunotai-station.JPG/960px-Yunotai-station.JPG",
+    "alt": "湯ノ岱駅の写真",
+    "credit": "D-s-yama / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yunotai-station.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "湯ノ岱駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/湯ノ岱駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "江差線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

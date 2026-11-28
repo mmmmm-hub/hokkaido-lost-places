@@ -1,0 +1,54 @@
+{
+  "id": "facility-q11279539",
+  "name": "むかわ町穂別地球体験館",
+  "kana": "むかわちょうほべつちきゅうたいけんかん",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.76681,
+    "lng": 142.13488,
+    "precision": "approximate"
+  },
+  "opened": "1991-10-05",
+  "closed": "2019-03-31",
+  "summary": "むかわ町にあった博物館。1991年に開設し、2019年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1991-10-05",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-03-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hobetsu_Earth_Experience_Museum.jpg/960px-Hobetsu_Earth_Experience_Museum.jpg",
+    "alt": "むかわ町穂別地球体験館の写真",
+    "credit": "Ozizo / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Hobetsu_Earth_Experience_Museum.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "むかわ町穂別地球体験館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/むかわ町穂別地球体験館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

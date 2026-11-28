@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11402291",
+  "name": "北母子里駅",
+  "kana": "きたもしり",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.36278,
+    "lng": 142.25917,
+    "precision": "approximate"
+  },
+  "opened": "1941-10-10",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1941年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1941-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Kitamoshiri-Sta.jpg",
+    "alt": "北母子里駅の写真",
+    "credit": "Cassiopeia sweet / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitamoshiri-Sta.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北母子里駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北母子里駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

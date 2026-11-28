@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11565055",
+  "name": "滝ノ下駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.21133,
+    "lng": 143.17814,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1923-11-05",
+  "summary": "駅。1923年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-11-05",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Takinoshita_%28Shokotsu%29_eki.jpg",
+    "alt": "滝ノ下駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Takinoshita_(Shokotsu)_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "滝ノ下駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/滝ノ下駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

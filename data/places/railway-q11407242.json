@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11407242",
+  "name": "協和駅",
+  "kana": "きょうわえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.51603,
+    "lng": 145.00306,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1957-12-25",
+  "summary": "駅。1957年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-12-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Shibetsu_Line_Kyowa_Station1.jpg/960px-Shibetsu_Line_Kyowa_Station1.jpg",
+    "alt": "協和駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibetsu_Line_Kyowa_Station1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "協和駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/協和駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

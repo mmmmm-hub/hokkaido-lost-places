@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11614943",
+  "name": "芭露駅",
+  "kana": "ばろう",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.15139,
+    "lng": 143.69333,
+    "precision": "approximate"
+  },
+  "opened": "1935-10-20",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1935年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-10-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barou.sta.1993.5.jpg/960px-Barou.sta.1993.5.jpg",
+    "alt": "芭露駅の写真",
+    "credit": "北野鉄太郎 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Barou.sta.1993.5.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "芭露駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/芭露駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

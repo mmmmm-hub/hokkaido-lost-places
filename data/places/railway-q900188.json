@@ -1,0 +1,46 @@
+{
+  "id": "railway-q900188",
+  "name": "花咲駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.29537,
+    "lng": 145.57501,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1921-08-05",
+  "summary": "駅。1921年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-08-05",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hanasaki_station01.JPG/960px-Hanasaki_station01.JPG",
+    "alt": "花咲駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Hanasaki_station01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "花咲駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/花咲駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

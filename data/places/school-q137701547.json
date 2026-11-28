@@ -1,0 +1,53 @@
+{
+  "id": "school-q137701547",
+  "name": "滝上町立上雄柏小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.08105,
+    "lng": 143.07191,
+    "precision": "approximate"
+  },
+  "opened": "1932-02-01",
+  "closed": "1975-03-31",
+  "summary": "滝上町にあった小学校。1932年に開校し、1975年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1932-02-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1975-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%E4%B8%8A%E9%9B%84%E6%9F%8F%E5%B0%8F%E3%83%BB%E4%B8%AD%E5%AD%A6%E6%A0%A1%E8%B7%A1%E3%81%AE%E7%A2%91.jpg/960px-%E4%B8%8A%E9%9B%84%E6%9F%8F%E5%B0%8F%E3%83%BB%E4%B8%AD%E5%AD%A6%E6%A0%A1%E8%B7%A1%E3%81%AE%E7%A2%91.jpg",
+    "alt": "滝上町立上雄柏小学校の写真",
+    "credit": "Misei sen / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E9%9B%84%E6%9F%8F%E5%B0%8F%E3%83%BB%E4%B8%AD%E5%AD%A6%E6%A0%A1%E8%B7%A1%E3%81%AE%E7%A2%91.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "滝上町立上雄柏小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/滝上町立上雄柏小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

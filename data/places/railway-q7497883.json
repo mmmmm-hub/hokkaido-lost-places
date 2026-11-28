@@ -1,0 +1,46 @@
+{
+  "id": "railway-q7497883",
+  "name": "汐見駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.55028,
+    "lng": 141.94528,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1959-12-18",
+  "summary": "駅。1959年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-12-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E6%BD%AE%E8%A6%8B%E9%A7%85%E5%85%A8%E4%BD%93.jpg",
+    "alt": "汐見駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%BD%AE%E8%A6%8B%E9%A7%85%E5%85%A8%E4%BD%93.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "汐見駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/汐見駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

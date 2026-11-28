@@ -1,0 +1,54 @@
+{
+  "id": "school-q11402712",
+  "name": "北海道岩見沢西高等学校",
+  "kana": "ほっかいどういわみざわにしこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.18847,
+    "lng": 141.76836,
+    "precision": "approximate"
+  },
+  "opened": "1924-03-13",
+  "closed": "2025-03",
+  "summary": "岩見沢市にあった高校。1924年に開校し、2025年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-03-13",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2025-03",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hokkaido-Iwamizawa-Nishi-high-school.JPG/960px-Hokkaido-Iwamizawa-Nishi-high-school.JPG",
+    "alt": "北海道岩見沢西高等学校の写真",
+    "credit": "ja:利用者:Dddeco / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido-Iwamizawa-Nishi-high-school.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道岩見沢西高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道岩見沢西高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

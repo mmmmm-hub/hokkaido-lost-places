@@ -1,0 +1,48 @@
+{
+  "id": "school-q11527847",
+  "name": "東海大学工芸短期大学",
+  "kana": "とうかいだいがくこうげいたんきだいがく",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.78479,
+    "lng": 142.30604,
+    "precision": "approximate"
+  },
+  "opened": "1972",
+  "closed": "1980",
+  "summary": "旭川市にあった大学。1972年に開校し、1980年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1980",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東海大学工芸短期大学 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東海大学工芸短期大学",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

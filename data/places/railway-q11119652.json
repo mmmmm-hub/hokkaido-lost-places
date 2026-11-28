@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11119652",
+  "name": "楓駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 42.93417,
+    "lng": 142.08,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1967-01",
+  "summary": "駅。1967年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1967-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kaede_eki.jpg/960px-Kaede_eki.jpg",
+    "alt": "楓駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Kaede_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "楓駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/楓駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

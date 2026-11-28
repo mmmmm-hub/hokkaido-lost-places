@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11579144",
+  "name": "登川駅",
+  "kana": "のぼりかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 42.93222,
+    "lng": 142.10861,
+    "precision": "approximate"
+  },
+  "opened": "1916-07-11",
+  "closed": "1981-07-01",
+  "summary": "夕張線（登川支線）の駅。1916年に開業し、1981年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1916-07-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1981-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Noborikawa_eki.jpg",
+    "alt": "登川駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Noborikawa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "登川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/登川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "夕張線（登川支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "railway-q11558089",
+  "name": "浜頓別駅",
+  "kana": "はまとんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "浜頓別町",
+  "coordinates": {
+    "lat": 45.12464,
+    "lng": 142.36111,
+    "precision": "approximate"
+  },
+  "opened": "1918-08-25",
+  "closed": "1989-05-01",
+  "summary": "駅。1918年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1918-08-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hama-tombetsu_bus_terminal_20171026.jpg/960px-Hama-tombetsu_bus_terminal_20171026.jpg",
+    "alt": "浜頓別駅の写真",
+    "credit": "切干大根 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hama-tombetsu_bus_terminal_20171026.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浜頓別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浜頓別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

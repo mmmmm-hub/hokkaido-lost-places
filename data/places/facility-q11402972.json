@@ -1,0 +1,48 @@
+{
+  "id": "facility-q11402972",
+  "name": "北海道立紋別病院",
+  "kana": "ほっかいどうりつもんべつびょういん",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.34444,
+    "lng": 143.34528,
+    "precision": "approximate"
+  },
+  "opened": "1948",
+  "closed": "2011",
+  "summary": "紋別市にあった施設。1948年に開設し、2011年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2011",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道立紋別病院 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道立紋別病院",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

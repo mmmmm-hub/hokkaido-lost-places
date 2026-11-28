@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17210953",
+  "name": "北里仮乗降場",
+  "kana": "きたさと",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "遠別町",
+  "coordinates": {
+    "lat": 44.78464,
+    "lng": 141.77708,
+    "precision": "approximate"
+  },
+  "opened": "1956-05-01",
+  "closed": "1970-09-07",
+  "summary": "羽幌線の仮乗降場。1956年に開業し、1970年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1970-09-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北里仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北里仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

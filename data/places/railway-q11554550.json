@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11554550",
+  "name": "沼牛駅",
+  "kana": "ぬまうし",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 43.95953,
+    "lng": 142.15806,
+    "precision": "approximate"
+  },
+  "opened": "1929-11-08",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1929年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-11-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/JR_Numaushi_sta_95.jpg",
+    "alt": "沼牛駅の写真",
+    "credit": "キャットストレイト / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Numaushi_sta_95.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "沼牛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/沼牛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

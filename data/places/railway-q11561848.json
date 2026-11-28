@@ -1,0 +1,54 @@
+{
+  "id": "railway-q11561848",
+  "name": "渚滑駅",
+  "kana": "しょこつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.37283,
+    "lng": 143.3195,
+    "precision": "approximate"
+  },
+  "opened": "1921-03-25",
+  "closed": "1989-05-01",
+  "summary": "駅。1921年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-03-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Nayoro_Main_Line_Shokotsu_Station.jpg/960px-Nayoro_Main_Line_Shokotsu_Station.jpg",
+    "alt": "渚滑駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nayoro_Main_Line_Shokotsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "渚滑駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/渚滑駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

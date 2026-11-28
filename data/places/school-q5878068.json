@@ -1,0 +1,54 @@
+{
+  "id": "school-q5878068",
+  "name": "北海道科学大学短期大学部",
+  "kana": "ほっかいどうかがくだいがくたんきだいがくぶ",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.02933,
+    "lng": 141.36033,
+    "precision": "approximate"
+  },
+  "opened": "1953",
+  "closed": "2022",
+  "summary": "札幌市にあった大学。1953年に開校し、2022年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1953",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hokkaido_Jidosha_tandai.jpg/960px-Hokkaido_Jidosha_tandai.jpg",
+    "alt": "北海道科学大学短期大学部の写真",
+    "credit": "Original uploader was Hykw-a4 at ja.wiki / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Jidosha_tandai.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道科学大学短期大学部 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道科学大学短期大学部",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

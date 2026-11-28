@@ -1,0 +1,62 @@
+{
+  "id": "facility-q11402988",
+  "name": "北海道立苫小牧病院",
+  "kana": "ほっかいどうりつとまこまいびょういん",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.64848,
+    "lng": 141.60911,
+    "precision": "approximate"
+  },
+  "opened": "1954-01",
+  "closed": "2014-03-31",
+  "summary": "苫小牧市にあった施設。1954年に開設し、2014年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1954-01",
+      "label": "開設",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2014-03-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hokkaido_Prefectural_Tomakomai_Hospital.jpg/960px-Hokkaido_Prefectural_Tomakomai_Hospital.jpg",
+    "alt": "北海道立苫小牧病院の写真",
+    "credit": "Ozizo / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Prefectural_Tomakomai_Hospital.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道立苫小牧病院 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道立苫小牧病院",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11402988 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11402988",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

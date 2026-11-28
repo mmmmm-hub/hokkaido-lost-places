@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11402287",
+  "name": "北欧館パン博物館",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.076,
+    "lng": 141.29376,
+    "precision": "approximate"
+  },
+  "opened": "1990",
+  "closed": "2015-03",
+  "summary": "札幌市にあった博物館。1990年に開設し、2015年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1990",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2015-03",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%E5%8C%97%E6%AC%A7%E9%A4%A8%E3%83%91%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg/960px-%E5%8C%97%E6%AC%A7%E9%A4%A8%E3%83%91%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+    "alt": "北欧館パン博物館の写真",
+    "credit": "モンモン / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%AC%A7%E9%A4%A8%E3%83%91%E3%83%B3%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北欧館パン博物館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北欧館パン博物館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

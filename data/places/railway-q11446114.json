@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11446114",
+  "name": "奥行臼駅",
+  "kana": "おくゆきうす",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "別海町",
+  "coordinates": {
+    "lat": 43.31139,
+    "lng": 145.21139,
+    "precision": "approximate"
+  },
+  "opened": "1933-12-01",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1933年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1933-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Okuyukiusu.jpg",
+    "alt": "奥行臼駅の写真",
+    "credit": "Jnr bus / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Okuyukiusu.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "奥行臼駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/奥行臼駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

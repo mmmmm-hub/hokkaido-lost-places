@@ -1,0 +1,41 @@
+{
+  "id": "railway-q11401793",
+  "name": "北斗駅",
+  "kana": "ほくとえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.06175,
+    "lng": 144.28394,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1923-01-17",
+  "summary": "駅。1923年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-01-17",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北斗駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北斗駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

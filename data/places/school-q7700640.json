@@ -1,0 +1,48 @@
+{
+  "id": "school-q7700640",
+  "name": "天使女子短期大学",
+  "kana": "てんしじょしたんきだいがく",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.07783,
+    "lng": 141.35725,
+    "precision": "approximate"
+  },
+  "opened": "1950",
+  "closed": "2004",
+  "summary": "札幌市にあった大学。1950年に開校し、2004年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1950",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天使女子短期大学 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天使女子短期大学",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

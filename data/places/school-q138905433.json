@@ -1,0 +1,47 @@
+{
+  "id": "school-q138905433",
+  "name": "枝幸町立志美宇丹小中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "枝幸町",
+  "coordinates": {
+    "lat": 44.77003,
+    "lng": 142.57768,
+    "precision": "approximate"
+  },
+  "opened": "1919-08",
+  "closed": "2008-03-31",
+  "summary": "枝幸町にあった中学校。1919年に開校し、2008年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919-08",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2008-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "枝幸町立志美宇丹小中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/枝幸町立志美宇丹小中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

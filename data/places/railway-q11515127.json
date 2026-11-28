@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11515127",
+  "name": "更岸駅",
+  "kana": "さらきし",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "天塩町",
+  "coordinates": {
+    "lat": 44.83278,
+    "lng": 141.76806,
+    "precision": "approximate"
+  },
+  "opened": "1936-10-23",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1936年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-10-23",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sarakishi_eki.jpg",
+    "alt": "更岸駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Sarakishi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "更岸駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/更岸駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

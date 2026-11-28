@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11521261",
+  "name": "札幌市場駅",
+  "kana": "さっぽろしじょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.07361,
+    "lng": 141.32111,
+    "precision": "approximate"
+  },
+  "opened": "1959-12-15",
+  "closed": "1978-10-02",
+  "summary": "函館本線（貨物支線）の駅。1959年に開業し、1978年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-12-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1978-10-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/SapporoShijo_eki.jpg/960px-SapporoShijo_eki.jpg",
+    "alt": "札幌市場駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:SapporoShijo_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌市場駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌市場駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線（貨物支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

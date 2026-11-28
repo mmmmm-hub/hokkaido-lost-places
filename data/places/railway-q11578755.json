@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11578755",
+  "name": "番屋ノ沢仮乗降場",
+  "kana": "ばんやのさわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "苫前町",
+  "coordinates": {
+    "lat": 44.22667,
+    "lng": 141.66417,
+    "precision": "approximate"
+  },
+  "opened": "1955-03-26",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の仮乗降場。1955年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-03-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/BanyaNoSawa_eki.jpg",
+    "alt": "番屋ノ沢仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:BanyaNoSawa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "番屋ノ沢仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/番屋ノ沢仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

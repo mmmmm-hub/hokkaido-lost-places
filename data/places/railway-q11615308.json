@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11615308",
+  "name": "花岡仮乗降場",
+  "kana": "はなおか",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "小平町",
+  "coordinates": {
+    "lat": 44.03806,
+    "lng": 141.68208,
+    "precision": "approximate"
+  },
+  "opened": "1956-08-20",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の仮乗降場。1956年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-08-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Hanaoka_%28Hokkaido%29_eki.jpg",
+    "alt": "花岡仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Hanaoka_(Hokkaido)_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "花岡仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/花岡仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

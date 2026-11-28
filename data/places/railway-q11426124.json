@@ -1,0 +1,41 @@
+{
+  "id": "railway-q11426124",
+  "name": "城山駅",
+  "kana": "しろやまえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.98344,
+    "lng": 144.39311,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1937-01-10",
+  "summary": "駅。1937年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-01-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "城山駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/城山駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

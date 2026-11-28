@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11361488",
+  "name": "下頓別駅",
+  "kana": "しもとんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "浜頓別町",
+  "coordinates": {
+    "lat": 45.04911,
+    "lng": 142.31422,
+    "precision": "approximate"
+  },
+  "opened": "1918-08-25",
+  "closed": "1989-05-01",
+  "summary": "天北線の駅。1918年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1918-08-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tenpokusen_shimotonbetsu.jpg/960px-Tenpokusen_shimotonbetsu.jpg",
+    "alt": "下頓別駅の写真",
+    "credit": "Purplepumpkins / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tenpokusen_shimotonbetsu.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "下頓別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/下頓別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

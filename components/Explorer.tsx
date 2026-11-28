@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, SearchX, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, TrainTrack, SearchX, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -32,15 +32,19 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
   const [locating, setLocating] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const cardsRef = useRef<HTMLUListElement>(null);
-  const [view, setView] = useState<[number, number, number, number] | null>(null);
   const [listOpen, setListOpen] = useState(false);
+  const [view, setView] = useState<[number, number, number, number] | null>(null);
 
   const go = (f: Filters, p: string | null) => {
     const qs = [filtersToQuery(f), p ? `p=${encodeURIComponent(p)}` : ""].filter(Boolean).join("&");
     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
   };
   const setFilters = (f: Filters) => go(f, selectedId);
-  const select = (id: string | null) => go(filters, id);
+  const select = (id: string | null) => {
+    // ピンを押したら、範囲内の一覧を開いて、その場所のカードを見せる
+    if (id) setListOpen(true);
+    go(filters, id);
+  };
 
   const visible = useMemo(() => {
     const list = filterPlaces(places, filters);
@@ -121,6 +125,10 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
         <SearchBox places={places} onPlace={(id) => go(EMPTY_FILTERS, id)} onMunicipality={(muni) => go({ ...EMPTY_FILTERS, muni }, null)} />
       </div>
       <div className={styles.chips}>
+        <Link href="/lines" className="chip">
+          <TrainTrack size={18} aria-hidden="true" />
+          路線
+        </Link>
         <Link href="/ask" className="chip">
           <MessageCircle size={18} aria-hidden="true" />
           相談

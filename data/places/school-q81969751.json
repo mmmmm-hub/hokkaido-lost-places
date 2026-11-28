@@ -1,0 +1,53 @@
+{
+  "id": "school-q81969751",
+  "name": "石狩市立浜益小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "石狩市",
+  "coordinates": {
+    "lat": 43.57808,
+    "lng": 141.38778,
+    "precision": "approximate"
+  },
+  "opened": "1999-04-01",
+  "closed": "2026-03-31",
+  "summary": "石狩市にあった小学校。1999年に開校し、2026年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1999-04-01",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ishikari_City_Hamamasu_Elementary_School.jpg/960px-Ishikari_City_Hamamasu_Elementary_School.jpg",
+    "alt": "石狩市立浜益小学校の写真",
+    "credit": "禁樹なずな / CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ishikari_City_Hamamasu_Elementary_School.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "石狩市立浜益小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/石狩市立浜益小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

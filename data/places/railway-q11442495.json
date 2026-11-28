@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11442495",
+  "name": "天塩駅",
+  "kana": "てしお",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "天塩町",
+  "coordinates": {
+    "lat": 44.88581,
+    "lng": 141.74828,
+    "precision": "approximate"
+  },
+  "opened": "1935-06-30",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1935年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-06-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Teshio_eki.jpg/960px-Teshio_eki.jpg",
+    "alt": "天塩駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Teshio_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天塩駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天塩駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

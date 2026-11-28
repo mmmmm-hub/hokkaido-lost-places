@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11452193",
+  "name": "定山渓熊牧場",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.94083,
+    "lng": 141.12781,
+    "precision": "approximate"
+  },
+  "opened": "1969",
+  "closed": "2004-01",
+  "summary": "札幌市にあった博物館。1969年に開設し、2004年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004-01",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jouzankei_Bear_Park.jpg/960px-Jouzankei_Bear_Park.jpg",
+    "alt": "定山渓熊牧場の写真",
+    "credit": "Hayabusa8823 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jouzankei_Bear_Park.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "定山渓熊牧場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/定山渓熊牧場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

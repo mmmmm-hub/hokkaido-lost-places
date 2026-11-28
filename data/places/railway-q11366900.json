@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11366900",
+  "name": "中能取仮乗降場",
+  "kana": "なかのとろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.07118,
+    "lng": 144.10883,
+    "precision": "approximate"
+  },
+  "opened": "1956-01-07",
+  "closed": "1972-02-08",
+  "summary": "湧網線の仮乗降場。1956年に開業し、1972年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-01-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1972-02-08",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中能取仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中能取仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

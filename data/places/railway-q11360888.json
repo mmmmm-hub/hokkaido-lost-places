@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11360888",
+  "name": "下川駅",
+  "kana": "しもかわえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "下川町",
+  "coordinates": {
+    "lat": 44.30056,
+    "lng": 142.63878,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1919-10-20",
+  "summary": "駅。1919年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919-10-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nayoro_Main_Line_Shimokawa_Station.jpg/960px-Nayoro_Main_Line_Shimokawa_Station.jpg",
+    "alt": "下川駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nayoro_Main_Line_Shimokawa_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "下川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/下川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

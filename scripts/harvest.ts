@@ -24,27 +24,58 @@ import { dateField, infobox, kanaFromLead, plain } from "../lib/wikitext";
 
 // Wikimedia の決まりに合わせ、何のための取得かが分かる名前を付ける
 const UA = { "user-agent": "hokkaido-lost-places-harvester/0.1 (https://github.com/mmmmm-hub/hokkaido-lost-places)" };
-const SOURCES: Array<{ category: string; as: CategoryId; depth: number }> = [
+/** noun は概要の「〇〇にあった□□」の□□。全国のカテゴリも、座標が北海道内のものだけが残る */
+const SOURCES: Array<{ category: string; as: CategoryId; depth: number; noun?: string }> = [
   { category: "北海道の廃駅", as: "railway", depth: 2 },
   { category: "北海道の炭鉱", as: "mine", depth: 1 },
   { category: "北海道の鉱山", as: "mine", depth: 1 },
+  { category: "日本の廃鉱山", as: "mine", depth: 1 },
   { category: "北海道の廃校", as: "school", depth: 2 },
+  { category: "北海道の公立高等学校 (廃止)", as: "school", depth: 1, noun: "高校" },
+  { category: "北海道の私立高等学校 (廃止)", as: "school", depth: 1, noun: "高校" },
+  { category: "北海道の公立中学校 (廃止)", as: "school", depth: 1, noun: "中学校" },
+  { category: "北海道の公立小学校 (廃止)", as: "school", depth: 1, noun: "小学校" },
+  { category: "北海道の大学 (廃止)", as: "school", depth: 1, noun: "大学" },
+  { category: "北海道の私立専修学校 (廃止)", as: "school", depth: 1, noun: "専修学校" },
+  { category: "北海道の旧制教育機関", as: "school", depth: 1 },
   { category: "北海道の廃村", as: "settlement", depth: 1 },
-  { category: "北海道の閉園した遊園地", as: "facility", depth: 1 },
+  { category: "北海道の閉園した遊園地", as: "facility", depth: 1, noun: "遊園地" },
+  { category: "北海道のテーマパーク", as: "facility", depth: 1, noun: "テーマパーク" },
+  { category: "北海道の商業施設 (廃止)", as: "facility", depth: 1, noun: "商業施設" },
+  { category: "北海道のショッピングセンター (廃止)", as: "facility", depth: 1, noun: "ショッピングセンター" },
+  { category: "かつて存在した日本の百貨店", as: "facility", depth: 1, noun: "百貨店" },
+  { category: "北海道の博物館 (廃止)", as: "facility", depth: 1, noun: "博物館" },
+  { category: "北海道の博物館", as: "facility", depth: 1, noun: "博物館" },
+  { category: "かつて存在した北海道の映画館", as: "facility", depth: 1, noun: "映画館" },
+  { category: "かつて存在した北海道のホテル", as: "facility", depth: 1, noun: "ホテル" },
+  { category: "かつて存在したスキー場", as: "facility", depth: 1, noun: "スキー場" },
+  { category: "廃止された日本の空港", as: "facility", depth: 1, noun: "空港" },
+  { category: "かつて存在した日本の劇場", as: "facility", depth: 1, noun: "劇場" },
+  { category: "北海道の郵便局 (廃止)", as: "facility", depth: 1, noun: "郵便局" },
+  { category: "日本の廃墟", as: "facility", depth: 1 },
+  { category: "日本の廃橋", as: "facility", depth: 1, noun: "橋" },
 ];
 const OPEN_KEYS: Record<CategoryId, string[]> = {
   railway: ["開業"],
   mine: ["開山", "開坑", "開鉱", "操業開始", "開業", "設立"],
-  school: ["開校", "設立", "創立"],
-  facility: ["開園", "開業", "開館", "開設"],
+  school: ["開校", "設立", "創立", "設置"],
+  facility: ["開園", "開業", "開館", "開設", "開店", "開場", "竣工", "供用開始", "設立"],
   settlement: ["成立", "設置"],
 };
 const CLOSE_KEYS: Record<CategoryId, string[]> = {
   railway: ["廃止"],
   mine: ["閉山", "閉鉱", "廃止", "閉鎖"],
-  school: ["閉校", "廃校", "廃止"],
-  facility: ["閉園", "閉館", "閉鎖", "廃止"],
+  school: ["閉校", "廃校", "廃止", "閉学"],
+  facility: ["閉園", "閉館", "閉鎖", "廃止", "閉店", "閉場", "営業終了", "解体", "供用終了"],
   settlement: ["廃村", "消滅", "無人"],
+};
+/** 冒頭の文から閉鎖の年を読むときの言葉 */
+const LEAD_CLOSE: Record<CategoryId, string> = {
+  railway: "廃止|廃駅",
+  mine: "閉山",
+  school: "閉校|廃校",
+  facility: "閉園|閉館|閉店|閉鎖|営業を終了|廃止|解体",
+  settlement: "無人|廃村|水没",
 };
 const FREE = /^(CC0|Public domain|PD|CC BY(-SA)? \d|CC-BY(-SA)?-\d|Attribution)/i;
 
@@ -161,11 +192,11 @@ async function main() {
   const usedIds = new Set(existing.map((p) => p.id));
   const knownUrls = new Set(existing.flatMap((p) => p.sources.map((s) => decodeURIComponent(s.url))));
 
-  const queue: Array<{ title: string; as: CategoryId; wd?: WdFacts }> = [];
+  const queue: Array<{ title: string; as: CategoryId; noun?: string; wd?: WdFacts }> = [];
   const seen = new Set<string>();
   for (const s of SOURCES) {
     for (const t of await members(s.category, s.depth)) {
-      if (!seen.has(t)) queue.push({ title: t, as: s.as });
+      if (!seen.has(t)) queue.push({ title: t, as: s.as, noun: s.noun });
       seen.add(t);
     }
   }
@@ -201,11 +232,29 @@ async function main() {
       explaintext: 1,
       exlimit: 20,
     });
+    // 記事に座標がないものは、ウィキデータの座標(P625)で補う
+    const needCoord = (d.query?.pages ?? []).filter((p: any) => !p.coordinates && p.pageprops?.wikibase_item);
+    const wdCoords = new Map<string, { lat: number; lon: number }>();
+    if (needCoord.length) {
+      const ents = await getJson(
+        `https://www.wikidata.org/w/api.php?${new URLSearchParams({
+          action: "wbgetentities",
+          ids: needCoord.map((p: any) => p.pageprops.wikibase_item).join("|"),
+          props: "claims",
+          format: "json",
+        })}`,
+      );
+      for (const [id, e] of Object.entries<any>(ents.entities ?? {})) {
+        const v = e.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+        if (v) wdCoords.set(id, { lat: v.latitude, lon: v.longitude });
+      }
+    }
     // extracts は一度に20件までなので、残りは個別に読む必要はない(読みは本文の情報欄からも取れる)
     for (const page of d.query?.pages ?? []) {
       if (added.length >= limit) break;
       const item = batch.find((b) => b.title === page.title);
       const as = item?.as ?? "facility";
+      const noun = item?.noun;
       const wd = item?.wd;
       const url = `https://ja.wikipedia.org/wiki/${page.title.replace(/ /g, "_")}`;
       if (knownUrls.has(url) || knownUrls.has(url.replace(/_/g, " "))) {
@@ -218,7 +267,13 @@ async function main() {
       }
       const text: string = page.revisions?.[0]?.slots?.main?.content ?? "";
       const box = infobox(text);
-      const boxClosed = dateField(box, CLOSE_KEYS[as]);
+      // 情報欄 → 冒頭の文 の順に閉鎖の日付を探す
+      const leadText = plain(text.split(/\n==/)[0].replace(/\{\{[\s\S]*?\}\}\n/, "")).normalize("NFKC");
+      const leadClose = new RegExp(`((?:18|19|20)\\d{2})年(?:[(（][^)）]*[)）])?(?:(\\d{1,2})月(?:(\\d{1,2})日)?)?[^。]{0,25}?(?:${LEAD_CLOSE[as]})`).exec(leadText);
+      const fromLead = leadClose
+        ? [leadClose[1], leadClose[2]?.padStart(2, "0"), leadClose[2] && leadClose[3]?.padStart(2, "0")].filter(Boolean).join("-")
+        : null;
+      const boxClosed = dateField(box, CLOSE_KEYS[as]) ?? fromLead;
       // 情報欄にないときだけウィキデータの値を使い、出典にウィキデータを足す
       const fromWd = !boxClosed && Boolean(wd?.end);
       const opened = fromWd ? (wd?.start ?? null) : dateField(box, OPEN_KEYS[as]);
@@ -227,11 +282,16 @@ async function main() {
         skip("閉鎖の日付が読めない");
         continue;
       }
+      // 冒頭の文から読んだ閉鎖が開設と同じ年なら、開設の文を読み違えた可能性が高いので取り込まない
+      if (closed === fromLead && !dateField(box, CLOSE_KEYS[as]) && opened && opened.slice(0, 4) === closed.slice(0, 4)) {
+        skip("閉鎖の日付があやしい");
+        continue;
+      }
       if ((yearOf(closed) ?? 9999) > Number(today.slice(0, 4))) {
         skip("閉鎖が未来");
         continue;
       }
-      const co = page.coordinates?.[0];
+      const co = page.coordinates?.[0] ?? wdCoords.get(page.pageprops?.wikibase_item);
       if (!co || co.lat < HOKKAIDO_BOUNDS.minLat || co.lat > HOKKAIDO_BOUNDS.maxLat || co.lon < HOKKAIDO_BOUNDS.minLng || co.lon > HOKKAIDO_BOUNDS.maxLng) {
         skip("北海道の座標がない");
         continue;
@@ -287,7 +347,7 @@ async function main() {
       const cat = CATEGORIES[as];
       const y = (v: string | null) => (v ? `${v.slice(0, 4)}年` : null);
       const kind = /信号場$/.test(name) ? "信号場" : /仮乗降場$/.test(name) ? "仮乗降場" : "駅";
-      const what = as === "railway" ? `${line ? `${line}の` : ""}${kind}` : `${muni.name}にあった${cat.label === "炭鉱・鉱山" ? "炭鉱・鉱山" : cat.label}`;
+      const what = as === "railway" ? `${line ? `${line}の` : ""}${kind}` : `${muni.name}にあった${noun ?? (as === "mine" ? "鉱山" : as === "school" ? "学校" : as === "settlement" ? "集落" : "施設")}`;
       const summary = `${what}。${opened ? `${y(opened)}に${cat.openedVerb}し、` : ""}${y(closed)}に${as === "railway" ? "廃止された" : `${cat.closedVerb}した`}。`;
       const sid = fromWd ? "s2" : "s1";
       const timeline = [

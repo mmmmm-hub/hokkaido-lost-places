@@ -1,0 +1,48 @@
+{
+  "id": "school-q11402636",
+  "name": "北海道名寄産業高等学校",
+  "kana": "ほっかいどうなよろさんぎょうこうとうがっこう",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.34519,
+    "lng": 142.47397,
+    "precision": "approximate"
+  },
+  "opened": "2000",
+  "closed": "2025-03-31",
+  "summary": "名寄市にあった高校。2000年に開校し、2025年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2000",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2025-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道名寄産業高等学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道名寄産業高等学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

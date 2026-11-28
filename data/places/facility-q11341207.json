@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11341207",
+  "name": "マルカツデパート",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.76653,
+    "lng": 142.35917,
+    "precision": "approximate"
+  },
+  "opened": "1936",
+  "closed": "2022-10-06",
+  "summary": "旭川市にあった百貨店。1936年に開設し、2022年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-10-06",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Marukatsu-Department-Store.JPG/960px-Marukatsu-Department-Store.JPG",
+    "alt": "マルカツデパートの写真",
+    "credit": "RJD / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Marukatsu-Department-Store.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "マルカツデパート - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/マルカツデパート",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

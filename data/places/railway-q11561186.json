@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11561186",
+  "name": "清水谷駅",
+  "kana": "しみずだに",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "上士幌町",
+  "coordinates": {
+    "lat": 43.32208,
+    "lng": 143.3,
+    "precision": "approximate"
+  },
+  "opened": "1935-11-26",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1935年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-11-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Shimizudani_eki.jpg",
+    "alt": "清水谷駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shimizudani_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "清水谷駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/清水谷駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11633489",
+  "name": "豊岬駅",
+  "kana": "とよさき",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "初山別村",
+  "coordinates": {
+    "lat": 44.57325,
+    "lng": 141.78792,
+    "precision": "approximate"
+  },
+  "opened": "1958-10-18",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1958年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958-10-18",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Toyosaki_eki.jpg",
+    "alt": "豊岬駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyosaki_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊岬駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊岬駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

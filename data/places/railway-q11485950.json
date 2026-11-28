@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11485950",
+  "name": "床丹駅",
+  "kana": "とこたん",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "佐呂間町",
+  "coordinates": {
+    "lat": 44.083,
+    "lng": 143.76022,
+    "precision": "approximate"
+  },
+  "opened": "1936-10-17",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1936年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-10-17",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tokotan_eki.jpg",
+    "alt": "床丹駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Tokotan_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "床丹駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/床丹駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11581568",
+  "name": "目梨泊駅",
+  "kana": "めなしどまり",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "枝幸町",
+  "coordinates": {
+    "lat": 45.03544,
+    "lng": 142.51028,
+    "precision": "approximate"
+  },
+  "opened": "1936-07-10",
+  "closed": "1985-07-01",
+  "summary": "興浜北線の駅。1936年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-07-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Menashidomari_eki.jpg",
+    "alt": "目梨泊駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Menashidomari_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "目梨泊駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/目梨泊駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "興浜北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

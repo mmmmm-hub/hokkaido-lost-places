@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11553179",
+  "name": "沢木駅",
+  "kana": "さわき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "雄武町",
+  "coordinates": {
+    "lat": 44.51792,
+    "lng": 143.06256,
+    "precision": "approximate"
+  },
+  "opened": "1935-09-15",
+  "closed": "1985-07-15",
+  "summary": "興浜南線の駅。1935年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-09-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E6%B2%A2%E6%9C%A8%E9%A7%85%E8%B7%A1_-_panoramio.jpg/960px-%E6%B2%A2%E6%9C%A8%E9%A7%85%E8%B7%A1_-_panoramio.jpg",
+    "alt": "沢木駅の写真",
+    "credit": "Yobito KAYANUMA / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%B2%A2%E6%9C%A8%E9%A7%85%E8%B7%A1_-_panoramio.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "沢木駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/沢木駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "興浜南線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

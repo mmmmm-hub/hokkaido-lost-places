@@ -1,0 +1,46 @@
+{
+  "id": "school-q11521452",
+  "name": "札幌理工学院",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "江別市",
+  "coordinates": {
+    "lat": 43.0825,
+    "lng": 141.51753,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1973-04-06",
+  "summary": "江別市にあった専修学校。1973年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1973-04-06",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/SapporoRikougakuin.JPG/960px-SapporoRikougakuin.JPG",
+    "alt": "札幌理工学院の写真",
+    "credit": "投稿者名の記載なし / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:SapporoRikougakuin.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌理工学院 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌理工学院",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

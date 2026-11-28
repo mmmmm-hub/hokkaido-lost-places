@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11388051",
+  "name": "元西仮乗降場",
+  "kana": "もとにしかりじょうこうじょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.35628,
+    "lng": 143.28658,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1956-05-01",
+  "summary": "仮乗降場。1956年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Motonishi_eki.jpg",
+    "alt": "元西仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Motonishi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "元西仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/元西仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

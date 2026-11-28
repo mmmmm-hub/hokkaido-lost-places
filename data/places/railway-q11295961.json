@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11295961",
+  "name": "ガス会社前停留場",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.78944,
+    "lng": 140.7319,
+    "precision": "approximate"
+  },
+  "opened": "1925-10-01",
+  "closed": "1993-04-01",
+  "summary": "駅。1925年に開業し、1993年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1993-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ガス会社前停留場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ガス会社前停留場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

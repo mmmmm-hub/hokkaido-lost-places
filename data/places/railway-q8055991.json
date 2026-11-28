@@ -1,0 +1,56 @@
+{
+  "id": "railway-q8055991",
+  "name": "吉堀駅",
+  "kana": "よしぼり",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "木古内町",
+  "coordinates": {
+    "lat": 41.6846,
+    "lng": 140.379,
+    "precision": "approximate"
+  },
+  "opened": "1935-12-10",
+  "closed": "2014-05-12",
+  "summary": "江差線の駅。1935年に開業し、2014年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-05-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Yoshibori_Station_01.jpg/960px-Yoshibori_Station_01.jpg",
+    "alt": "吉堀駅の写真",
+    "credit": "Mugu-shisai / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yoshibori_Station_01.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "吉堀駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/吉堀駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "江差線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11453087",
+  "name": "室蘭市青少年科学館",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.31417,
+    "lng": 140.97364,
+    "precision": "approximate"
+  },
+  "opened": "1963-04-01",
+  "closed": "2021-03-31",
+  "summary": "室蘭市にあった博物館。1963年に開設し、2021年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-04-01",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-03-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E5%AE%A4%E8%98%AD%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E7%A7%91%E5%AD%A6%E9%A4%A8.jpg",
+    "alt": "室蘭市青少年科学館の写真",
+    "credit": "K / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%A4%E8%98%AD%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E7%A7%91%E5%AD%A6%E9%A4%A8.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "室蘭市青少年科学館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/室蘭市青少年科学館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

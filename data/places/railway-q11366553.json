@@ -1,0 +1,54 @@
+{
+  "id": "railway-q11366553",
+  "name": "中湧別駅",
+  "kana": "なかゆうべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.18539,
+    "lng": 143.59589,
+    "precision": "approximate"
+  },
+  "opened": "1916-11-21",
+  "closed": "1989-05-01",
+  "summary": "駅。1916年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1916-11-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nakayubetsu_station.jpg/960px-Nakayubetsu_station.jpg",
+    "alt": "中湧別駅の写真",
+    "credit": "Snap5 at Japanese Wikipedia / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nakayubetsu_station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中湧別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中湧別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

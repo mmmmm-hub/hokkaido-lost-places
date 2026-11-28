@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11638060",
+  "name": "辺渓駅",
+  "kana": "ぺんけ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "美深町",
+  "coordinates": {
+    "lat": 44.48551,
+    "lng": 142.42146,
+    "precision": "approximate"
+  },
+  "opened": "1964-10-05",
+  "closed": "1985-09-17",
+  "summary": "美幸線の駅。1964年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-10-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-09-17",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bikou_Line_Penke_Station_aerial_photograph.jpg",
+    "alt": "辺渓駅の写真",
+    "credit": "Japanese Ministry of Land, Infrastructur / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Bikou_Line_Penke_Station_aerial_photograph.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "辺渓駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/辺渓駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "美幸線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

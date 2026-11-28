@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7850295",
+  "name": "鶴沼駅",
+  "kana": "つるぬま",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "浦臼町",
+  "coordinates": {
+    "lat": 43.45772,
+    "lng": 141.84066,
+    "precision": "approximate"
+  },
+  "opened": "1956-11-16",
+  "closed": "2020-05-07",
+  "summary": "札沼線（学園都市線）の駅。1956年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-11-16",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tsurunuma_Station.jpg/960px-Tsurunuma_Station.jpg",
+    "alt": "鶴沼駅の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tsurunuma_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鶴沼駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鶴沼駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線（学園都市線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

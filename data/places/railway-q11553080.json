@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11553080",
+  "name": "沙留駅",
+  "kana": "さるる",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "興部町",
+  "coordinates": {
+    "lat": 44.43575,
+    "lng": 143.22578,
+    "precision": "approximate"
+  },
+  "opened": "1921-03-25",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1921年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-03-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/JNR-Saruru-sta.jpg",
+    "alt": "沙留駅の写真",
+    "credit": "Hanabi123 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JNR-Saruru-sta.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "沙留駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/沙留駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

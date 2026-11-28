@@ -1,0 +1,49 @@
+{
+  "id": "railway-q17222733",
+  "name": "釧北仮乗降場",
+  "kana": "せんぽく",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "置戸町",
+  "coordinates": {
+    "lat": 43.61886,
+    "lng": 143.62453,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1957-06-01",
+  "summary": "網走本線（当時）（後の池北線）の仮乗降場。1957年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-06-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Senpoku_shingojo_ato.jpg/960px-Senpoku_shingojo_ato.jpg",
+    "alt": "釧北仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Senpoku_shingojo_ato.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "釧北仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/釧北仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "網走本線（当時）（後の池北線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "railway-q864234",
+  "name": "蕨岱駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "長万部町",
+  "coordinates": {
+    "lat": 42.62635,
+    "lng": 140.31335,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1904-10-15",
+  "summary": "駅。1904年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1904-10-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Warabitai-station.JPG/960px-Warabitai-station.JPG",
+    "alt": "蕨岱駅の写真",
+    "credit": "D-s-yama / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Warabitai-station.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "蕨岱駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/蕨岱駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11418860",
+  "name": "啓明仮乗降場",
+  "kana": "けいめい",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "遠別町",
+  "coordinates": {
+    "lat": 44.75611,
+    "lng": 141.79583,
+    "precision": "approximate"
+  },
+  "opened": "1956-05-01",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の仮乗降場。1956年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Keimei_eki.jpg",
+    "alt": "啓明仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Keimei_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "啓明仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/啓明仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

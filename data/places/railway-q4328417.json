@@ -1,0 +1,56 @@
+{
+  "id": "railway-q4328417",
+  "name": "根室標津駅",
+  "kana": "ねむろしべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "標津町",
+  "coordinates": {
+    "lat": 43.66222,
+    "lng": 145.12944,
+    "precision": "approximate"
+  },
+  "opened": "1937-10-30",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1937年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-10-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Shibetsu_Line_Nemuroshibetsu_Station.jpg/960px-Shibetsu_Line_Nemuroshibetsu_Station.jpg",
+    "alt": "根室標津駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibetsu_Line_Nemuroshibetsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "根室標津駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/根室標津駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

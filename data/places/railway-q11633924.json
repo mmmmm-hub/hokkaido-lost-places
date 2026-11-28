@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11633924",
+  "name": "豊浜仮乗降場",
+  "kana": "とよはま",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "浜頓別町",
+  "coordinates": {
+    "lat": 45.07839,
+    "lng": 142.45886,
+    "precision": "approximate"
+  },
+  "opened": "1956-02-26",
+  "closed": "1985-07-01",
+  "summary": "興浜北線の仮乗降場。1956年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-02-26",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Toyohama_%28Hokkaido%29_eki.jpg",
+    "alt": "豊浜仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyohama_(Hokkaido)_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊浜仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊浜仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "興浜北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

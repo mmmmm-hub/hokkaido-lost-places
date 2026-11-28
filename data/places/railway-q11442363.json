@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11442363",
+  "name": "天北栄仮乗降場",
+  "kana": "てんぽくざかえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "中頓別町",
+  "coordinates": {
+    "lat": 44.82286,
+    "lng": 142.26828,
+    "precision": "approximate"
+  },
+  "opened": "1956-11-19",
+  "closed": "1965-10",
+  "summary": "天北線の仮乗降場。1956年に開業し、1965年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-11-19",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1965-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天北栄仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天北栄仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

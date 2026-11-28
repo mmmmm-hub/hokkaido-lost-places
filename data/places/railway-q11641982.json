@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11641982",
+  "name": "遠別駅",
+  "kana": "えんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "遠別町",
+  "coordinates": {
+    "lat": 44.72417,
+    "lng": 141.79906,
+    "precision": "approximate"
+  },
+  "opened": "1936-10-23",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1936年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-10-23",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Enbetsu_Station.jpg/960px-Enbetsu_Station.jpg",
+    "alt": "遠別駅の写真",
+    "credit": "[:ja:user:光朝]] / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Enbetsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "遠別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/遠別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

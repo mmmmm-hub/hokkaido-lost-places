@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11363527",
+  "name": "中士幌駅",
+  "kana": "なかしほろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.09625,
+    "lng": 143.22625,
+    "precision": "approximate"
+  },
+  "opened": "1925-12-10",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1925年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1925-12-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/NakaShihoro_eki.jpg",
+    "alt": "中士幌駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:NakaShihoro_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中士幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中士幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

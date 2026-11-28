@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11460752",
+  "name": "小平駅",
+  "kana": "おびら",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "小平町",
+  "coordinates": {
+    "lat": 44.01703,
+    "lng": 141.66431,
+    "precision": "approximate"
+  },
+  "opened": "1927-10-25",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1927年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1927-10-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Obira_eki.jpg",
+    "alt": "小平駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Obira_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小平駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小平駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

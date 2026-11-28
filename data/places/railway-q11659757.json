@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11659757",
+  "name": "雨煙別駅",
+  "kana": "うえんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.07472,
+    "lng": 142.14278,
+    "precision": "approximate"
+  },
+  "opened": "1931-09-15",
+  "closed": "1990-03-10",
+  "summary": "深名線の駅。1931年に開業し、1990年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1931-09-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1990-03-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Uenbetsu_eki.jpg",
+    "alt": "雨煙別駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Uenbetsu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "雨煙別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/雨煙別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

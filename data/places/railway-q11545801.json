@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11545801",
+  "name": "武儀駅",
+  "kana": "むぎ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "音更町",
+  "coordinates": {
+    "lat": 43.06361,
+    "lng": 143.20681,
+    "precision": "approximate"
+  },
+  "opened": "1956-12-25",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1956年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mugi_eki.jpg",
+    "alt": "武儀駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Mugi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "武儀駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/武儀駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

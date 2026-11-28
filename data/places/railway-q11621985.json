@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11621985",
+  "name": "蕗ノ台駅",
+  "kana": "ふきのだい",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.36972,
+    "lng": 142.14944,
+    "precision": "approximate"
+  },
+  "opened": "1941-10-10",
+  "closed": "1990-03-10",
+  "summary": "深名線の駅。1941年に開業し、1990年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1941-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1990-03-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Fukinodai_eki.jpg",
+    "alt": "蕗ノ台駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Fukinodai_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "蕗ノ台駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/蕗ノ台駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

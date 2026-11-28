@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404038",
+  "name": "北見枝幸駅",
+  "kana": "きたみえさし",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "枝幸町",
+  "coordinates": {
+    "lat": 44.93936,
+    "lng": 142.57736,
+    "precision": "approximate"
+  },
+  "opened": "1936-07-10",
+  "closed": "1985-07-01",
+  "summary": "興浜北線の駅。1936年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-07-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kitami-Esashi_station_20171026.jpg/960px-Kitami-Esashi_station_20171026.jpg",
+    "alt": "北見枝幸駅の写真",
+    "credit": "切干大根 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitami-Esashi_station_20171026.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見枝幸駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見枝幸駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "興浜北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

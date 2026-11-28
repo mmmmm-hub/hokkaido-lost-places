@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11510811",
+  "name": "日高岩内駅",
+  "kana": "ひだかいわない",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.80806,
+    "lng": 142.40056,
+    "precision": "approximate"
+  },
+  "opened": "1964-11-05",
+  "closed": "1986-11-01",
+  "summary": "富内線の駅。1964年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/HidakaIwanai_eki.jpg",
+    "alt": "日高岩内駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:HidakaIwanai_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "日高岩内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日高岩内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

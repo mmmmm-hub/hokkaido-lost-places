@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11521088",
+  "name": "札幌ら〜めん共和国",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0675,
+    "lng": 141.35278,
+    "precision": "approximate"
+  },
+  "opened": "2004-10-01",
+  "closed": "2023-08-31",
+  "summary": "札幌市にあったテーマパーク。2004年に開設し、2023年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2004-10-01",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2023-08-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sapporo_ramen_Kyowakoku1.jpg/960px-Sapporo_ramen_Kyowakoku1.jpg",
+    "alt": "札幌ら〜めん共和国の写真",
+    "credit": "Original uploader was K. Takeda at ja.wi / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sapporo_ramen_Kyowakoku1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌ら〜めん共和国 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌ら〜めん共和国",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

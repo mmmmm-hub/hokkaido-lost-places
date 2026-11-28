@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11563261",
+  "name": "湖畔駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.29861,
+    "lng": 142.17333,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1956-05-01",
+  "summary": "駅。1956年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kohan_Station_198807.JPG/960px-Kohan_Station_198807.JPG",
+    "alt": "湖畔駅の写真",
+    "credit": "Hahifuheho / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kohan_Station_198807.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "湖畔駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/湖畔駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

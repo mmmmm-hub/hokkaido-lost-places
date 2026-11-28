@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11510790",
+  "name": "日高三岡駅",
+  "kana": "ひだかみつおか",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.84556,
+    "lng": 142.41639,
+    "precision": "approximate"
+  },
+  "opened": "1964-11-05",
+  "closed": "1986-11-01",
+  "summary": "富内線の駅。1964年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/HidakaMitsuoka_eki.jpg",
+    "alt": "日高三岡駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:HidakaMitsuoka_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "日高三岡駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日高三岡駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

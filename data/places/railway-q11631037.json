@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11631037",
+  "name": "計根別駅",
+  "kana": "けねべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.48917,
+    "lng": 144.81444,
+    "precision": "approximate"
+  },
+  "opened": "1936-10-29",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1936年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-10-29",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Shibetsu_Line_Kenebetsu_Station1.jpg/960px-Shibetsu_Line_Kenebetsu_Station1.jpg",
+    "alt": "計根別駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibetsu_Line_Kenebetsu_Station1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "計根別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/計根別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

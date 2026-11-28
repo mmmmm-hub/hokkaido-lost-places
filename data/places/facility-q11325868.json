@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11325868",
+  "name": "ノースサファリサッポロ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.94703,
+    "lng": 141.22303,
+    "precision": "approximate"
+  },
+  "opened": "2005-07",
+  "closed": "2025-09",
+  "summary": "札幌市にあった博物館。2005年に開設し、2025年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2005-07",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2025-09",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Enter_front.JPG/960px-Enter_front.JPG",
+    "alt": "ノースサファリサッポロの写真",
+    "credit": "(Y_umezawa) / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Enter_front.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ノースサファリサッポロ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ノースサファリサッポロ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

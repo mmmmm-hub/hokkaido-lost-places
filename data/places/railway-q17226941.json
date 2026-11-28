@@ -1,0 +1,56 @@
+{
+  "id": "railway-q17226941",
+  "name": "波若信号場",
+  "kana": "なみわっか",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.92497,
+    "lng": 143.98914,
+    "precision": "approximate"
+  },
+  "opened": "1913-12-01",
+  "closed": "1938",
+  "summary": "根室本線の信号場。1913年に開業し、1938年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1913-12-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1938",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Namiwakka_shingojo_ato.jpg/960px-Namiwakka_shingojo_ato.jpg",
+    "alt": "波若信号場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Namiwakka_shingojo_ato.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "波若信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/波若信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "根室本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

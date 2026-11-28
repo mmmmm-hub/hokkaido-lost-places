@@ -1,0 +1,53 @@
+{
+  "id": "facility-q17193372",
+  "name": "イトーヨーカドー帯広店",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.88972,
+    "lng": 143.19778,
+    "precision": "approximate"
+  },
+  "opened": "1998-11-27",
+  "closed": "2024-06-30",
+  "summary": "帯広市にあった商業施設。1998年に開設し、2024年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1998-11-27",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-06-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ito_Yokado_obihiro.jpg/960px-Ito_Yokado_obihiro.jpg",
+    "alt": "イトーヨーカドー帯広店の写真",
+    "credit": "ブルーノ・プラス / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ito_Yokado_obihiro.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "イトーヨーカドー帯広店 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/イトーヨーカドー帯広店",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

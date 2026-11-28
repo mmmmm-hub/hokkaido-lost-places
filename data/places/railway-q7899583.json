@@ -1,0 +1,46 @@
+{
+  "id": "railway-q7899583",
+  "name": "浦河駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "浦河町",
+  "coordinates": {
+    "lat": 42.1683,
+    "lng": 142.77,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1935-10-24",
+  "summary": "駅。1935年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-10-24",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/JR_Hidaka-Main-Line_Urakawa_Station_building.jpg/960px-JR_Hidaka-Main-Line_Urakawa_Station_building.jpg",
+    "alt": "浦河駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hidaka-Main-Line_Urakawa_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "浦河駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/浦河駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

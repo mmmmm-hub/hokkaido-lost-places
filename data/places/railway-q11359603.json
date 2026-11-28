@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11359603",
+  "name": "上湧別駅",
+  "kana": "かみゆうべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.14706,
+    "lng": 143.57222,
+    "precision": "approximate"
+  },
+  "opened": "1916-11-21",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1916年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1916-11-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nayoro_Main_Line_Kamiyubetsu_Station.jpg/960px-Nayoro_Main_Line_Kamiyubetsu_Station.jpg",
+    "alt": "上湧別駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nayoro_Main_Line_Kamiyubetsu_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上湧別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上湧別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

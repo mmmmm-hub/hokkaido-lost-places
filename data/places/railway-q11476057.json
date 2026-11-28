@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11476057",
+  "name": "峠下駅",
+  "kana": "とうげした",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.8508,
+    "lng": 141.819,
+    "precision": "approximate"
+  },
+  "opened": "1910-11-23",
+  "closed": "2023-04-01",
+  "summary": "留萌本線の駅。1910年に開業し、2023年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1910-11-23",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2023-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/JR_Rumoi-Main-Line_Togeshita_Station_building.jpg/960px-JR_Rumoi-Main-Line_Togeshita_Station_building.jpg",
+    "alt": "峠下駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Rumoi-Main-Line_Togeshita_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "峠下駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/峠下駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

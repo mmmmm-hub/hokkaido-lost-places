@@ -1,0 +1,48 @@
+{
+  "id": "facility-q11364150",
+  "name": "中山峠写真の森美術館",
+  "kana": "なかやまとうげしゃしんのもりびじゅつかん",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "喜茂別町",
+  "coordinates": {
+    "lat": 42.85519,
+    "lng": 141.09675,
+    "precision": "approximate"
+  },
+  "opened": "2000-06-23",
+  "closed": "2017-11-05",
+  "summary": "喜茂別町にあった博物館。2000年に開設し、2017年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2000-06-23",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2017-11-05",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中山峠写真の森美術館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中山峠写真の森美術館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

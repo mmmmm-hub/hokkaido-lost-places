@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11560422",
+  "name": "添牛内駅",
+  "kana": "そえうしない",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.21361,
+    "lng": 142.13931,
+    "precision": "approximate"
+  },
+  "opened": "1931-09-15",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1931年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1931-09-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Shinmeisen_Soeushinai.jpg/960px-Shinmeisen_Soeushinai.jpg",
+    "alt": "添牛内駅の写真",
+    "credit": "Purplepumpkins / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shinmeisen_Soeushinai.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "添牛内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/添牛内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

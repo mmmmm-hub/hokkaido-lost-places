@@ -1,0 +1,54 @@
+{
+  "id": "school-q11415372",
+  "name": "名寄市立大学短期大学部",
+  "kana": "なよろしりつだいがくたんきだいがくぶ",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.3642,
+    "lng": 142.4591,
+    "precision": "approximate"
+  },
+  "opened": "1960",
+  "closed": "2018",
+  "summary": "名寄市にあった大学。1960年に開校し、2018年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2018",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Nayoro-City-University_Building.jpg/960px-Nayoro-City-University_Building.jpg",
+    "alt": "名寄市立大学短期大学部の写真",
+    "credit": "Birdman at ja.wikipedia / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nayoro-City-University_Building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "名寄市立大学短期大学部 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/名寄市立大学短期大学部",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

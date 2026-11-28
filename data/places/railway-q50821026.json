@@ -1,0 +1,41 @@
+{
+  "id": "railway-q50821026",
+  "name": "大沼温泉駅",
+  "kana": "おおぬまおんせんえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "oshima",
+  "municipality": "七飯町",
+  "coordinates": {
+    "lat": 42.02408,
+    "lng": 140.73492,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1948-01-16",
+  "summary": "駅。1948年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-01-16",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大沼温泉駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大沼温泉駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

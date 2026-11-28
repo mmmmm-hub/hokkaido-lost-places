@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5347657",
+  "name": "絵笛駅",
+  "kana": "えふえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "浦河町",
+  "coordinates": {
+    "lat": 42.19847,
+    "lng": 142.7361,
+    "precision": "approximate"
+  },
+  "opened": "1958-07-15",
+  "closed": "2021-04-01",
+  "summary": "日高本線の駅。1958年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958-07-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E7%B5%B5%E7%AC%9B%E9%A7%85%E4%BF%AF%E7%9E%B0.jpg",
+    "alt": "絵笛駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%B5%B5%E7%AC%9B%E9%A7%85%E4%BF%AF%E7%9E%B0.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "絵笛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/絵笛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "日高本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7426525",
+  "name": "札的駅",
+  "kana": "さってき",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "浦臼町",
+  "coordinates": {
+    "lat": 43.41908,
+    "lng": 141.80345,
+    "precision": "approximate"
+  },
+  "opened": "1960-09-01",
+  "closed": "2020-05-07",
+  "summary": "札沼線（学園都市線）の駅。1960年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1960-09-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E6%9C%AD%E7%9A%84%E9%A7%85%E5%85%A8%E4%BD%93.jpg",
+    "alt": "札的駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E7%9A%84%E9%A7%85%E5%85%A8%E4%BD%93.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札的駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札的駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線（学園都市線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

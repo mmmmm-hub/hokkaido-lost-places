@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11663615",
+  "name": "静川駅",
+  "kana": "しずかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.66592,
+    "lng": 141.80047,
+    "precision": "approximate"
+  },
+  "opened": "1922-07-24",
+  "closed": "1943-11-01",
+  "summary": "富内線の駅。1922年に開業し、1943年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-07-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1943-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "静川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/静川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

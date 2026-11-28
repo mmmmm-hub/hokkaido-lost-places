@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11487828",
+  "name": "当幌駅",
+  "kana": "とうほろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.51278,
+    "lng": 144.91583,
+    "precision": "approximate"
+  },
+  "opened": "1937-10-30",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1937年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-10-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tohoro_eki.jpg/960px-Tohoro_eki.jpg",
+    "alt": "当幌駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Tohoro_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "当幌駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/当幌駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

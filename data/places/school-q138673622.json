@@ -1,0 +1,47 @@
+{
+  "id": "school-q138673622",
+  "name": "歌登町立大奮小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "枝幸町",
+  "coordinates": {
+    "lat": 44.72792,
+    "lng": 142.56238,
+    "precision": "approximate"
+  },
+  "opened": "1934-03-29",
+  "closed": "1974-03-31",
+  "summary": "枝幸町にあった小学校。1934年に開校し、1974年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1934-03-29",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1974-03-31",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "歌登町立大奮小学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/歌登町立大奮小学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

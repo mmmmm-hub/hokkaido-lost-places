@@ -45,6 +45,9 @@ export function SiteHeader() {
             </li>
           ))}
           <li>
+            <Link href="/lines">路線から見る</Link>
+          </li>
+          <li>
             <Link href="/ask">相談してさがす</Link>
           </li>
           <li>

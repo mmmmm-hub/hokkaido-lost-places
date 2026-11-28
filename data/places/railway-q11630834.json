@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11630834",
+  "name": "角田駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "栗山町",
+  "coordinates": {
+    "lat": 43.03406,
+    "lng": 141.81197,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1926-10-14",
+  "summary": "駅。1926年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-10-14",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kakuta_eki_ato.jpg/960px-Kakuta_eki_ato.jpg",
+    "alt": "角田駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Kakuta_eki_ato.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "角田駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/角田駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

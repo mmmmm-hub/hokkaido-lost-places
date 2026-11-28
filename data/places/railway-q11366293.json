@@ -1,0 +1,62 @@
+{
+  "id": "railway-q11366293",
+  "name": "中標津駅",
+  "kana": "なかしべつえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.54861,
+    "lng": 144.97639,
+    "precision": "approximate"
+  },
+  "opened": "1914-10-01",
+  "closed": "1989-04-30",
+  "summary": "駅。1914年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-10-01",
+      "label": "開業",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Shibetsu_Line_Nakashibetsu_Station1.jpg/960px-Shibetsu_Line_Nakashibetsu_Station1.jpg",
+    "alt": "中標津駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibetsu_Line_Nakashibetsu_Station1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中標津駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中標津駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28",
+      "note": "名前と位置の出典"
+    },
+    {
+      "id": "s2",
+      "title": "Q11366293 - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11366293",
+      "publisher": "ウィキデータ",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

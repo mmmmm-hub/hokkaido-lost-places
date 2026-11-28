@@ -1,0 +1,43 @@
+{
+  "id": "railway-q11404515",
+  "name": "北頓別仮乗降場",
+  "kana": "きたとんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "浜頓別町",
+  "coordinates": {
+    "lat": 45.13551,
+    "lng": 142.35549,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1967-10-01",
+  "summary": "天北線の仮乗降場。1967年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1967-10-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北頓別仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北頓別仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

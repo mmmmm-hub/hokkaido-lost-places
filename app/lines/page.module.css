@@ -1,0 +1,53 @@
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.line {
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  box-shadow: var(--shadow);
+}
+
+.line summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  min-height: 52px;
+  padding: 0 var(--s-2);
+  cursor: pointer;
+}
+
+.lineName {
+  font-weight: 700;
+}
+
+.line[open] summary {
+  border-bottom: 1px solid var(--c-line);
+}
+
+.stations {
+  padding: 4px var(--s-2) var(--s-1);
+}
+
+.station {
+  display: grid;
+  grid-template-columns: 1fr auto 16px;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: 44px;
+  border-bottom: 1px solid var(--c-line);
+  color: var(--c-text);
+  text-decoration: none;
+}
+
+.stations li:last-child .station {
+  border-bottom: 0;
+}
+
+.lines > li {
+  scroll-margin-top: 80px;
+}

@@ -1,0 +1,53 @@
+{
+  "id": "facility-q28684861",
+  "name": "ススキノラフィラ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.055,
+    "lng": 141.35278,
+    "precision": "approximate"
+  },
+  "opened": "2009-03-26",
+  "closed": "2020-05-17",
+  "summary": "札幌市にあった商業施設。2009年に開設し、2020年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2009-03-26",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-17",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Susukino_LAFILER.JPG/960px-Susukino_LAFILER.JPG",
+    "alt": "ススキノラフィラの写真",
+    "credit": "アルトクール / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Susukino_LAFILER.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ススキノラフィラ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ススキノラフィラ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

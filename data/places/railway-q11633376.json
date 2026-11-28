@@ -1,0 +1,54 @@
+{
+  "id": "railway-q11633376",
+  "name": "豊城駅",
+  "kana": "とよしろ",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.59626,
+    "lng": 141.95595,
+    "precision": "approximate"
+  },
+  "opened": "1922-07-24",
+  "closed": "1986-11-01",
+  "summary": "駅。1922年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-07-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Toyoshiro_eki.jpg/960px-Toyoshiro_eki.jpg",
+    "alt": "豊城駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyoshiro_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊城駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊城駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

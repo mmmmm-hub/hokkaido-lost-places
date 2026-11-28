@@ -1,0 +1,46 @@
+{
+  "id": "facility-q22120940",
+  "name": "札幌飛行場",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.08964,
+    "lng": 141.33789,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1945",
+  "summary": "札幌市にあった空港。1945年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1945",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Sapporo_airfield_ruins_aerial_photograph_1947.jpg",
+    "alt": "札幌飛行場の写真",
+    "credit": "国土地理院 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sapporo_airfield_ruins_aerial_photograph_1947.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌飛行場 (初代) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌飛行場_(初代)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

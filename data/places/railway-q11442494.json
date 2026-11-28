@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11442494",
+  "name": "天塩金浦駅",
+  "kana": "てしおかなうら",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "遠別町",
+  "coordinates": {
+    "lat": 44.6875,
+    "lng": 141.79478,
+    "precision": "approximate"
+  },
+  "opened": "1958-10-18",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1958年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958-10-18",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/TeshioKanaura_eki.jpg",
+    "alt": "天塩金浦駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:TeshioKanaura_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天塩金浦駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天塩金浦駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

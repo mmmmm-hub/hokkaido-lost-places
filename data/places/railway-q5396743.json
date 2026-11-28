@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5396743",
+  "name": "江差駅",
+  "kana": "えさし",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "江差町",
+  "coordinates": {
+    "lat": 41.8563,
+    "lng": 140.1282,
+    "precision": "approximate"
+  },
+  "opened": "1936-11-10",
+  "closed": "2014-05-12",
+  "summary": "江差線の駅。1936年に開業し、2014年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1936-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-05-12",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Esashi_Station_20110827.jpg/960px-Esashi_Station_20110827.jpg",
+    "alt": "江差駅の写真",
+    "credit": "Rsa / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Esashi_Station_20110827.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "江差駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/江差駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "江差線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

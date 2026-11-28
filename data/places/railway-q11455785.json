@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11455785",
+  "name": "富丘駅",
+  "kana": "とみおかえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "興部町",
+  "coordinates": {
+    "lat": 44.41194,
+    "lng": 143.25028,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1956-09-01",
+  "summary": "駅。1956年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-09-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%E5%90%8D%E5%AF%84%E6%9C%AC%E7%B7%9A%E5%AF%8C%E4%B8%98%E9%A7%85%E8%B7%A1.jpg/960px-%E5%90%8D%E5%AF%84%E6%9C%AC%E7%B7%9A%E5%AF%8C%E4%B8%98%E9%A7%85%E8%B7%A1.jpg",
+    "alt": "富丘駅の写真",
+    "credit": "Kei365 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%90%8D%E5%AF%84%E6%9C%AC%E7%B7%9A%E5%AF%8C%E4%B8%98%E9%A7%85%E8%B7%A1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "富丘駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/富丘駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

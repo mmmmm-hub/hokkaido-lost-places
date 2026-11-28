@@ -64,14 +64,17 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           <div className={styles.chips}>
             <CategoryBadge category={place.category} />
             <span className="badge t-num">{yearsText(place)}</span>
+            {place.category === "railway" && place.tags[0] ? (
+              <Link href={`/lines#line-${place.tags[0]}`} className="badge">
+                {place.tags[0]}
+              </Link>
+            ) : null}
           </div>
         </header>
 
         <Photo place={toSummary(place)} size="large" />
 
-        {place.review === "auto" ? (
-          <p className={styles.auto}>ウィキペディアの記事から自動で取り込んだ記録です。人による確認はまだです。</p>
-        ) : null}
+
 
         <section className="stack-1" aria-labelledby="summary-title">
           <h2 id="summary-title" className="section-heading">

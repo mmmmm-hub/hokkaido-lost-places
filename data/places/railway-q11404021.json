@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404021",
+  "name": "北見富丘駅",
+  "kana": "きたみとみおか",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 44.08833,
+    "lng": 143.98139,
+    "precision": "approximate"
+  },
+  "opened": "1952-12-06",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1952年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952-12-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Kitami_Tomioka_Station.jpg",
+    "alt": "北見富丘駅の写真",
+    "credit": "毎日新聞社 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitami_Tomioka_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見富丘駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見富丘駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

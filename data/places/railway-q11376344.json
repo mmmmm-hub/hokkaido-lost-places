@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11376344",
+  "name": "仁宇布駅",
+  "kana": "にうぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "美深町",
+  "coordinates": {
+    "lat": 44.54739,
+    "lng": 142.56914,
+    "precision": "approximate"
+  },
+  "opened": "1964-10-05",
+  "closed": "1985-09-17",
+  "summary": "美幸線の駅。1964年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-10-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-09-17",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/NIUPU_st.JPG/960px-NIUPU_st.JPG",
+    "alt": "仁宇布駅の写真",
+    "credit": "Snap55 / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:NIUPU_st.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "仁宇布駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/仁宇布駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "美幸線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

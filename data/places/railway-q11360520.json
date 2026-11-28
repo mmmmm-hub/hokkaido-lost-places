@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11360520",
+  "name": "上音威子府駅",
+  "kana": "かみおといねっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "音威子府村",
+  "coordinates": {
+    "lat": 44.77436,
+    "lng": 142.25439,
+    "precision": "approximate"
+  },
+  "opened": "1914-11-07",
+  "closed": "1989-05-01",
+  "summary": "天北線の駅。1914年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1914-11-07",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/KamiOtoineppu_Station_about_1930s.jpg",
+    "alt": "上音威子府駅の写真",
+    "credit": "Nisanyongo / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:KamiOtoineppu_Station_about_1930s.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上音威子府駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上音威子府駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

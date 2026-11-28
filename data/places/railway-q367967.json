@@ -1,0 +1,56 @@
+{
+  "id": "railway-q367967",
+  "name": "下徳富駅",
+  "kana": "しもとっぷ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "新十津川町",
+  "coordinates": {
+    "lat": 43.5024,
+    "lng": 141.8556,
+    "precision": "approximate"
+  },
+  "opened": "1934-10-10",
+  "closed": "2020-05-07",
+  "summary": "札沼線（学園都市線）の駅。1934年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1934-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/JR_Sassho-Line_Shimo-Toppu_Station_building.jpg/960px-JR_Sassho-Line_Shimo-Toppu_Station_building.jpg",
+    "alt": "下徳富駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sassho-Line_Shimo-Toppu_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "下徳富駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/下徳富駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線（学園都市線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

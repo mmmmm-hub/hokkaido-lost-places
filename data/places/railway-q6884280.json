@@ -1,0 +1,46 @@
+{
+  "id": "railway-q6884280",
+  "name": "宮越駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "hiyama",
+  "municipality": "上ノ国町",
+  "coordinates": {
+    "lat": 41.7621,
+    "lng": 140.185,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1964-12-30",
+  "summary": "駅。1964年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-12-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Miyakoshi_stn.jpg",
+    "alt": "宮越駅の写真",
+    "credit": "Bakkai / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Miyakoshi_stn.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "宮越駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/宮越駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

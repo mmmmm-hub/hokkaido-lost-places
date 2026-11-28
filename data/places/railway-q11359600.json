@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11359600",
+  "name": "上渚滑駅",
+  "kana": "かみしょこつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.24278,
+    "lng": 143.2625,
+    "precision": "approximate"
+  },
+  "opened": "1923-11-05",
+  "closed": "1985-04-01",
+  "summary": "渚滑線の駅。1923年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E4%B8%8A%E6%B8%9A%E6%BB%91%E9%A7%85_%2816025017086%29.jpg/960px-%E4%B8%8A%E6%B8%9A%E6%BB%91%E9%A7%85_%2816025017086%29.jpg",
+    "alt": "上渚滑駅の写真",
+    "credit": "Patricia Tse / CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B8%9A%E6%BB%91%E9%A7%85_(16025017086).jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上渚滑駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上渚滑駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "渚滑線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11605327",
+  "name": "紋別駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.35264,
+    "lng": 143.35217,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1921-03-25",
+  "summary": "駅。1921年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-03-25",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Okhotsk_Hyomon-no-Eki_01.jpg/960px-Okhotsk_Hyomon-no-Eki_01.jpg",
+    "alt": "紋別駅の写真",
+    "credit": "Suikotei / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Okhotsk_Hyomon-no-Eki_01.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "紋別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/紋別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

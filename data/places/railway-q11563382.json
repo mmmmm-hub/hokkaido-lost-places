@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11563382",
+  "name": "湧別駅",
+  "kana": "ゆうべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.22392,
+    "lng": 143.61953,
+    "precision": "approximate"
+  },
+  "opened": "1916-11-21",
+  "closed": "1989-05-01",
+  "summary": "名寄本線（支線）の駅。1916年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1916-11-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Y%C5%ABbetsu_station01.JPG/960px-Y%C5%ABbetsu_station01.JPG",
+    "alt": "湧別駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Y%C5%ABbetsu_station01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "湧別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/湧別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線（支線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

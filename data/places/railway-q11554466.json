@@ -1,0 +1,40 @@
+{
+  "id": "railway-q11554466",
+  "name": "沼尻駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.96944,
+    "lng": 144.39333,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1926-02-01",
+  "summary": "駅。1926年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1926-02-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "沼尻駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/沼尻駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

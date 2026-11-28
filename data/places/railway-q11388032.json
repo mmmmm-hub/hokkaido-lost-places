@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11388032",
+  "name": "元紋別駅",
+  "kana": "もともんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.32225,
+    "lng": 143.37756,
+    "precision": "approximate"
+  },
+  "opened": "1921-03-25",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1921年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-03-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/MotoMonbetsu_eki.jpg",
+    "alt": "元紋別駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:MotoMonbetsu_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "元紋別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/元紋別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11659823",
+  "name": "雪の美術館",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.77172,
+    "lng": 142.30847,
+    "precision": "approximate"
+  },
+  "opened": "1991-05-26",
+  "closed": "2020-06-30",
+  "summary": "旭川市にあった博物館。1991年に開設し、2020年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1991-05-26",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-06-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Snow_Crystals_Museum-20160725-1.jpg/960px-Snow_Crystals_Museum-20160725-1.jpg",
+    "alt": "雪の美術館の写真",
+    "credit": "Araisyohei / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Snow_Crystals_Museum-20160725-1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "雪の美術館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/雪の美術館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

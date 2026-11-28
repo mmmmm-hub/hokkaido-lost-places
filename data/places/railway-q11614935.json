@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11614935",
+  "name": "芭呂沢駅",
+  "kana": "ばろさわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.59758,
+    "lng": 142.05014,
+    "precision": "approximate"
+  },
+  "opened": "1923-06-12",
+  "closed": "1943-08-01",
+  "summary": "金山線の駅。1923年に開業し、1943年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-06-12",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1943-08-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "芭呂沢駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/芭呂沢駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "金山線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

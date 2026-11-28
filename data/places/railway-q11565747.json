@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11565747",
+  "name": "潮見町駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.36286,
+    "lng": 143.35083,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1959-11-01",
+  "summary": "駅。1959年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Shiomicho_eki.jpg",
+    "alt": "潮見町駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shiomicho_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "潮見町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/潮見町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

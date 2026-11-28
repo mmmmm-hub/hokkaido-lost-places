@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11359457",
+  "name": "上武佐駅",
+  "kana": "かみむさ",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.61722,
+    "lng": 144.99833,
+    "precision": "approximate"
+  },
+  "opened": "1937-10-30",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1937年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-10-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Shibetsu_Line_Kamimusa_Station1.jpg/960px-Shibetsu_Line_Kamimusa_Station1.jpg",
+    "alt": "上武佐駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shibetsu_Line_Kamimusa_Station1.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上武佐駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上武佐駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

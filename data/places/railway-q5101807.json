@@ -1,0 +1,56 @@
+{
+  "id": "railway-q5101807",
+  "name": "知来乙駅",
+  "kana": "ちらいおつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "月形町",
+  "coordinates": {
+    "lat": 43.3318,
+    "lng": 141.6495,
+    "precision": "approximate"
+  },
+  "opened": "1958-07-01",
+  "closed": "2020-05-07",
+  "summary": "札沼線（学園都市線）の駅。1958年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958-07-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E7%9F%A5%E6%9D%A5%E4%B9%99%E9%A7%85%E5%85%A8%E6%99%AF.jpg",
+    "alt": "知来乙駅の写真",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%9F%A5%E6%9D%A5%E4%B9%99%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "知来乙駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/知来乙駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線（学園都市線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

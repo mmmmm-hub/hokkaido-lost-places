@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11597506",
+  "name": "空知太信号場",
+  "kana": "そらちぶと",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "砂川市",
+  "coordinates": {
+    "lat": 43.52986,
+    "lng": 141.9125,
+    "precision": "approximate"
+  },
+  "opened": "1940-09-15",
+  "closed": "1956-10-20",
+  "summary": "函館本線の信号場。1940年に開業し、1956年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1940-09-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1956-10-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "空知太信号場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/空知太信号場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "函館本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

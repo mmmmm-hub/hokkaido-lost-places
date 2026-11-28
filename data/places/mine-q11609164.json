@@ -1,0 +1,40 @@
+{
+  "id": "mine-q11609164",
+  "name": "美流渡炭鉱",
+  "aliases": [],
+  "category": "mine",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.14122,
+    "lng": 141.92892,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1966",
+  "summary": "岩見沢市にあった鉱山。1966年に閉山した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1966",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美流渡炭鉱 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美流渡炭鉱",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11396467",
+  "name": "初山別駅",
+  "kana": "しょさんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "初山別村",
+  "coordinates": {
+    "lat": 44.53294,
+    "lng": 141.76828,
+    "precision": "approximate"
+  },
+  "opened": "1957-11-06",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1957年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-11-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kiha40246_HaboroLine_Shosanbetsu_19840729.jpg/960px-Kiha40246_HaboroLine_Shosanbetsu_19840729.jpg",
+    "alt": "初山別駅の写真",
+    "credit": "Olegushka / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kiha40246_HaboroLine_Shosanbetsu_19840729.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "初山別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/初山別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

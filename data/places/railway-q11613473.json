@@ -1,0 +1,54 @@
+{
+  "id": "railway-q11613473",
+  "name": "興部駅",
+  "kana": "おこっぺ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "興部町",
+  "coordinates": {
+    "lat": 44.46914,
+    "lng": 143.11681,
+    "precision": "approximate"
+  },
+  "opened": "1921-03-25",
+  "closed": "1989-05-01",
+  "summary": "駅。1921年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-03-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/OkoppeStation.JPG/960px-OkoppeStation.JPG",
+    "alt": "興部駅の写真",
+    "credit": "Ippukucho / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:OkoppeStation.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "興部駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/興部駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

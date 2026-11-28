@@ -1,0 +1,54 @@
+{
+  "id": "school-q5878092",
+  "name": "専修大学北海道短期大学",
+  "kana": "せんしゅうだいがくほっかいどうたんきだいがく",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.29094,
+    "lng": 141.86172,
+    "precision": "approximate"
+  },
+  "opened": "1968",
+  "closed": "2017",
+  "summary": "美唄市にあった大学。1968年に開校し、2017年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2017",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Senshu-University_Hokkaido_college.jpg/960px-Senshu-University_Hokkaido_college.jpg",
+    "alt": "専修大学北海道短期大学の写真",
+    "credit": "Rsa / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Senshu-University_Hokkaido_college.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "専修大学北海道短期大学 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/専修大学北海道短期大学",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

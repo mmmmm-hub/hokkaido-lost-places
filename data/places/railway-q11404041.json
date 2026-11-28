@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11404041",
+  "name": "北見滝ノ上駅",
+  "kana": "きたみたきのうえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.19375,
+    "lng": 143.07083,
+    "precision": "approximate"
+  },
+  "opened": "1923-11-05",
+  "closed": "1985-04-01",
+  "summary": "渚滑線の駅。1923年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kitami-Takinoue_Station_202605.jpg/960px-Kitami-Takinoue_Station_202605.jpg",
+    "alt": "北見滝ノ上駅の写真",
+    "credit": "Sashimiteishoku / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitami-Takinoue_Station_202605.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見滝ノ上駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見滝ノ上駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "渚滑線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

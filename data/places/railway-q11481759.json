@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11481759",
+  "name": "幌加内駅",
+  "kana": "ほろかない",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.01111,
+    "lng": 142.15694,
+    "precision": "approximate"
+  },
+  "opened": "1929-11-08",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1929年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1929-11-08",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Horokanai-Sta.jpg/960px-Horokanai-Sta.jpg",
+    "alt": "幌加内駅の写真",
+    "credit": "Cassiopeia sweet / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Horokanai-Sta.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幌加内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幌加内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

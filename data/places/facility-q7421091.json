@@ -1,0 +1,53 @@
+{
+  "id": "facility-q7421091",
+  "name": "札幌エスタ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0675,
+    "lng": 141.35278,
+    "precision": "approximate"
+  },
+  "opened": "1978-09-01",
+  "closed": "2023-08-31",
+  "summary": "札幌市にあった商業施設。1978年に開設し、2023年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1978-09-01",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2023-08-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/ESTA_JR_Sapporo_Sta01n3200.jpg/960px-ESTA_JR_Sapporo_Sta01n3200.jpg",
+    "alt": "札幌エスタの写真",
+    "credit": "663highland / CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:ESTA_JR_Sapporo_Sta01n3200.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌エスタ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌エスタ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

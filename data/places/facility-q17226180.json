@@ -1,0 +1,53 @@
+{
+  "id": "facility-q17226180",
+  "name": "サツエキ Bridge",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06786,
+    "lng": 141.34781,
+    "precision": "approximate"
+  },
+  "opened": "2011-05-28",
+  "closed": "2022-06-30",
+  "summary": "札幌市にあった商業施設。2011年に開設し、2022年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011-05-28",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-06-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Satsueki-Bridge01.JPG/960px-Satsueki-Bridge01.JPG",
+    "alt": "サツエキ Bridgeの写真",
+    "credit": "RJD / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Satsueki-Bridge01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サツエキ Bridge - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/サツエキ_Bridge",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

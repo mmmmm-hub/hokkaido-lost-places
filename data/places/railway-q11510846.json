@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11510846",
+  "name": "日高町駅",
+  "kana": "ひだかちょう",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.88183,
+    "lng": 142.43236,
+    "precision": "approximate"
+  },
+  "opened": "1964-11-05",
+  "closed": "1986-11-01",
+  "summary": "富内線の駅。1964年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%E6%97%A5%E9%AB%98%E7%94%BA%E9%A7%85.jpg/960px-%E6%97%A5%E9%AB%98%E7%94%BA%E9%A7%85.jpg",
+    "alt": "日高町駅の写真",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E9%AB%98%E7%94%BA%E9%A7%85.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "日高町駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日高町駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

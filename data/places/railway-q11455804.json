@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11455804",
+  "name": "富内駅",
+  "kana": "とみうちえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.7833,
+    "lng": 142.2198,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1923-11-11",
+  "summary": "駅。1923年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1923-11-11",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/DSCF0376-1-.jpg/960px-DSCF0376-1-.jpg",
+    "alt": "富内駅の写真",
+    "credit": "光朝 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSCF0376-1-.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "富内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/富内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11566103",
+  "name": "濁川駅",
+  "kana": "にごりかわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.1925,
+    "lng": 143.10972,
+    "precision": "approximate"
+  },
+  "opened": "1924-10-21",
+  "closed": "1985-04-01",
+  "summary": "渚滑線の駅。1924年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-10-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Nigorikawa_sta20190914.jpg/960px-Nigorikawa_sta20190914.jpg",
+    "alt": "濁川駅の写真",
+    "credit": "Misei sen / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nigorikawa_sta20190914.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "濁川駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/濁川駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "渚滑線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

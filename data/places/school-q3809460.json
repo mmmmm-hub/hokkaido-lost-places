@@ -1,0 +1,54 @@
+{
+  "id": "school-q3809460",
+  "name": "北海道薬科大学",
+  "kana": "ほっかいどうやっかだいがく",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.14258,
+    "lng": 141.14122,
+    "precision": "approximate"
+  },
+  "opened": "1974",
+  "closed": "2018",
+  "summary": "小樽市にあった大学。1974年に開校し、2018年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2018",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hokkaido_College_of_Pharmacy_Otaru_Campus.JPG/960px-Hokkaido_College_of_Pharmacy_Otaru_Campus.JPG",
+    "alt": "北海道薬科大学の写真",
+    "credit": "禁樹なずな / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_College_of_Pharmacy_Otaru_Campus.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道薬科大学 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道薬科大学",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

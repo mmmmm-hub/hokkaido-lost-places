@@ -644,6 +644,7 @@ h3 {
   cursor: pointer;
 }
 
-a.chip {
+a.chip,
+a.badge {
   text-decoration: none;
 }

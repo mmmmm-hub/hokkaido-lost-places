@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11560206",
+  "name": "深牛駅",
+  "kana": "ふかうし",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.77197,
+    "lng": 142.19153,
+    "precision": "approximate"
+  },
+  "opened": "1924-06-10",
+  "closed": "1943-08-01",
+  "summary": "金山線（富内線）の駅。1924年に開業し、1943年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1924-06-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1943-08-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "深牛駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/深牛駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "金山線（富内線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

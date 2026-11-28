@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11358536",
+  "name": "上厚真駅",
+  "kana": "かみあつま",
+  "aliases": [],
+  "category": "railway",
+  "region": "iburi",
+  "municipality": "厚真町",
+  "coordinates": {
+    "lat": 42.64211,
+    "lng": 141.84833,
+    "precision": "approximate"
+  },
+  "opened": "1922-07-24",
+  "closed": "1943-11-01",
+  "summary": "富内線の駅。1922年に開業し、1943年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-07-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1943-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上厚真駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上厚真駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

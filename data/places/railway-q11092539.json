@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11092539",
+  "name": "朝日駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.15956,
+    "lng": 141.87408,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1919-11-11",
+  "summary": "駅。1919年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919-11-11",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Asahi_Station_Manji_Line_Hokkaido_Japan.jpg/960px-Asahi_Station_Manji_Line_Hokkaido_Japan.jpg",
+    "alt": "朝日駅の写真",
+    "credit": "user:ほくなん / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Asahi_Station_Manji_Line_Hokkaido_Japan.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "朝日駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/朝日駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

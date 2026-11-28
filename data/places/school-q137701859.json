@@ -1,0 +1,47 @@
+{
+  "id": "school-q137701859",
+  "name": "滝上町立拓雄小中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.01488,
+    "lng": 143.03892,
+    "precision": "approximate"
+  },
+  "opened": "1951-01-27",
+  "closed": "1968-03-16",
+  "summary": "滝上町にあった中学校。1951年に開校し、1968年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951-01-27",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1968-03-16",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "滝上町立拓雄小中学校 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/滝上町立拓雄小中学校",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

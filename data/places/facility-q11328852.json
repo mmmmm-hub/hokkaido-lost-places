@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11328852",
+  "name": "パセオ",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06861,
+    "lng": 141.35194,
+    "precision": "approximate"
+  },
+  "opened": "1989-07-14",
+  "closed": "2022-09-30",
+  "summary": "札幌市にあった商業施設。1989年に開設し、2022年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1989-07-14",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-09-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paseo_B1_201406.jpg/960px-Paseo_B1_201406.jpg",
+    "alt": "パセオの写真",
+    "credit": "Wpcpey / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Paseo_B1_201406.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "パセオ (札幌市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/パセオ_(札幌市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

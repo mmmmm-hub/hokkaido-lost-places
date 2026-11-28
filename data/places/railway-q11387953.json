@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11387953",
+  "name": "元沢木仮乗降場",
+  "kana": "もとさわき",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "雄武町",
+  "coordinates": {
+    "lat": 44.52783,
+    "lng": 143.04736,
+    "precision": "approximate"
+  },
+  "opened": "1955-12-25",
+  "closed": "1985-07-15",
+  "summary": "興浜南線の仮乗降場。1955年に開業し、1985年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1985-07-15",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/MotoSawaki_eki.jpg",
+    "alt": "元沢木仮乗降場の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:MotoSawaki_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "元沢木仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/元沢木仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "興浜南線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "facility-q11487394",
+  "name": "弟子屈飛行場",
+  "kana": "てしかがひこうじょう",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "弟子屈町",
+  "coordinates": {
+    "lat": 43.47917,
+    "lng": 144.43583,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2009-09-24",
+  "summary": "弟子屈町にあった空港。2009年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2009-09-24",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Teshikaga_airfield%2CTeshikaga-town%2CJapan.JPG/960px-Teshikaga_airfield%2CTeshikaga-town%2CJapan.JPG",
+    "alt": "弟子屈飛行場の写真",
+    "credit": "katorisi / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teshikaga_airfield,Teshikaga-town,Japan.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "弟子屈飛行場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/弟子屈飛行場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11463277",
+  "name": "小石駅",
+  "kana": "こいし",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "猿払村",
+  "coordinates": {
+    "lat": 45.31139,
+    "lng": 142.05611,
+    "precision": "approximate"
+  },
+  "opened": "1922-11-01",
+  "closed": "1989-05-01",
+  "summary": "天北線の駅。1922年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1922-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Koishi_eki.jpg",
+    "alt": "小石駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Koishi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小石駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小石駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

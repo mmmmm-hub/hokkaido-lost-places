@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11359494",
+  "name": "上江別駅",
+  "kana": "かみえべつえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "江別市",
+  "coordinates": {
+    "lat": 43.10144,
+    "lng": 141.55383,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1930-11-03",
+  "summary": "駅。1930年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1930-11-03",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kamiebethu.JPG/960px-Kamiebethu.JPG",
+    "alt": "上江別駅の写真",
+    "credit": "投稿者名の記載なし / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamiebethu.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上江別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上江別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

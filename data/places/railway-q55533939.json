@@ -1,0 +1,50 @@
+{
+  "id": "railway-q55533939",
+  "name": "玉川駅",
+  "kana": "たまがわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.44206,
+    "lng": 142.15778,
+    "precision": "approximate"
+  },
+  "opened": "1959",
+  "closed": "1989-03-26",
+  "summary": "三井芦別鉄道線（貨物線）の駅。1959年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1959",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-03-26",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "玉川駅 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/玉川駅_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "三井芦別鉄道線（貨物線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

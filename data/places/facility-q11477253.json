@@ -1,0 +1,46 @@
+{
+  "id": "facility-q11477253",
+  "name": "嵐山市民スキー場",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "鷹栖町",
+  "coordinates": {
+    "lat": 43.79667,
+    "lng": 142.30556,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-02",
+  "summary": "鷹栖町にあったスキー場。2006年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006-02",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Asahikawa-Arashiyama.jpg/960px-Asahikawa-Arashiyama.jpg",
+    "alt": "嵐山市民スキー場の写真",
+    "credit": "wakimasa / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Asahikawa-Arashiyama.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "嵐山市民スキー場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/嵐山市民スキー場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "school-q11402399",
+  "name": "北海学園北見短期大学",
+  "kana": "ほっかいがくえんきたみたんきだいがく",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.7764,
+    "lng": 143.8742,
+    "precision": "approximate"
+  },
+  "opened": "1984",
+  "closed": "2004",
+  "summary": "北見市にあった大学。1984年に開校し、2004年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1984",
+      "label": "開校",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2004",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海学園北見短期大学 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海学園北見短期大学",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

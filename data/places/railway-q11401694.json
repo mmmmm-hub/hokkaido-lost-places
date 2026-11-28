@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11401694",
+  "name": "北平和駅",
+  "kana": "きたへいわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.19694,
+    "lng": 143.26875,
+    "precision": "approximate"
+  },
+  "opened": "1957-12-25",
+  "closed": "1987-03-23",
+  "summary": "士幌線の駅。1957年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-12-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-23",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/KitaHeiwa_eki.jpg",
+    "alt": "北平和駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:KitaHeiwa_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北平和駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北平和駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "士幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

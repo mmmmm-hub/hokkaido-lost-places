@@ -1,0 +1,56 @@
+{
+  "id": "railway-q6960153",
+  "name": "中小屋駅",
+  "kana": "なかごや",
+  "aliases": [],
+  "category": "railway",
+  "region": "ishikari",
+  "municipality": "当別町",
+  "coordinates": {
+    "lat": 43.3073,
+    "lng": 141.6021,
+    "precision": "approximate"
+  },
+  "opened": "1935-10-03",
+  "closed": "2020-05-07",
+  "summary": "札沼線（学園都市線）の駅。1935年に開業し、2020年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-10-03",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-05-07",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/JR_Sassho-Line_Nakagoya_Station_buildings.jpg/960px-JR_Sassho-Line_Nakagoya_Station_buildings.jpg",
+    "alt": "中小屋駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Sassho-Line_Nakagoya_Station_buildings.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "中小屋駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/中小屋駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "札沼線（学園都市線）"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

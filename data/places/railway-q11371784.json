@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11371784",
+  "name": "二見ヶ岡駅",
+  "kana": "ふたみがおか",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.00408,
+    "lng": 144.17161,
+    "precision": "approximate"
+  },
+  "opened": "1935-10-10",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1935年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Futamigaoka_eki.jpg",
+    "alt": "二見ヶ岡駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Futamigaoka_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "二見ヶ岡駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/二見ヶ岡駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

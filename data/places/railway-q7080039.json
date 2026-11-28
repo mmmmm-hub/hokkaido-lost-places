@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7080039",
+  "name": "荻伏駅",
+  "kana": "おぎふし",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "浦河町",
+  "coordinates": {
+    "lat": 42.2061,
+    "lng": 142.6895,
+    "precision": "approximate"
+  },
+  "opened": "1935-10-24",
+  "closed": "2021-04-01",
+  "summary": "日高本線の駅。1935年に開業し、2021年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-10-24",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/JR_Hidaka-Main-Line_Ogifushi_Station_building.jpg/960px-JR_Hidaka-Main-Line_Ogifushi_Station_building.jpg",
+    "alt": "荻伏駅の写真",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hidaka-Main-Line_Ogifushi_Station_building.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "荻伏駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/荻伏駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "日高本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11367964",
+  "name": "丸ヨ池内",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05961,
+    "lng": 141.35417,
+    "precision": "approximate"
+  },
+  "opened": "1968-09",
+  "closed": "2020-06-21",
+  "summary": "札幌市にあった百貨店。1968年に開設し、2020年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968-09",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-06-21",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/IKEUCHI_GATE_2022.jpg",
+    "alt": "丸ヨ池内の写真",
+    "credit": "Sinryow / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:IKEUCHI_GATE_2022.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "丸ヨ池内 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/丸ヨ池内",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

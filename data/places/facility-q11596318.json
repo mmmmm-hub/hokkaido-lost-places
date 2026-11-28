@@ -1,0 +1,40 @@
+{
+  "id": "facility-q11596318",
+  "name": "稚内市公園スキー場",
+  "aliases": [],
+  "category": "facility",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.41389,
+    "lng": 141.66389,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-21",
+  "summary": "稚内市にあったスキー場。2006年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006-03-21",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "稚内市公園スキー場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/稚内市公園スキー場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

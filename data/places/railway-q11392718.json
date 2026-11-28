@@ -1,0 +1,47 @@
+{
+  "id": "railway-q11392718",
+  "name": "共栄駅",
+  "kana": "きょうえいえき",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.25847,
+    "lng": 142.15556,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-08-20",
+  "summary": "駅。1955年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kyoei_eki_%28Shinmei%29.jpg",
+    "alt": "共栄駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Kyoei_eki_(Shinmei).jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "共栄駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/共栄駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

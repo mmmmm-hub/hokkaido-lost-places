@@ -1,0 +1,50 @@
+{
+  "id": "railway-q11526437",
+  "name": "東声問駅",
+  "kana": "ひがしこえとい",
+  "aliases": [],
+  "category": "railway",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.3989,
+    "lng": 141.782,
+    "precision": "approximate"
+  },
+  "opened": "1987-06-01",
+  "closed": "1987-06-02",
+  "summary": "天北線の駅。1987年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1987-06-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-06-02",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東声問駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東声問駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "天北線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

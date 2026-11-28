@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11579892",
+  "name": "白樺駅",
+  "kana": "しらかば",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "幌加内町",
+  "coordinates": {
+    "lat": 44.37347,
+    "lng": 142.19472,
+    "precision": "approximate"
+  },
+  "opened": "1941-10-10",
+  "closed": "1990-03-10",
+  "summary": "深名線の駅。1941年に開業し、1990年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1941-10-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1990-03-10",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Shirakaba_eki.jpg",
+    "alt": "白樺駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Shirakaba_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "白樺駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/白樺駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

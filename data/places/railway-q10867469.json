@@ -1,0 +1,56 @@
+{
+  "id": "railway-q10867469",
+  "name": "上春別駅",
+  "kana": "かみしゅんべつ",
+  "aliases": [],
+  "category": "railway",
+  "region": "nemuro",
+  "municipality": "別海町",
+  "coordinates": {
+    "lat": 43.45972,
+    "lng": 144.78639,
+    "precision": "approximate"
+  },
+  "opened": "1963-07-01",
+  "closed": "1989-04-30",
+  "summary": "標津線の駅。1963年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963-07-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-04-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kami-shunbetsu_station_ruins_202007.jpg/960px-Kami-shunbetsu_station_ruins_202007.jpg",
+    "alt": "上春別駅の写真",
+    "credit": "Hideaki2270 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kami-shunbetsu_station_ruins_202007.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上春別駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上春別駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "標津線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

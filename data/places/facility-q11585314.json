@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11585314",
+  "name": "石原裕次郎記念館",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.18528,
+    "lng": 141.02278,
+    "precision": "approximate"
+  },
+  "opened": "1991-07-22",
+  "closed": "2017-08-31",
+  "summary": "小樽市にあった博物館。1991年に開設し、2017年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1991-07-22",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2017-08-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Yujiro_kinenkan.jpg/960px-Yujiro_kinenkan.jpg",
+    "alt": "石原裕次郎記念館の写真",
+    "credit": "Komatta / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Yujiro_kinenkan.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "石原裕次郎記念館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/石原裕次郎記念館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

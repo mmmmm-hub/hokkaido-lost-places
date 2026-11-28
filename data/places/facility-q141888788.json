@@ -1,0 +1,47 @@
+{
+  "id": "facility-q141888788",
+  "name": "苫小牧駅前プラザegao",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.63853,
+    "lng": 141.59747,
+    "precision": "approximate"
+  },
+  "opened": "1977-11-01",
+  "closed": "2014-08-30",
+  "summary": "苫小牧市にあった商業施設。1977年に開設し、2014年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1977-11-01",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-08-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "苫小牧駅前プラザegao - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/苫小牧駅前プラザegao",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

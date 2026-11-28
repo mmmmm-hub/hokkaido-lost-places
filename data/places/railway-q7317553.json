@@ -1,0 +1,56 @@
+{
+  "id": "railway-q7317553",
+  "name": "礼受駅",
+  "kana": "れうけ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.90482,
+    "lng": 141.6112,
+    "precision": "approximate"
+  },
+  "opened": "1921-11-05",
+  "closed": "2016-12-05",
+  "summary": "留萌本線の駅。1921年に開業し、2016年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-11-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-12-05",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Reuke-station.JPG/960px-Reuke-station.JPG",
+    "alt": "礼受駅の写真",
+    "credit": "D-s-yama / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Reuke-station.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "礼受駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/礼受駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "留萌本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

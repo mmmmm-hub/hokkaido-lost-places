@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11633291",
+  "name": "豊住駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "置戸町",
+  "coordinates": {
+    "lat": 43.70136,
+    "lng": 143.63066,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-08-20",
+  "summary": "駅。1955年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955-08-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Toyozumi_sta_Hokkaido%2C_JAPAN.jpg/960px-Toyozumi_sta_Hokkaido%2C_JAPAN.jpg",
+    "alt": "豊住駅の写真",
+    "credit": "ja:User:Si-take. / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyozumi_sta_Hokkaido,_JAPAN.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "豊住駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/豊住駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

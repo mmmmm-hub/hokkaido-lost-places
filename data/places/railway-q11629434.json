@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11629434",
+  "name": "西興部駅",
+  "kana": "にしおこっぺ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "西興部村",
+  "coordinates": {
+    "lat": 44.33028,
+    "lng": 142.94622,
+    "precision": "approximate"
+  },
+  "opened": "1921-10-05",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1921年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-10-05",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Nayoro_Main_Line_Nishiokoppe_Station.jpg/960px-Nayoro_Main_Line_Nishiokoppe_Station.jpg",
+    "alt": "西興部駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nayoro_Main_Line_Nishiokoppe_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西興部駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西興部駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

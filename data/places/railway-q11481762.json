@@ -1,0 +1,46 @@
+{
+  "id": "railway-q11481762",
+  "name": "幌加駅",
+  "aliases": [],
+  "category": "railway",
+  "region": "tokachi",
+  "municipality": "上士幌町",
+  "coordinates": {
+    "lat": 43.44833,
+    "lng": 143.14875,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1939-11-18",
+  "summary": "駅。1939年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1939-11-18",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Horoka-STA.jpg/960px-Horoka-STA.jpg",
+    "alt": "幌加駅の写真",
+    "credit": "MaedaAkihiko / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Horoka-STA.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "幌加駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/幌加駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

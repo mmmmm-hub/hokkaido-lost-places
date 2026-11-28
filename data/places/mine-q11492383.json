@@ -1,0 +1,40 @@
+{
+  "id": "mine-q11492383",
+  "name": "恵庭鉱山",
+  "aliases": [],
+  "category": "mine",
+  "region": "ishikari",
+  "municipality": "恵庭市",
+  "coordinates": {
+    "lat": 42.81664,
+    "lng": 141.26589,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1943",
+  "summary": "恵庭市にあった鉱山。1943年に閉山した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1943",
+      "label": "閉山",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "恵庭鉱山 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/恵庭鉱山",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

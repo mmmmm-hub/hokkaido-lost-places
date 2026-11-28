@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11498071",
+  "name": "振内駅",
+  "kana": "ふれない",
+  "aliases": [],
+  "category": "railway",
+  "region": "hidaka",
+  "municipality": "平取町",
+  "coordinates": {
+    "lat": 42.72744,
+    "lng": 142.29611,
+    "precision": "approximate"
+  },
+  "opened": "1958-11-15",
+  "closed": "1986-11-01",
+  "summary": "富内線の駅。1958年に開業し、1986年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958-11-15",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1986-11-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E6%8C%AF%E5%86%85%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8.jpg/960px-%E6%8C%AF%E5%86%85%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8.jpg",
+    "alt": "振内駅の写真",
+    "credit": "投稿者名の記載なし / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%8C%AF%E5%86%85%E9%89%84%E9%81%93%E8%A8%98%E5%BF%B5%E9%A4%A8.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "振内駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/振内駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "富内線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11498088",
+  "name": "振老駅",
+  "kana": "ふらおい",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "天塩町",
+  "coordinates": {
+    "lat": 44.97556,
+    "lng": 141.79,
+    "precision": "approximate"
+  },
+  "opened": "1935-06-30",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1935年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-06-30",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Furaoi_eki.jpg",
+    "alt": "振老駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Furaoi_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "振老駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/振老駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

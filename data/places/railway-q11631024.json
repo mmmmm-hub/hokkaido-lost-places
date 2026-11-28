@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11631024",
+  "name": "計呂地駅",
+  "kana": "けろち",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.10294,
+    "lng": 143.72861,
+    "precision": "approximate"
+  },
+  "opened": "1935-10-20",
+  "closed": "1987-03-20",
+  "summary": "湧網線の駅。1935年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1935-10-20",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-20",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Kerochi_station01.JPG/960px-Kerochi_station01.JPG",
+    "alt": "計呂地駅の写真",
+    "credit": "221.20 / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kerochi_station01.JPG"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "計呂地駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/計呂地駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "湧網線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

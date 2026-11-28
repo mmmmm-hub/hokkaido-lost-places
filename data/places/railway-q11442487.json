@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11442487",
+  "name": "天塩弥生駅",
+  "kana": "てしおやよい",
+  "aliases": [],
+  "category": "railway",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.33472,
+    "lng": 142.38583,
+    "precision": "approximate"
+  },
+  "opened": "1937-11-10",
+  "closed": "1995-09-04",
+  "summary": "深名線の駅。1937年に開業し、1995年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1937-11-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-09-04",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Teshioyayoieki-facade.jpg/960px-Teshioyayoieki-facade.jpg",
+    "alt": "天塩弥生駅の写真",
+    "credit": "Usagito / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teshioyayoieki-facade.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天塩弥生駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天塩弥生駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "深名線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

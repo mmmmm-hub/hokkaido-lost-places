@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11459343",
+  "name": "小向駅",
+  "kana": "こむかい",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.27511,
+    "lng": 143.45239,
+    "precision": "approximate"
+  },
+  "opened": "1921-03-25",
+  "closed": "1989-05-01",
+  "summary": "名寄本線の駅。1921年に開業し、1989年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1921-03-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1989-05-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Nayoro_Main_Line_Komukai_Station.jpg/960px-Nayoro_Main_Line_Komukai_Station.jpg",
+    "alt": "小向駅の写真",
+    "credit": "TangoDiscovery / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nayoro_Main_Line_Komukai_Station.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "小向駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/小向駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "名寄本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

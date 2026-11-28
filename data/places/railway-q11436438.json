@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11436438",
+  "name": "大椴駅",
+  "kana": "おおとど",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "小平町",
+  "coordinates": {
+    "lat": 44.07406,
+    "lng": 141.66961,
+    "precision": "approximate"
+  },
+  "opened": "1927-10-25",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1927年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1927-10-25",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ootodo_eki.jpg",
+    "alt": "大椴駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Ootodo_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大椴駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大椴駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "railway-q17229382",
+  "name": "鳥ノ沢仮乗降場",
+  "kana": "とりのさわ",
+  "aliases": [],
+  "category": "railway",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.85151,
+    "lng": 144.07494,
+    "precision": "approximate"
+  },
+  "opened": "1948-11-01",
+  "closed": "1971-07-01",
+  "summary": "石北本線の仮乗降場。1948年に開業し、1971年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948-11-01",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1971-07-01",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鳥ノ沢仮乗降場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鳥ノ沢仮乗降場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "石北本線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

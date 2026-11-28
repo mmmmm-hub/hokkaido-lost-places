@@ -1,0 +1,56 @@
+{
+  "id": "railway-q11442488",
+  "name": "天塩栄駅",
+  "kana": "てしおさかえ",
+  "aliases": [],
+  "category": "railway",
+  "region": "rumoi",
+  "municipality": "初山別村",
+  "coordinates": {
+    "lat": 44.48097,
+    "lng": 141.76564,
+    "precision": "approximate"
+  },
+  "opened": "1957-11-06",
+  "closed": "1987-03-30",
+  "summary": "羽幌線の駅。1957年に開業し、1987年に廃止された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1957-11-06",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1987-03-30",
+      "label": "廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/TeshioSakae_eki.jpg",
+    "alt": "天塩栄駅の写真",
+    "credit": "Nisanyongo / Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:TeshioSakae_eki.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "天塩栄駅 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/天塩栄駅",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "羽幌線"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}
