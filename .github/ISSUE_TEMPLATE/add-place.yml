@@ -1,0 +1,57 @@
+name: 場所の追加の提案
+description: まだ記録されていない「消えた場所」を提案する
+title: "[追加] "
+labels: ["add-place"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 場所の名前
+      placeholder: 例 旧〇〇小学校
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: カテゴリ
+      options:
+        - 駅・鉄道
+        - 炭鉱
+        - 学校
+        - 施設
+        - 集落
+    validations:
+      required: true
+  - type: input
+    id: municipality
+    attributes:
+      label: 市町村
+      placeholder: 例 夕張市
+    validations:
+      required: true
+  - type: input
+    id: period
+    attributes:
+      label: 存在した期間(わかる範囲で)
+      placeholder: 例 1931年〜1987年
+  - type: textarea
+    id: sources
+    attributes:
+      label: 出典
+      description: 記録の根拠になる資料の URL や書名。1つ以上必要です
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 補足
+      description: 現在のようすなど
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 一覧で検索し、まだ記録されていないことを確かめました
+          required: true
+        - label: 個人の住所や連絡先など、公開してはいけない情報は書いていません
+          required: true

@@ -1,0 +1,101 @@
+# 北海道 消えた場所アーカイブ
+
+<!-- 公開したら、次の行の OWNER をリポジトリの持ち主に変えて、コメントを外す -->
+<!-- [![CI](https://github.com/OWNER/hokkaido-lost-places/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/hokkaido-lost-places/actions/workflows/ci.yml) -->
+[![License: MIT](https://img.shields.io/badge/license-MIT-1d4b70.svg)](LICENSE)
+[![Tests: Vitest](https://img.shields.io/badge/tests-Vitest-1d4b70.svg)](test/)
+[![Node.js 20.9+](https://img.shields.io/badge/node-%3E%3D20.9-1d4b70.svg)](package.json)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-1d4b70.svg)](https://nextjs.org/)
+
+閉校した学校、廃駅・廃線、閉山した炭鉱、閉鎖された施設、無人になった集落。北海道から姿を消した場所の記録を、出典つきで1つの地図にまとめるアーカイブです。
+
+<p>
+  <img src="docs/images/map-desktop.jpg" alt="地図の画面。左に絞り込みと一覧、右に北海道の地図。選んだ幌内炭鉱の説明が地図の上に出ている" width="640">
+  &nbsp;
+  <img src="docs/images/detail-mobile.jpg" alt="スマホでの詳細画面。夕張北高校の閉校日が出典によって違うことを、両方の日付と出典で示している" width="200">
+</p>
+
+**デモ:** 準備中(公開したらここに URL を書きます)
+
+## 目的
+
+消えた場所の記録は、ウィキペディア、自治体の資料、新聞、郷土史、個人の記録などに散らばっています。同じ場所でも資料によって日付が違うことがあり、どれが確かなのかも分かりにくくなっています。
+
+このアーカイブは、それらを1か所に集め、
+
+- **どこに、いつからいつまであったか** を地図で見られるようにし、
+- **どの資料に何が書かれているか** を出典としてすべて残し、
+- **資料どうしで食い違うところ** は、どちらかに決めつけずに両方を並べて示します。
+
+## できること
+
+- **地図**: カテゴリ・地域(振興局)・閉鎖した年代で絞り込み。カテゴリはピンの形(丸・三角・四角・ひし形・家)で見分けます
+- **タイムマシン表示**: 年を選ぶと、その年にまだあった場所だけを表示します
+- **詳細ページ**: 年表、出典、現在のようす、近くの消えた場所
+- **収集支援**: Web ページの本文から、Claude(大規模言語モデル)で項目を取り出して「登録候補」にします。人が原文と照らし合わせて確認してから公開する、半自動の仕組みです
+- **重複の統合**: 同じ場所が複数の資料にあれば1件にまとめ、出典はすべて残します
+
+収録しているのは、夕張・三笠の炭鉱、広尾線・士幌線・深名線などの廃駅、閉園したテーマパーク、ダムに沈んだ炭鉱の街など、実在の17件です(出典はウィキペディア日本語版。2026年11月28日に確認)。
+
+## セットアップ
+
+必要なもの: Node.js 20.9 以上、npm
+
+```sh
+git clone https://github.com/OWNER/hokkaido-lost-places.git
+cd hokkaido-lost-places
+npm ci
+npm run dev
+```
+
+http://localhost:3141 を開きます。
+
+| コマンド | 内容 |
+|---|---|
+| `npm run dev` | 開発サーバー(http://localhost:3141) |
+| `npm test` | テスト(Vitest) |
+| `npm run validate` | データの検査 |
+| `npm run check` | 型チェック・データ検査・テストをまとめて実行 |
+| `npm run build` / `npm start` | 本番ビルドと起動 |
+
+公開するときは、Node.js が動く環境(Vercel など)に置きます。`NEXT_PUBLIC_REPO_URL` にこのリポジトリの URL を入れると、詳細ページに「誤りを報告する」ボタンが出ます。
+
+## データの追加方法
+
+記録は `data/places/` に、1件1つの JSON ファイルで置いています。書き方は [docs/data-spec.md](docs/data-spec.md) にあります。
+
+### 手で書く
+
+1. `data/places/aikoku-station.json` などを参考に、`data/places/<id>.json` を作る
+2. `npm run validate` で検査する
+3. `npm run dev` で地図と詳細ページを確かめる
+4. PR を出す
+
+### 収集支援を使う
+
+Claude API のキー(`ANTHROPIC_API_KEY`、または `ant auth login`)が必要です。API の利用料がかかります。
+
+```sh
+npm run collect -- https://ja.wikipedia.org/wiki/<記事名>   # 候補を data/queue/ に作る
+npm run dev                                                  # http://localhost:3141/admin/queue で確認
+```
+
+確認画面では、取り出した項目・根拠の抜粋(本文に実在したか)・既存の記録との重複の候補を見比べて、「既存に統合」「新しく登録」「見送り」を選びます。同じことはコマンドでもできます(`npm run queue -- list`)。確認画面は開発サーバーでだけ開き、公開したサイトには出ません。
+
+くわしい手順・出典の付け方・レビューの観点は [CONTRIBUTING.md](CONTRIBUTING.md) にあります。
+
+## ドキュメント
+
+| ファイル | 内容 |
+|---|---|
+| [AGENTS.md](AGENTS.md) | 開発の決まり(AI エージェント向けの正本。人にも役立ちます) |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | 貢献のしかた、出典の付け方、レビューの観点 |
+| [docs/data-spec.md](docs/data-spec.md) | データ仕様書 |
+| [docs/decisions/](docs/decisions/) | 設計判断の記録(データの持ち方、重複の統合、デザイン、タイムマシン、LLM による収集) |
+| [NOTICE.md](NOTICE.md) | 出典と利用についての注意 |
+
+## ライセンス
+
+プログラムとデータは [MIT ライセンス](LICENSE)です。記録の内容は各出典の資料によります。出典の資料そのものの著作権はそれぞれの著作者にあります。地図には国土地理院の地理院タイルを使っています。くわしくは [NOTICE.md](NOTICE.md) を見てください。
+
+跡地の多くは私有地や立入禁止の場所です。訪ねるときは所有者や自治体の案内に従ってください。

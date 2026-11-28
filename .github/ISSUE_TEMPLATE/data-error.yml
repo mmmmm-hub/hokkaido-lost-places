@@ -1,0 +1,55 @@
+name: データの誤りの報告
+description: 記録の内容(日付・場所・説明・出典)の誤りを知らせる
+title: "[誤り] "
+labels: ["data-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご報告ありがとうございます。直すときは根拠になる資料が必要です。わかる範囲で教えてください。
+  - type: input
+    id: place-id
+    attributes:
+      label: 対象の記録
+      description: 詳細ページの URL か、id(例 kofuku-station)
+      placeholder: https://…/places/kofuku-station
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: 誤りのある項目
+      multiple: true
+      options:
+        - 名前・読み
+        - カテゴリ
+        - 所在地・位置(地図のピン)
+        - 開設の日付
+        - 閉鎖の日付
+        - 年表の出来事
+        - 概要・現在のようす
+        - 出典(リンク切れ・内容と合わない)
+        - そのほか
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 内容
+      description: 今の記録のどこが、どう違うか
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 根拠になる資料
+      description: URL、書名とページなど。公的な資料・新聞・郷土史などがあると助かります
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 個人の住所や連絡先など、公開してはいけない情報は書いていません
+          required: true
