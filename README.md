@@ -6,6 +6,7 @@
 [![Tests: Vitest](https://img.shields.io/badge/tests-Vitest-1d4b70.svg)](test/)
 [![Node.js 20.9+](https://img.shields.io/badge/node-%3E%3D20.9-1d4b70.svg)](package.json)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-1d4b70.svg)](https://nextjs.org/)
+[![MapLibre 6](https://img.shields.io/badge/MapLibre-6-1d4b70.svg)](https://maplibre.org/)
 
 閉校した学校、廃駅・廃線、閉山した炭鉱、閉鎖された施設、無人になった集落。北海道から姿を消した場所の記録を、出典つきで1つの地図にまとめるアーカイブです。
 

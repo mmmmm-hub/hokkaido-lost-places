@@ -57,6 +57,8 @@ export function MapView({
       try {
         const lib = await import("maplibre-gl");
         if (cancelled || !containerRef.current) return;
+        // worker は scripts/copy-map-worker.mjs が public/vendor に置く
+        lib.setWorkerUrl("/vendor/maplibre-gl-worker.mjs");
         libRef.current = lib;
         const center = selectedId ? places.find((p) => p.id === selectedId)?.coordinates : undefined;
         const map = new lib.Map({

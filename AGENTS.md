@@ -18,7 +18,7 @@ Claude 固有の注意は CLAUDE.md にあるが、内容はこのファイル�
 |---|---|
 | 言語 | TypeScript 5(strict) |
 | フレームワーク | Next.js 16(App Router)、React 19 |
-| 地図 | MapLibre GL JS 5 + 国土地理院 地理院タイル(淡色地図) |
+| 地図 | MapLibre GL JS 6 + 国土地理院 地理院タイル(淡色地図) |
 | データ検査 | Zod 4(`lib/schema.ts` が形の正本) |
 | LLM | Anthropic SDK(`@anthropic-ai/sdk`)。既定のモデルは `claude-opus-5-5`、Structured Outputs で形を固定 |
 | 本文抽出 | `@mozilla/readability` + `linkedom` |
@@ -49,7 +49,8 @@ lib/                    ロジック(画面から独立。テストはここが�
   queue.ts              登録候補の承認・統合・見送り
   files.ts / data.ts    data/ の読み書き(Node 側だけ)
   view.ts               画面用の軽い形と表示用の文字列(ブラウザ側からも使う)
-scripts/                npm run で動かすスクリプト(validate / collect / queue)
+scripts/                npm run で動かすスクリプト(validate / collect / queue / copy-map-worker)
+public/vendor/          MapLibre の worker(npm run dev / build の前に自動でコピー。git には入れない)
 data/places/            公開する記録(1件1ファイル、<id>.json)
 data/queue/             登録候補(確認前)。決めたあとも記録として残す
 test/                   Vitest のテスト
@@ -74,7 +75,7 @@ npm ci
 
 | コマンド | 内容 |
 |---|---|
-| `npm run dev` | 開発サーバー。http://localhost:3141 |
+| `npm run dev` | 開発サーバー。http://localhost:3141(先に MapLibre の worker を public/vendor にコピーする) |
 | `npm test` | Vitest を1回実行 |
 | `npm run validate` | data/ の検査。エラーがあれば終了コード1。`-- --strict` で警告もエラー扱い |
 | `npm run lint` | 型チェック(`tsc --noEmit`) |
@@ -106,6 +107,7 @@ npm run build      # 17件の詳細ページを含めて静的に生成される
 - アイコンは lucide-react。絵文字は使わない。カテゴリは色ではなく図形(`components/CategoryMark.tsx`)で区別する
 - ボタン・バッジ・カード・入力欄は `globals.css` の共通クラス(`.btn` `.badge` `.card` `.input` `.select` `.chip`)を使う。CSS Modules から共通クラスを指すときは `:global(.btn)` と書く
 - JSON は2スペース・末尾改行(`lib/files.ts` の `writeJson`)
+- MapLibre を更新したら、地図が実際に描かれるか(背景の地図とピン)をブラウザで確かめる。6 では worker を `public/vendor/` から読む(`scripts/copy-map-worker.mjs` と `components/MapView.tsx` の `setWorkerUrl`)
 
 ## やってはいけないこと
 
