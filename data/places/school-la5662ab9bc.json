@@ -1,0 +1,42 @@
+{
+  "id": "school-la5662ab9bc",
+  "name": "富良野市立布礼別中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.3423,
+    "lng": 142.3835,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2014",
+  "summary": "富良野市にあった中学校。2014年に閉校、富良野市立富良野東中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2014",
+      "label": "閉校(富良野市立富良野東中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

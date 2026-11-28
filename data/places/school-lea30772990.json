@@ -1,0 +1,42 @@
+{
+  "id": "school-lea30772990",
+  "name": "北海道滝上高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.1923,
+    "lng": 143.0776,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2019",
+  "summary": "滝上町にあった高校。2019年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2019",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

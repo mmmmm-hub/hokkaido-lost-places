@@ -22,6 +22,10 @@ export function loadPlaces(dataDir = DEFAULT_DATA_DIR): Place[] {
   return places;
 }
 
+let byId: { from: Place[]; map: Map<string, Place> } | null = null;
+
 export function getPlace(id: string): Place | undefined {
-  return loadPlaces().find((p) => p.id === id);
+  const places = loadPlaces();
+  if (byId?.from !== places) byId = { from: places, map: new Map(places.map((p) => [p.id, p])) };
+  return byId.map.get(id);
 }

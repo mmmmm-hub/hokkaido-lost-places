@@ -1,0 +1,42 @@
+{
+  "id": "school-ldd1d4f0b9c",
+  "name": "栗山町立雨煙別中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "栗山町",
+  "coordinates": {
+    "lat": 43.0563,
+    "lng": 141.7843,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1949",
+  "summary": "栗山町にあった中学校。1949年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1949",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

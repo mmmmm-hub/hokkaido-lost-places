@@ -1,0 +1,42 @@
+{
+  "id": "school-lf4de6a91df",
+  "name": "早来町立安平中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "安平町",
+  "coordinates": {
+    "lat": 42.7628,
+    "lng": 141.818,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1947",
+  "summary": "安平町にあった中学校。1947年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1947",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-l8c5b18f9f0",
+  "name": "斜里町立真鯉中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "斜里町",
+  "coordinates": {
+    "lat": 43.9115,
+    "lng": 144.6708,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1969",
+  "summary": "斜里町にあった中学校。1969年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

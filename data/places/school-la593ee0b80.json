@@ -1,0 +1,42 @@
+{
+  "id": "school-la593ee0b80",
+  "name": "南富良野町立落合小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "南富良野町",
+  "coordinates": {
+    "lat": 43.1642,
+    "lng": 142.5683,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2014",
+  "summary": "南富良野町にあった小学校。2014年に閉校、南富良野町立南富良野小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2014",
+      "label": "閉校(南富良野町立南富良野小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

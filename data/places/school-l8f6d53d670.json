@@ -1,0 +1,42 @@
+{
+  "id": "school-l8f6d53d670",
+  "name": "芦別市立常磐中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.5182,
+    "lng": 142.1895,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1988",
+  "summary": "芦別市にあった中学校。1988年に閉校、芦別中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1988",
+      "label": "閉校(芦別中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

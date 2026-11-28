@@ -1,0 +1,42 @@
+{
+  "id": "school-l83b5e30a3f",
+  "name": "遠別町立丸松小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "遠別町",
+  "coordinates": {
+    "lat": 44.7225,
+    "lng": 141.7923,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1982",
+  "summary": "遠別町にあった小学校。1982年に閉校、遠別小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1982",
+      "label": "閉校(遠別小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

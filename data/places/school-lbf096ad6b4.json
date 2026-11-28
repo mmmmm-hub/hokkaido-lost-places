@@ -1,0 +1,42 @@
+{
+  "id": "school-lbf096ad6b4",
+  "name": "函館市立幸小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7687,
+    "lng": 140.7289,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1970",
+  "summary": "函館市にあった小学校。1970年に閉校、西小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970",
+      "label": "閉校(西小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

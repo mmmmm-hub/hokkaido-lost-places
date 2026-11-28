@@ -1,0 +1,42 @@
+{
+  "id": "school-la47f23c4dd",
+  "name": "北海道留辺蘂高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.8029,
+    "lng": 143.8947,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2026",
+  "summary": "北見市にあった高校。2026年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2026",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

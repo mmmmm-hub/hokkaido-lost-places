@@ -1,0 +1,42 @@
+{
+  "id": "school-l85586a46c5",
+  "name": "雨竜町立川上小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "雨竜町",
+  "coordinates": {
+    "lat": 43.6439,
+    "lng": 141.8897,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1970",
+  "summary": "雨竜町にあった小学校。1970年に閉校、雨竜町立雨竜小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970",
+      "label": "閉校(雨竜町立雨竜小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

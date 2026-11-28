@@ -1,0 +1,42 @@
+{
+  "id": "school-l3f9bbf2674",
+  "name": "北海道芦別工業高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "芦別市",
+  "coordinates": {
+    "lat": 43.5182,
+    "lng": 142.1895,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1989",
+  "summary": "芦別市にあった高校。1989年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1989",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

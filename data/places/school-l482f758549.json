@@ -1,0 +1,42 @@
+{
+  "id": "school-l482f758549",
+  "name": "標津町立上古多糠小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "nemuro",
+  "municipality": "標津町",
+  "coordinates": {
+    "lat": 43.6613,
+    "lng": 145.1313,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1996",
+  "summary": "標津町にあった小学校。1996年に閉校、古多糠小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1996",
+      "label": "閉校(古多糠小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

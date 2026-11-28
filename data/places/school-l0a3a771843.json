@@ -1,0 +1,42 @@
+{
+  "id": "school-l0a3a771843",
+  "name": "赤平市立双葉中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "赤平市",
+  "coordinates": {
+    "lat": 43.558,
+    "lng": 142.0442,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1976",
+  "summary": "赤平市にあった中学校。1976年に閉校、赤平中央中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1976",
+      "label": "閉校(赤平中央中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

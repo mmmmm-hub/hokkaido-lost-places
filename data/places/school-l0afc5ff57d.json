@@ -1,0 +1,42 @@
+{
+  "id": "school-l0afc5ff57d",
+  "name": "上ノ国町立河北中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "上ノ国町",
+  "coordinates": {
+    "lat": 41.8011,
+    "lng": 140.1214,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1988",
+  "summary": "上ノ国町にあった中学校。1988年に閉校、早川中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1988",
+      "label": "閉校(早川中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

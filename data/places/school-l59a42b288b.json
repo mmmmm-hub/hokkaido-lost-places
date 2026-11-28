@@ -1,0 +1,42 @@
+{
+  "id": "school-l59a42b288b",
+  "name": "札幌市立豊羽中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2002",
+  "summary": "札幌市にあった中学校。2002年に閉校、定山渓中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2002",
+      "label": "閉校(定山渓中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-l87fbe916e4",
+  "name": "弟子屈町立札友内小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "弟子屈町",
+  "coordinates": {
+    "lat": 43.4852,
+    "lng": 144.4593,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1972",
+  "summary": "弟子屈町にあった小学校。1972年に閉校、弟子屈小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "閉校(弟子屈小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

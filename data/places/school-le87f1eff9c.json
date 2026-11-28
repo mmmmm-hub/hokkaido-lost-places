@@ -1,0 +1,42 @@
+{
+  "id": "school-le87f1eff9c",
+  "name": "寿都町立政泊小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "寿都町",
+  "coordinates": {
+    "lat": 42.7911,
+    "lng": 140.2288,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1976",
+  "summary": "寿都町にあった小学校。1976年に閉校、寿都町立寿都小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1976",
+      "label": "閉校(寿都町立寿都小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

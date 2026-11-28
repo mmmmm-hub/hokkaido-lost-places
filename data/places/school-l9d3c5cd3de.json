@@ -1,0 +1,42 @@
+{
+  "id": "school-l9d3c5cd3de",
+  "name": "浜頓別町立下頓別中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "浜頓別町",
+  "coordinates": {
+    "lat": 45.1238,
+    "lng": 142.3597,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2011",
+  "summary": "浜頓別町にあった中学校。2011年に閉校、浜頓別町立浜頓別中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011",
+      "label": "閉校(浜頓別町立浜頓別中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

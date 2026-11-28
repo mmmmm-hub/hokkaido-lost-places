@@ -1,0 +1,42 @@
+{
+  "id": "school-lf44e2c6f8e",
+  "name": "ニセコ町立宮田小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "ニセコ町",
+  "coordinates": {
+    "lat": 42.805,
+    "lng": 140.688,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2006",
+  "summary": "ニセコ町にあった小学校。2006年に閉校、ニセコ小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006",
+      "label": "閉校(ニセコ小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

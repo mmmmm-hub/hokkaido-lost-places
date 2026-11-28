@@ -1,0 +1,42 @@
+{
+  "id": "school-l7416698c14",
+  "name": "大野町立大野小学校文月分校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "北斗市",
+  "coordinates": {
+    "lat": 41.8242,
+    "lng": 140.6531,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1999",
+  "summary": "北斗市にあった分校。1999年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1999",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

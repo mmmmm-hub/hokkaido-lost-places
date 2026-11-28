@@ -1,0 +1,42 @@
+{
+  "id": "school-leb7cd480e1",
+  "name": "余市町立豊浜中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "余市町",
+  "coordinates": {
+    "lat": 43.1953,
+    "lng": 140.7835,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1986",
+  "summary": "余市町にあった中学校。1986年に閉校、余市町立西中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1986",
+      "label": "閉校(余市町立西中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

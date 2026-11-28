@@ -4,6 +4,7 @@
  */
 import { compareDates, isValidPartialDate, yearOf } from "./dates";
 import { findDuplicates } from "./merge";
+import { coreName } from "./normalize";
 import { HOKKAIDO_BOUNDS } from "./regions";
 import { candidateSchema, placeSchema, type Place } from "./schema";
 
@@ -94,16 +95,28 @@ export function validatePlaces(records: RawRecord[], today: string): { places: P
     places.push(p);
   }
 
-  // ファイルをまたぐ検査: 同じ場所が2件登録されていないか
-  for (let i = 0; i < places.length; i++) {
-    const p = places[i];
-    const others = places.slice(i + 1);
-    for (const m of findDuplicates(
-      { name: p.name, aliases: p.aliases, category: p.category, municipality: p.municipality, coordinates: p.coordinates },
-      others,
-    )) {
-      if (m.level === "likely") {
-        warn(seen.get(p.id)!, `${m.placeId} と同じ場所かもしれません(${m.reasons.join("・")})。同じなら1件に統合してください`);
+  // ファイルをまたぐ検査: 同じ場所が2件登録されていないか。
+  // 件数が多いので、名前の中心部分(「旧」「跡」「駅」などを除く)が同じものどうしだけを比べる
+  const buckets = new Map<string, Place[]>();
+  for (const p of places) {
+    for (const key of new Set([p.name, ...p.aliases].map(coreName))) {
+      buckets.set(key, [...(buckets.get(key) ?? []), p]);
+    }
+  }
+  const warned = new Set<string>();
+  for (const group of buckets.values()) {
+    for (let i = 0; i < group.length - 1; i++) {
+      const p = group[i];
+      const others = group.slice(i + 1).filter((o) => o.id !== p.id);
+      for (const m of findDuplicates(
+        { name: p.name, aliases: p.aliases, category: p.category, municipality: p.municipality, coordinates: p.coordinates.precision === "municipality" ? null : p.coordinates },
+        others,
+      )) {
+        const pair = `${p.id}|${m.placeId}`;
+        if (m.level === "likely" && !warned.has(pair)) {
+          warned.add(pair);
+          warn(seen.get(p.id)!, `${m.placeId} と同じ場所かもしれません(${m.reasons.join("・")})。同じなら1件に統合してください`);
+        }
       }
     }
   }

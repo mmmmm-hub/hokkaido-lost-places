@@ -1,0 +1,42 @@
+{
+  "id": "school-le1b2d18f3b",
+  "name": "釧路市立桂恋小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9849,
+    "lng": 144.3818,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2005",
+  "summary": "釧路市にあった小学校。2005年に閉校、釧路市立東雲小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2005",
+      "label": "閉校(釧路市立東雲小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

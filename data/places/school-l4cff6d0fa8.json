@@ -1,0 +1,42 @@
+{
+  "id": "school-l4cff6d0fa8",
+  "name": "広島町立共栄中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "北広島市",
+  "coordinates": {
+    "lat": 42.9855,
+    "lng": 141.5628,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1979",
+  "summary": "北広島市にあった中学校。1979年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1979",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

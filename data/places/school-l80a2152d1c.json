@@ -1,0 +1,42 @@
+{
+  "id": "school-l80a2152d1c",
+  "name": "北海道愛別高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "愛別町",
+  "coordinates": {
+    "lat": 43.9067,
+    "lng": 142.5778,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2011",
+  "summary": "愛別町にあった高校。2011年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

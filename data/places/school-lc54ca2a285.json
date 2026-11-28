@@ -1,0 +1,42 @@
+{
+  "id": "school-lc54ca2a285",
+  "name": "神恵内村立神恵内中学校清川分校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "神恵内村",
+  "coordinates": {
+    "lat": 43.1434,
+    "lng": 140.4308,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1965",
+  "summary": "神恵内村にあった分校。1965年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

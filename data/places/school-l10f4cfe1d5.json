@@ -1,0 +1,42 @@
+{
+  "id": "school-l10f4cfe1d5",
+  "name": "弟子屈町立和琴中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "弟子屈町",
+  "coordinates": {
+    "lat": 43.4852,
+    "lng": 144.4593,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1986",
+  "summary": "弟子屈町にあった中学校。1986年に閉校、弟子屈町立弟子屈中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1986",
+      "label": "閉校(弟子屈町立弟子屈中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-l4a70d7d47a",
+  "name": "士幌町立上居辺中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.168,
+    "lng": 143.2415,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1966",
+  "summary": "士幌町にあった中学校。1966年に閉校、士幌中央中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1966",
+      "label": "閉校(士幌中央中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

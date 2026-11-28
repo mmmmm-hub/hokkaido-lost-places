@@ -1,0 +1,42 @@
+{
+  "id": "school-l3f2b5fdd97",
+  "name": "南幌町立みどり野小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "南幌町",
+  "coordinates": {
+    "lat": 43.0638,
+    "lng": 141.6504,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1973",
+  "summary": "南幌町にあった小学校。1973年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1973",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

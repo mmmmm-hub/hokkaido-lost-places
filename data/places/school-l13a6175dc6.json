@@ -1,0 +1,42 @@
+{
+  "id": "school-l13a6175dc6",
+  "name": "士別市立北温中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "士別市",
+  "coordinates": {
+    "lat": 44.1781,
+    "lng": 142.4008,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1980",
+  "summary": "士別市にあった中学校。1980年に閉校、温根別中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980",
+      "label": "閉校(温根別中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

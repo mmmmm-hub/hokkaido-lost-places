@@ -1,0 +1,42 @@
+{
+  "id": "school-l98e19dfc2d",
+  "name": "留寿都村立登小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "留寿都村",
+  "coordinates": {
+    "lat": 42.7373,
+    "lng": 140.8756,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1985",
+  "summary": "留寿都村にあった小学校。1985年に閉校、留寿都村立留寿都小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1985",
+      "label": "閉校(留寿都村立留寿都小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

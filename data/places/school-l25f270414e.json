@@ -1,0 +1,42 @@
+{
+  "id": "school-l25f270414e",
+  "name": "厚岸町立片無去小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "厚岸町",
+  "coordinates": {
+    "lat": 43.052,
+    "lng": 144.8475,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2012",
+  "summary": "厚岸町にあった小学校。2012年に閉校、厚岸町立太田小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012",
+      "label": "閉校(厚岸町立太田小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

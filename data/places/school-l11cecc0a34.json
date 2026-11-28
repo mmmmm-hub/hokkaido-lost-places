@@ -1,0 +1,42 @@
+{
+  "id": "school-l11cecc0a34",
+  "name": "浜中町立琵琶瀬小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "浜中町",
+  "coordinates": {
+    "lat": 43.0759,
+    "lng": 145.1311,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2012",
+  "summary": "浜中町にあった小学校。2012年に閉校、浜中町立霧多布小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012",
+      "label": "閉校(浜中町立霧多布小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

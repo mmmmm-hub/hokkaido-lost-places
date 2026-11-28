@@ -1,0 +1,42 @@
+{
+  "id": "school-lce75e043ba",
+  "name": "中川町立神路小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "中川町",
+  "coordinates": {
+    "lat": 44.8114,
+    "lng": 142.0714,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1965",
+  "summary": "中川町にあった小学校。1965年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

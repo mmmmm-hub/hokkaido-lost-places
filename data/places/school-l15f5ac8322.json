@@ -1,0 +1,42 @@
+{
+  "id": "school-l15f5ac8322",
+  "name": "真狩村立富里小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "真狩村",
+  "coordinates": {
+    "lat": 42.763,
+    "lng": 140.8037,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2001",
+  "summary": "真狩村にあった小学校。2001年に閉校、真狩村立真狩小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2001",
+      "label": "閉校(真狩村立真狩小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

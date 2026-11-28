@@ -1,0 +1,42 @@
+{
+  "id": "school-l1b3f072499",
+  "name": "上ノ国町立宮越小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "上ノ国町",
+  "coordinates": {
+    "lat": 41.8011,
+    "lng": 140.1214,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1998",
+  "summary": "上ノ国町にあった小学校。1998年に閉校、上ノ国町立河北小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1998",
+      "label": "閉校(上ノ国町立河北小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

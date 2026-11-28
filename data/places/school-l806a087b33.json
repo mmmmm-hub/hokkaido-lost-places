@@ -1,0 +1,42 @@
+{
+  "id": "school-l806a087b33",
+  "name": "中標津町立武佐中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.5552,
+    "lng": 144.9714,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2014",
+  "summary": "中標津町にあった中学校。2014年に閉校、中標津町立広陵中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2014",
+      "label": "閉校(中標津町立広陵中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

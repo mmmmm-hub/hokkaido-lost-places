@@ -1,0 +1,42 @@
+{
+  "id": "school-lb5ab6306e0",
+  "name": "三笠市立清住小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.2457,
+    "lng": 141.8752,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1977",
+  "summary": "三笠市にあった小学校。1977年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1977",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

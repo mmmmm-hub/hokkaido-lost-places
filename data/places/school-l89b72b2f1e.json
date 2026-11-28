@@ -1,0 +1,42 @@
+{
+  "id": "school-l89b72b2f1e",
+  "name": "置戸町立拓実小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "置戸町",
+  "coordinates": {
+    "lat": 43.6764,
+    "lng": 143.5864,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1972",
+  "summary": "置戸町にあった小学校。1972年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

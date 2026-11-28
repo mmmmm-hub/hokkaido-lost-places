@@ -1,0 +1,42 @@
+{
+  "id": "school-la841bc0a4f",
+  "name": "足寄町立上利別小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.2448,
+    "lng": 143.554,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1972",
+  "summary": "足寄町にあった小学校。1972年に閉校、大誉地小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "閉校(大誉地小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

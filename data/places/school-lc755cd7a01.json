@@ -1,0 +1,42 @@
+{
+  "id": "school-lc755cd7a01",
+  "name": "砂川市立空知太中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "砂川市",
+  "coordinates": {
+    "lat": 43.4943,
+    "lng": 141.9025,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1970",
+  "summary": "砂川市にあった中学校。1970年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

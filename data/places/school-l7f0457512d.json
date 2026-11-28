@@ -1,0 +1,42 @@
+{
+  "id": "school-l7f0457512d",
+  "name": "苫前町立古丹別中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "苫前町",
+  "coordinates": {
+    "lat": 44.3061,
+    "lng": 141.6529,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2023",
+  "summary": "苫前町にあった中学校。2023年に閉校、苫前中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2023",
+      "label": "閉校(苫前中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

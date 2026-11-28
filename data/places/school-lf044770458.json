@@ -1,0 +1,42 @@
+{
+  "id": "school-lf044770458",
+  "name": "北海道砂川吉野高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "砂川市",
+  "coordinates": {
+    "lat": 43.4943,
+    "lng": 141.9025,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1951",
+  "summary": "砂川市にあった高校。1951年に閉校、砂川南高に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951",
+      "label": "閉校(砂川南高に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-lf23d1ac0e6",
+  "name": "広尾町立広尾第二小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "広尾町",
+  "coordinates": {
+    "lat": 42.2859,
+    "lng": 143.3116,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2011",
+  "summary": "広尾町にあった小学校。2011年に閉校、広尾小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011",
+      "label": "閉校(広尾小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

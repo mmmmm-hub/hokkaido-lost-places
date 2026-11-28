@@ -1,0 +1,42 @@
+{
+  "id": "school-l673079fea5",
+  "name": "浜益村立黄金中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "石狩市",
+  "coordinates": {
+    "lat": 43.1713,
+    "lng": 141.3155,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1951",
+  "summary": "石狩市にあった中学校。1951年に閉校、浜益中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951",
+      "label": "閉校(浜益中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-lcef1e0756d",
+  "name": "洞爺湖町立洞爺湖温泉中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "洞爺湖町",
+  "coordinates": {
+    "lat": 42.5511,
+    "lng": 140.7643,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2016",
+  "summary": "洞爺湖町にあった中学校。2016年に閉校、洞爺湖町立虻田中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016",
+      "label": "閉校(洞爺湖町立虻田中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

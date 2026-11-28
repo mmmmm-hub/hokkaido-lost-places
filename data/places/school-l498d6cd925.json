@@ -1,0 +1,42 @@
+{
+  "id": "school-l498d6cd925",
+  "name": "厚沢部町立滝野小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "厚沢部町",
+  "coordinates": {
+    "lat": 41.9209,
+    "lng": 140.2254,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2004",
+  "summary": "厚沢部町にあった小学校。2004年に閉校、厚沢部町立厚沢部小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2004",
+      "label": "閉校(厚沢部町立厚沢部小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

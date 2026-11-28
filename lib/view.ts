@@ -18,7 +18,6 @@ export interface PlaceSummary {
   coordinates: Place["coordinates"];
   opened: string | null;
   closed: string | null;
-  summary: string;
   now: string;
   photo?: Place["photo"];
   tags: string[];
@@ -40,8 +39,7 @@ export function toSummary(p: Place): PlaceSummary {
     coordinates: p.coordinates,
     opened: p.opened,
     closed: p.closed,
-    summary: p.summary,
-    now: nowText(p),
+    now: p.review === "auto" ? "" : nowText(p),
     ...(p.photo ? { photo: p.photo } : {}),
     tags: p.tags,
     hasDispute: p.disputes.length > 0,

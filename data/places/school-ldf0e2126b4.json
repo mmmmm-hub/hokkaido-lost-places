@@ -1,0 +1,42 @@
+{
+  "id": "school-ldf0e2126b4",
+  "name": "枝幸町立志美宇丹小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "枝幸町",
+  "coordinates": {
+    "lat": 44.9387,
+    "lng": 142.5814,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2008",
+  "summary": "枝幸町にあった小学校。2008年に閉校、枝幸町立歌登小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008",
+      "label": "閉校(枝幸町立歌登小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

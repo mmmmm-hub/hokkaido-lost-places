@@ -1,0 +1,42 @@
+{
+  "id": "school-la9159a81ff",
+  "name": "雄武町立栄丘中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "雄武町",
+  "coordinates": {
+    "lat": 44.5825,
+    "lng": 142.962,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1976",
+  "summary": "雄武町にあった中学校。1976年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1976",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

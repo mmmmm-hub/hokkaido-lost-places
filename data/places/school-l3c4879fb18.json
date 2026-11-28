@@ -1,0 +1,42 @@
+{
+  "id": "school-l3c4879fb18",
+  "name": "遠別町立清川中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "遠別町",
+  "coordinates": {
+    "lat": 44.7225,
+    "lng": 141.7923,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1953",
+  "summary": "遠別町にあった中学校。1953年に閉校、遠別中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1953",
+      "label": "閉校(遠別中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

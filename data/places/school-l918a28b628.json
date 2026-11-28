@@ -1,0 +1,42 @@
+{
+  "id": "school-l918a28b628",
+  "name": "足寄町立上足寄小学校鳥取分校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.2448,
+    "lng": 143.554,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1968",
+  "summary": "足寄町にあった分校。1968年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

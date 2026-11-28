@@ -3,7 +3,7 @@
 import { Search, SearchX, SlidersHorizontal } from "lucide-react";
 import { useMemo, useState } from "react";
 import type { CategoryId } from "@/lib/categories";
-import { closedDecades, filterPlaces, hasActiveFilters, sortPlaces, type SortKey } from "@/lib/filter";
+import { closedDecades, filterPlaces, filtersToQuery, hasActiveFilters, sortPlaces, type SortKey } from "@/lib/filter";
 import type { RegionId } from "@/lib/regions";
 import type { PlaceSummary } from "@/lib/view";
 import { EmptyState } from "./EmptyState";
@@ -24,6 +24,8 @@ export function PlaceList({ places }: { places: PlaceSummary[] }) {
   const [sort, setSort] = useState<SortKey>("popular");
   // 入力中は URL を書き換えず、確定(Enter・フォーカスを外す)で反映する
   const [query, setQuery] = useState(filters.q);
+  // 件数が多いので50件ずつ出す。条件や並び順を変えたら最初に戻す
+  const [more, setMore] = useState<{ key: string; limit: number }>({ key: "", limit: 50 });
 
   const shown = useMemo(() => sortPlaces(filterPlaces(places, filters), sort), [places, filters, sort]);
   const counts = useMemo(() => {
@@ -35,6 +37,9 @@ export function PlaceList({ places }: { places: PlaceSummary[] }) {
   const decades = useMemo(() => closedDecades(places), [places]);
 
   const active = filters.categories.length + filters.regions.length + (filters.closedDecade !== null ? 1 : 0);
+
+  const key = `${filtersToQuery(filters)}|${sort}`;
+  const limit = more.key === key ? more.limit : 50;
 
   return (
     <div className={styles.layout}>
@@ -120,13 +125,18 @@ export function PlaceList({ places }: { places: PlaceSummary[] }) {
           </EmptyState>
         ) : (
           <ul className={styles.rows}>
-            {shown.map((p) => (
+            {shown.slice(0, limit).map((p) => (
               <li key={p.id}>
                 <PlaceRowLink place={p} />
               </li>
             ))}
           </ul>
         )}
+        {shown.length > limit ? (
+          <button type="button" className="btn btn-secondary" onClick={() => setMore({ key, limit: limit + 50 })}>
+            さらに表示(残り{shown.length - limit}件)
+          </button>
+        ) : null}
       </div>
     </div>
   );

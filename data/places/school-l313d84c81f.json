@@ -1,0 +1,42 @@
+{
+  "id": "school-l313d84c81f",
+  "name": "湧別町立芭露小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.1516,
+    "lng": 143.573,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2018",
+  "summary": "湧別町にあった小学校。2018年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2018",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

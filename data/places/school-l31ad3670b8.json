@@ -1,0 +1,42 @@
+{
+  "id": "school-l31ad3670b8",
+  "name": "稚内市立樺岡中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.4169,
+    "lng": 141.6735,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2002",
+  "summary": "稚内市にあった中学校。2002年に閉校、稚内市立天北中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2002",
+      "label": "閉校(稚内市立天北中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

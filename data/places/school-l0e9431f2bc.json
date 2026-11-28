@@ -1,0 +1,42 @@
+{
+  "id": "school-l0e9431f2bc",
+  "name": "北見市立仁頃中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.8029,
+    "lng": 143.8947,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2012",
+  "summary": "北見市にあった中学校。2012年に閉校、北見市立端野中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012",
+      "label": "閉校(北見市立端野中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

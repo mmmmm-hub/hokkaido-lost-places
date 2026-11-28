@@ -1,0 +1,42 @@
+{
+  "id": "school-la0d9fa65ae",
+  "name": "中川町立佐久小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "中川町",
+  "coordinates": {
+    "lat": 44.8114,
+    "lng": 142.0714,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2006",
+  "summary": "中川町にあった小学校。2006年に閉校、中央小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006",
+      "label": "閉校(中央小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

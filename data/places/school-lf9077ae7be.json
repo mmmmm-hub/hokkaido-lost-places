@@ -1,0 +1,42 @@
+{
+  "id": "school-lf9077ae7be",
+  "name": "南幌町立夕張太中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "南幌町",
+  "coordinates": {
+    "lat": 43.0638,
+    "lng": 141.6504,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1948",
+  "summary": "南幌町にあった中学校。1948年に閉校、新制の南幌中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1948",
+      "label": "閉校(新制の南幌中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

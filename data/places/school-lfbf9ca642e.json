@@ -1,0 +1,42 @@
+{
+  "id": "school-lfbf9ca642e",
+  "name": "富良野市立布部小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.3423,
+    "lng": 142.3835,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2024",
+  "summary": "富良野市にあった小学校。2024年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2024",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

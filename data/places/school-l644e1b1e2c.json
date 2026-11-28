@@ -1,0 +1,42 @@
+{
+  "id": "school-l644e1b1e2c",
+  "name": "北海道厚沢部高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "厚沢部町",
+  "coordinates": {
+    "lat": 41.9209,
+    "lng": 140.2254,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1952",
+  "summary": "厚沢部町にあった高校。1952年に閉校、江差高に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952",
+      "label": "閉校(江差高に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

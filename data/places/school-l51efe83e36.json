@@ -1,0 +1,42 @@
+{
+  "id": "school-l51efe83e36",
+  "name": "伊達市立関内小学校志門気分校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "伊達市",
+  "coordinates": {
+    "lat": 42.4719,
+    "lng": 140.8647,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1975",
+  "summary": "伊達市にあった分校。1975年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1975",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

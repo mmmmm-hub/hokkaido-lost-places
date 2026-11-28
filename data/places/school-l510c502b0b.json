@@ -1,0 +1,42 @@
+{
+  "id": "school-l510c502b0b",
+  "name": "清水町立上芽室小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "清水町",
+  "coordinates": {
+    "lat": 43.0114,
+    "lng": 142.8845,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1958",
+  "summary": "清水町にあった小学校。1958年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1958",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

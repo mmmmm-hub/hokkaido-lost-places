@@ -1,0 +1,42 @@
+{
+  "id": "school-l56b4ef3990",
+  "name": "赤平市立旭丘小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "赤平市",
+  "coordinates": {
+    "lat": 43.558,
+    "lng": 142.0442,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1970",
+  "summary": "赤平市にあった小学校。1970年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

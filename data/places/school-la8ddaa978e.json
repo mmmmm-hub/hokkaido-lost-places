@@ -1,0 +1,42 @@
+{
+  "id": "school-la8ddaa978e",
+  "name": "根室市立和田小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.3301,
+    "lng": 145.5835,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2006",
+  "summary": "根室市にあった小学校。2006年に閉校、小中一貫校の根室市立海星小中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006",
+      "label": "閉校(小中一貫校の根室市立海星小中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

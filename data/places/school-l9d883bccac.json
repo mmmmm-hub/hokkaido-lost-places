@@ -1,0 +1,42 @@
+{
+  "id": "school-l9d883bccac",
+  "name": "北海道立江差女子高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "江差町",
+  "coordinates": {
+    "lat": 41.8692,
+    "lng": 140.1275,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1949",
+  "summary": "江差町にあった高校。1949年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1949",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

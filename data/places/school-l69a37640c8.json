@@ -1,0 +1,42 @@
+{
+  "id": "school-l69a37640c8",
+  "name": "岩見沢市立稔小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.196,
+    "lng": 141.7754,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1988",
+  "summary": "岩見沢市にあった小学校。1988年に閉校、岩見沢市立北真小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1988",
+      "label": "閉校(岩見沢市立北真小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

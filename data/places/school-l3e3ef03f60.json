@@ -1,0 +1,42 @@
+{
+  "id": "school-l3e3ef03f60",
+  "name": "清里町立緑町中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "清里町",
+  "coordinates": {
+    "lat": 43.8352,
+    "lng": 144.5947,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1969",
+  "summary": "清里町にあった中学校。1969年に閉校、清里中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969",
+      "label": "閉校(清里中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

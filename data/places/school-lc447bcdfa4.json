@@ -1,0 +1,42 @@
+{
+  "id": "school-lc447bcdfa4",
+  "name": "滝上町立滝西小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "滝上町",
+  "coordinates": {
+    "lat": 44.1923,
+    "lng": 143.0776,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2014",
+  "summary": "滝上町にあった小学校。2014年に閉校、滝上小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2014",
+      "label": "閉校(滝上小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

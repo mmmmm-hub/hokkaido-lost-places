@@ -1,0 +1,42 @@
+{
+  "id": "school-l1eefa36836",
+  "name": "比布町立東園小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "比布町",
+  "coordinates": {
+    "lat": 43.875,
+    "lng": 142.4777,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1965",
+  "summary": "比布町にあった小学校。1965年に閉校、中央小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965",
+      "label": "閉校(中央小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

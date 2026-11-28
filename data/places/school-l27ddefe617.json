@@ -1,0 +1,42 @@
+{
+  "id": "school-l27ddefe617",
+  "name": "真狩村立御保内中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "真狩村",
+  "coordinates": {
+    "lat": 42.763,
+    "lng": 140.8037,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1974",
+  "summary": "真狩村にあった中学校。1974年に閉校、新制の真狩村立真狩中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974",
+      "label": "閉校(新制の真狩村立真狩中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

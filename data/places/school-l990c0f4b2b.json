@@ -1,0 +1,42 @@
+{
+  "id": "school-l990c0f4b2b",
+  "name": "中札内村立南札内小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "中札内村",
+  "coordinates": {
+    "lat": 42.6979,
+    "lng": 143.1344,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1962",
+  "summary": "中札内村にあった小学校。1962年に閉校、上札内小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1962",
+      "label": "閉校(上札内小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-l7cc495b92d",
+  "name": "北海道亀田高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7687,
+    "lng": 140.7289,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1968",
+  "summary": "函館市にあった高校。1968年に閉校、北海道函館商業高等学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968",
+      "label": "閉校(北海道函館商業高等学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

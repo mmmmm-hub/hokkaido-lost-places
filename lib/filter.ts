@@ -131,7 +131,7 @@ export interface NearbyPlace {
 
 export function nearbyPlaces(target: Place, places: Place[], limit = 5, maxKm = 60): NearbyPlace[] {
   return places
-    .filter((p) => p.id !== target.id)
+    .filter((p) => p.id !== target.id && p.coordinates.precision !== "municipality" && target.coordinates.precision !== "municipality")
     .map((p) => ({ place: p, distanceKm: distanceKm(target.coordinates, p.coordinates) }))
     .filter((n) => n.distanceKm <= maxKm)
     .sort((a, b) => a.distanceKm - b.distanceKm)

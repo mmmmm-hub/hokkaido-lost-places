@@ -1,0 +1,42 @@
+{
+  "id": "school-l3b66bf9a84",
+  "name": "むかわ町立仁和中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.5747,
+    "lng": 141.9267,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2012",
+  "summary": "むかわ町にあった中学校。2012年に閉校、むかわ町立穂別中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012",
+      "label": "閉校(むかわ町立穂別中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

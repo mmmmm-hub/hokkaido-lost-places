@@ -49,7 +49,8 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
   const visible = useMemo(() => {
     const list = filterPlaces(places, filters);
     if (!here) return sortPlaces(list, "popular");
-    return [...list].sort((a, b) => distanceKm(here, a.coordinates) - distanceKm(here, b.coordinates));
+    const far = (p: PlaceSummary) => (p.coordinates.precision === "municipality" ? Infinity : distanceKm(here, p.coordinates));
+    return [...list].sort((a, b) => far(a) - far(b) || 0);
   }, [places, filters, here]);
 
   const decades = useMemo(() => closedDecades(places), [places]);
@@ -101,7 +102,7 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
         const at = { lat: pos.coords.latitude, lng: pos.coords.longitude };
         setLocating(false);
         setHere(at);
-        const nearest = Math.min(...places.map((p) => distanceKm(at, p.coordinates)));
+        const nearest = Math.min(...places.filter((p) => p.coordinates.precision !== "municipality").map((p) => distanceKm(at, p.coordinates)));
         setNotice(nearest > 100 ? `いちばん近い記録まで ${formatDistance(nearest)} あります。` : "近い順に並べました。");
       },
       () => {
@@ -207,7 +208,11 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
                     <span className={styles.cardName}>{p.name}</span>
                     <span className={`${styles.cardMeta} t-num`}>({yearsText(p)})</span>
                     <span className={styles.cardNow}>{p.municipality}</span>
-                    {here ? <span className={styles.cardMeta}>ここから{formatDistance(distanceKm(here, p.coordinates))}</span> : null}
+                    {p.coordinates.precision === "municipality" ? (
+                      <span className={styles.cardMeta}>位置は未確認</span>
+                    ) : here ? (
+                      <span className={styles.cardMeta}>ここから{formatDistance(distanceKm(here, p.coordinates))}</span>
+                    ) : null}
                     <span className={styles.more}>
                       詳しく見る
                       <ChevronRight size={16} aria-hidden="true" />

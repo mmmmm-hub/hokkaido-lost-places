@@ -1,0 +1,42 @@
+{
+  "id": "school-lf5a1b323c9",
+  "name": "上川町立菊水小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "上川町",
+  "coordinates": {
+    "lat": 43.8471,
+    "lng": 142.7705,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1981",
+  "summary": "上川町にあった小学校。1981年に閉校、上川小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1981",
+      "label": "閉校(上川小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

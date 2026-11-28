@@ -12,7 +12,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const views = {};
 for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
   const place = JSON.parse(fs.readFileSync(`${dir}/${file}`, "utf8"));
-  const source = place.sources.find((s) => s.url.startsWith("https://ja.wikipedia.org/wiki/"));
+  // 一覧記事の閲覧数は、個々の場所の人気ではないので数えない
+  const source = place.sources.find((s) => s.url.startsWith("https://ja.wikipedia.org/wiki/") && !s.title.includes("一覧"));
   if (!source) continue;
   const title = encodeURIComponent(decodeURIComponent(source.url.split("/wiki/")[1]));
   const url = `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/ja.wikipedia/all-access/user/${title}/monthly/${start}/${end}`;

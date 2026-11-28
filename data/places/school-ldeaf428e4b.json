@@ -1,0 +1,42 @@
+{
+  "id": "school-ldeaf428e4b",
+  "name": "美唄市立上美唄中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "美唄市",
+  "coordinates": {
+    "lat": 43.3329,
+    "lng": 141.8538,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1951",
+  "summary": "美唄市にあった中学校。1951年に閉校、西美唄中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1951",
+      "label": "閉校(西美唄中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-lb5b617c49a",
+  "name": "浜頓別町立仁達内小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "浜頓別町",
+  "coordinates": {
+    "lat": 45.1238,
+    "lng": 142.3597,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1971",
+  "summary": "浜頓別町にあった小学校。1971年に閉校、浜頓別町立浜頓別小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1971",
+      "label": "閉校(浜頓別町立浜頓別小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

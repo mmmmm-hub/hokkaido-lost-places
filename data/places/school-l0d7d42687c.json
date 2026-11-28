@@ -1,0 +1,42 @@
+{
+  "id": "school-l0d7d42687c",
+  "name": "浜中村立霧多布中学校三番沢分校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "浜中町",
+  "coordinates": {
+    "lat": 43.0759,
+    "lng": 145.1311,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1955",
+  "summary": "浜中町にあった分校。1955年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

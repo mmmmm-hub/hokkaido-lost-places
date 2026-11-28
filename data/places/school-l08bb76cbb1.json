@@ -1,0 +1,42 @@
+{
+  "id": "school-l08bb76cbb1",
+  "name": "本別町立押帯小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "本別町",
+  "coordinates": {
+    "lat": 43.1247,
+    "lng": 143.6106,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1981",
+  "summary": "本別町にあった小学校。1981年に閉校、本別町立勇足小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1981",
+      "label": "閉校(本別町立勇足小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

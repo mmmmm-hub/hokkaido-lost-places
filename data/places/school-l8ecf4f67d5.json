@@ -1,0 +1,42 @@
+{
+  "id": "school-l8ecf4f67d5",
+  "name": "鹿追町立通明中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "鹿追町",
+  "coordinates": {
+    "lat": 43.0989,
+    "lng": 142.989,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1978",
+  "summary": "鹿追町にあった中学校。1978年に閉校、鹿追町立瓜幕中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1978",
+      "label": "閉校(鹿追町立瓜幕中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

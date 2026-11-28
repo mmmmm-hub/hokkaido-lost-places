@@ -249,7 +249,8 @@ export function MapView({
     clusterMarkers.current.clear();
     src.setData({
       type: "FeatureCollection",
-      features: places.map((p) => ({
+      // 位置が市町村までしか分からないものは、ピンを立てない(推測の場所を示さないため)
+      features: places.filter((p) => p.coordinates.precision !== "municipality").map((p) => ({
         type: "Feature",
         properties: { id: p.id },
         geometry: { type: "Point", coordinates: [p.coordinates.lng, p.coordinates.lat] },

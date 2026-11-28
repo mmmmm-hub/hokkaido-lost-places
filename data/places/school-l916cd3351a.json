@@ -1,0 +1,42 @@
+{
+  "id": "school-l916cd3351a",
+  "name": "砂川市立江陽小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "砂川市",
+  "coordinates": {
+    "lat": 43.4943,
+    "lng": 141.9025,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1989",
+  "summary": "砂川市にあった小学校。1989年に閉校、豊沼小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1989",
+      "label": "閉校(豊沼小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

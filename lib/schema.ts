@@ -29,7 +29,7 @@ export const coordinatesSchema = z.object({
   lat: z.number().min(-90).max(90),
   lng: z.number().min(-180).max(180),
   /** exact = 出典に座標がある/位置がはっきりしている。approximate = おおよその位置 */
-  precision: z.enum(["exact", "approximate"]),
+  precision: z.enum(["exact", "approximate", "municipality"]),
 });
 
 export const timelineEventSchema = z.object({

@@ -1,0 +1,42 @@
+{
+  "id": "school-lbcef0dc59b",
+  "name": "北見市立瑞穂小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.8029,
+    "lng": 143.8947,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2018",
+  "summary": "北見市にあった小学校。2018年に閉校、北見市立留辺蘂小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2018",
+      "label": "閉校(北見市立留辺蘂小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

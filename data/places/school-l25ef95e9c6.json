@@ -1,0 +1,42 @@
+{
+  "id": "school-l25ef95e9c6",
+  "name": "下川町立開成小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "下川町",
+  "coordinates": {
+    "lat": 44.3026,
+    "lng": 142.6352,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1972",
+  "summary": "下川町にあった小学校。1972年に閉校、下川町立下川小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "閉校(下川町立下川小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

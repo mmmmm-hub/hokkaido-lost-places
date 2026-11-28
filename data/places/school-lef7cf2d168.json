@@ -1,0 +1,42 @@
+{
+  "id": "school-lef7cf2d168",
+  "name": "中頓別町立兵安中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "中頓別町",
+  "coordinates": {
+    "lat": 44.9698,
+    "lng": 142.2867,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1968",
+  "summary": "中頓別町にあった中学校。1968年に閉校、中頓別中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1968",
+      "label": "閉校(中頓別中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

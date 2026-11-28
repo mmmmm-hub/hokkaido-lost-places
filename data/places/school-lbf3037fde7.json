@@ -1,0 +1,42 @@
+{
+  "id": "school-lbf3037fde7",
+  "name": "上砂川町立下鶉小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "上砂川町",
+  "coordinates": {
+    "lat": 43.4828,
+    "lng": 141.9843,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1991",
+  "summary": "上砂川町にあった小学校。1991年に閉校、上砂川町立中央小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1991",
+      "label": "閉校(上砂川町立中央小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

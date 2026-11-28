@@ -1,0 +1,42 @@
+{
+  "id": "school-l64ca1d2e69",
+  "name": "士幌町立佐倉小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "士幌町",
+  "coordinates": {
+    "lat": 43.168,
+    "lng": 143.2415,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2020",
+  "summary": "士幌町にあった小学校。2020年に閉校、士幌小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2020",
+      "label": "閉校(士幌小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

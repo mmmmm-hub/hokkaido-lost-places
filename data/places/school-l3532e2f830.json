@@ -1,0 +1,42 @@
+{
+  "id": "school-l3532e2f830",
+  "name": "江差町立日明小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hiyama",
+  "municipality": "江差町",
+  "coordinates": {
+    "lat": 41.8692,
+    "lng": 140.1275,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2007",
+  "summary": "江差町にあった小学校。2007年に閉校、江差町立江差北小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2007",
+      "label": "閉校(江差町立江差北小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

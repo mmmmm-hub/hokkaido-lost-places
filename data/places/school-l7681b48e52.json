@@ -1,0 +1,42 @@
+{
+  "id": "school-l7681b48e52",
+  "name": "虻田町立月浦小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "洞爺湖町",
+  "coordinates": {
+    "lat": 42.5511,
+    "lng": 140.7643,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1989",
+  "summary": "洞爺湖町にあった小学校。1989年に閉校、洞爺湖温泉小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1989",
+      "label": "閉校(洞爺湖温泉小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

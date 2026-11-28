@@ -1,0 +1,42 @@
+{
+  "id": "school-lf22c057761",
+  "name": "平取町立新日東小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hidaka",
+  "municipality": "平取町",
+  "coordinates": {
+    "lat": 42.5851,
+    "lng": 142.1287,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1952",
+  "summary": "平取町にあった小学校。1952年に閉校、岩知志小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952",
+      "label": "閉校(岩知志小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

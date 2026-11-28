@@ -1,0 +1,42 @@
+{
+  "id": "school-lcdb9e10754",
+  "name": "北海道富良野農業高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.3423,
+    "lng": 142.3835,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1999",
+  "summary": "富良野市にあった高校。1999年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1999",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

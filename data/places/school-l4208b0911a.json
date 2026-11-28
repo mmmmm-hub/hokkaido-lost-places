@@ -1,0 +1,42 @@
+{
+  "id": "school-l4208b0911a",
+  "name": "広島町立仁別小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "北広島市",
+  "coordinates": {
+    "lat": 42.9855,
+    "lng": 141.5628,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1971",
+  "summary": "北広島市にあった小学校。1971年に閉校、北広島市立大曲小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1971",
+      "label": "閉校(北広島市立大曲小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

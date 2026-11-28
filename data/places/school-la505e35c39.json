@@ -1,0 +1,42 @@
+{
+  "id": "school-la505e35c39",
+  "name": "苫小牧市立植苗小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6341,
+    "lng": 141.6055,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2023",
+  "summary": "苫小牧市にあった小学校。2023年に閉校、苫小牧市立植苗小中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2023",
+      "label": "閉校(苫小牧市立植苗小中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

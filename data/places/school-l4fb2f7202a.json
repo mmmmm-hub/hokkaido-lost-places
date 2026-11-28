@@ -1,0 +1,42 @@
+{
+  "id": "school-l4fb2f7202a",
+  "name": "当別町立蕨袋小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "当別町",
+  "coordinates": {
+    "lat": 43.2237,
+    "lng": 141.517,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2007",
+  "summary": "当別町にあった小学校。2007年に閉校、当別小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2007",
+      "label": "閉校(当別小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-l86291304bb",
+  "name": "本別町立美里別中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "本別町",
+  "coordinates": {
+    "lat": 43.1247,
+    "lng": 143.6106,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1976",
+  "summary": "本別町にあった中学校。1976年に閉校、仙美里中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1976",
+      "label": "閉校(仙美里中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

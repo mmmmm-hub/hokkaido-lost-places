@@ -1,0 +1,42 @@
+{
+  "id": "school-ld51641db5d",
+  "name": "豊頃町立湧洞小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "豊頃町",
+  "coordinates": {
+    "lat": 42.801,
+    "lng": 143.5059,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1987",
+  "summary": "豊頃町にあった小学校。1987年に閉校、茂岩小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1987",
+      "label": "閉校(茂岩小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

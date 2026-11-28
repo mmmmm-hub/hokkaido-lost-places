@@ -1,0 +1,42 @@
+{
+  "id": "school-le4eb2c8f37",
+  "name": "豊富町立庄内中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "豊富町",
+  "coordinates": {
+    "lat": 45.1029,
+    "lng": 141.7775,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1956",
+  "summary": "豊富町にあった中学校。1956年に閉校、豊富中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956",
+      "label": "閉校(豊富中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

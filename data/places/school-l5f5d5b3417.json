@@ -1,0 +1,42 @@
+{
+  "id": "school-l5f5d5b3417",
+  "name": "帯広市立別府中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.9242,
+    "lng": 143.1962,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1949",
+  "summary": "帯広市にあった中学校。1949年に閉校、帯広市立川西中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1949",
+      "label": "閉校(帯広市立川西中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "school-l585358daea",
+  "name": "音威子府村立上音威子府小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "音威子府村",
+  "coordinates": {
+    "lat": 44.725,
+    "lng": 142.2622,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1975",
+  "summary": "音威子府村にあった小学校。1975年に閉校、音威子府村立音威子府小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1975",
+      "label": "閉校(音威子府村立音威子府小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

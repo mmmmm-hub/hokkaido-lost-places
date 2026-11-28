@@ -1,0 +1,42 @@
+{
+  "id": "school-laaeaaa2541",
+  "name": "釧路市立弥生中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9849,
+    "lng": 144.3818,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2004",
+  "summary": "釧路市にあった中学校。2004年に閉校、釧路市立幣舞中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2004",
+      "label": "閉校(釧路市立幣舞中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

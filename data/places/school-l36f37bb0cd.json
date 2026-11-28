@@ -1,0 +1,42 @@
+{
+  "id": "school-l36f37bb0cd",
+  "name": "紋別市立沼ノ上小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.3564,
+    "lng": 143.3544,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2011",
+  "summary": "紋別市にあった小学校。2011年に閉校、紋別市立南丘小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011",
+      "label": "閉校(紋別市立南丘小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

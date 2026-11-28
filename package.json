@@ -21,7 +21,8 @@
     "collect": "tsx scripts/collect.ts",
     "queue": "tsx scripts/queue.ts",
     "check": "npm run lint && npm run validate && npm test",
-    "harvest": "tsx scripts/harvest.ts"
+    "harvest": "tsx scripts/harvest.ts",
+    "harvest:schools": "tsx scripts/harvest-schools.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

@@ -1,0 +1,42 @@
+{
+  "id": "school-l1800a15fd6",
+  "name": "知内町立知内小学校重内分校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "知内町",
+  "coordinates": {
+    "lat": 41.5983,
+    "lng": 140.4189,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1985",
+  "summary": "知内町にあった分校。1985年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1985",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

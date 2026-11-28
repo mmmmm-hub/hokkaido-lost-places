@@ -1,0 +1,42 @@
+{
+  "id": "school-l868635eff2",
+  "name": "留萌市立幌糠中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.941,
+    "lng": 141.6369,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2007",
+  "summary": "留萌市にあった中学校。2007年に閉校、留萌市立留萌中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2007",
+      "label": "閉校(留萌市立留萌中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

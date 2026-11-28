@@ -1,0 +1,42 @@
+{
+  "id": "school-l2c1c02c43f",
+  "name": "倶知安町立樺山中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "倶知安町",
+  "coordinates": {
+    "lat": 42.9015,
+    "lng": 140.759,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1979",
+  "summary": "倶知安町にあった中学校。1979年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1979",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

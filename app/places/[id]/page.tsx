@@ -118,10 +118,14 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           <h2 id="timeline-title" className="section-heading">
             年表
           </h2>
-          <div className={styles.miniWrap}>
-            <MiniMap place={toSummary(place)} nearby={[]} />
-            <span className={styles.miniLabel}>{place.municipality}</span>
-          </div>
+          {place.coordinates.precision === "municipality" ? (
+            <p className="t-muted">場所は{place.municipality}までしか分かっていません。ご存じの方は教えてください。</p>
+          ) : (
+            <div className={styles.miniWrap}>
+              <MiniMap place={toSummary(place)} nearby={[]} />
+              <span className={styles.miniLabel}>{place.municipality}</span>
+            </div>
+          )}
           <ol className={styles.timeline}>
             {place.timeline.map((e, i) => {
               const n = sourceNumber(place, e.sourceIds[0]);
@@ -191,7 +195,11 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
               <ChevronRight size={16} aria-hidden="true" />
             </Link>
           </div>
-          {nearby.length ? (
+          {place.coordinates.precision === "municipality" ? (
+            <p className="t-muted">
+              <Link href={`/?muni=${encodeURIComponent(place.municipality)}`}>{place.municipality}の記録をまとめて見る</Link>
+            </p>
+          ) : nearby.length ? (
             <ul className="stack-1">
               {nearby.map(({ place: n, distanceKm }) => (
                 <li key={n.id}>

@@ -1,0 +1,42 @@
+{
+  "id": "school-l05d8321d44",
+  "name": "松前町立大島中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "松前町",
+  "coordinates": {
+    "lat": 41.43,
+    "lng": 140.1104,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2015",
+  "summary": "松前町にあった中学校。2015年に閉校、松前中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2015",
+      "label": "閉校(松前中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

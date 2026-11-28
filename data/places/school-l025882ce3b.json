@@ -1,0 +1,42 @@
+{
+  "id": "school-l025882ce3b",
+  "name": "早来町立瑞穂小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "安平町",
+  "coordinates": {
+    "lat": 42.7628,
+    "lng": 141.818,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1990",
+  "summary": "安平町にあった小学校。1990年に閉校、安平小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1990",
+      "label": "閉校(安平小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

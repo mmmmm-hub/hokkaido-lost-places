@@ -1,0 +1,42 @@
+{
+  "id": "school-l63ef90f2bf",
+  "name": "福島町立岩部小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "福島町",
+  "coordinates": {
+    "lat": 41.4839,
+    "lng": 140.2514,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1992",
+  "summary": "福島町にあった小学校。1992年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1992",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

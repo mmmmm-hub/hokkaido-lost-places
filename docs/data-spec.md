@@ -23,7 +23,7 @@ JSON は UTF-8、2スペースのインデント、末尾に改行。
 | `region` | 下の表の値 | ○ | 地域(総合振興局) |
 | `municipality` | 文字列 | ○ | 今の市町村名(例: `夕張市`) |
 | `address` | 文字列 | | 所在地。分かる範囲で |
-| `coordinates` | `{ lat, lng, precision }` | ○ | 緯度・経度(10進)。`precision` は `exact`(出典に座標がある・位置を確かめた)か `approximate`(おおよそ) |
+| `coordinates` | `{ lat, lng, precision }` | ○ | 緯度・経度(10進)。`precision` は `exact`(出典に座標がある・位置を確かめた)、`approximate`(おおよそ)、`municipality`(市町村までしか分からない。座標には市町村の代表点を入れ、地図にピンを立てない) |
 | `opened` | 部分日付 か `null` | ○ | 開設日。分からなければ `null` |
 | `closed` | 部分日付 か `null` | ○ | 閉鎖日。分からなければ `null` |
 | `summary` | 文字列 | ○ | どんな場所だったか。2〜3文。出典の文章を写さず要約する |

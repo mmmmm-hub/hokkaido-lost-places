@@ -1,0 +1,42 @@
+{
+  "id": "school-l5e7f9b90d6",
+  "name": "木古内町立第二中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "oshima",
+  "municipality": "木古内町",
+  "coordinates": {
+    "lat": 41.6784,
+    "lng": 140.4377,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1967",
+  "summary": "木古内町にあった中学校。1967年に閉校、木古内町立木古内中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1967",
+      "label": "閉校(木古内町立木古内中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

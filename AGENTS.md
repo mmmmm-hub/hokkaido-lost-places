@@ -140,6 +140,8 @@ AI が返してよいのは条件(市町村・地域・カテゴリ・年代・�
 - Wikimedia へのアクセスは1秒に1回まで、並列にしない。429 が返ったら待つ。同時に別のスクリプトで問い合わせない
 - 人が確かめた記録は `review` を `checked` にし、概要や「その後」を書き足す
 
+- 廃校の一覧は `npm run harvest:schools` で取り込む。一覧に座標はないので、位置を推測せず `precision: "municipality"` にする
+
 ## データ追加の手順
 
 1件ずつ、次の順で行う。詳しい手順はスキル `.claude/skills/add-place/SKILL.md` にある。

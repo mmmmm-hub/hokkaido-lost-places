@@ -1,0 +1,42 @@
+{
+  "id": "school-ld7db9d1d2a",
+  "name": "月形町立中和小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "月形町",
+  "coordinates": {
+    "lat": 43.3383,
+    "lng": 141.6695,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2006",
+  "summary": "月形町にあった小学校。2006年に閉校、月形小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006",
+      "label": "閉校(月形小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

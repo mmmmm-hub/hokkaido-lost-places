@@ -1,0 +1,42 @@
+{
+  "id": "school-lb8684be79b",
+  "name": "清水町立羽帯中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "清水町",
+  "coordinates": {
+    "lat": 43.0114,
+    "lng": 142.8845,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1971",
+  "summary": "清水町にあった中学校。1971年に閉校、清水町立御影中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1971",
+      "label": "閉校(清水町立御影中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

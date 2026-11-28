@@ -54,7 +54,7 @@ export function answer(intent: Intent, places: PlaceSummary[]): PlaceSummary[] {
       const y = yearOf(p.closed);
       if (y === null || decadeOf(y) !== intent.decade) return false;
     }
-    if (key && !normalizeName([p.name, p.summary, p.municipality, ...p.tags, ...p.aliases].join(" ")).includes(key)) return false;
+    if (key && !normalizeName([p.name, p.municipality, ...p.tags, ...p.aliases].join(" ")).includes(key)) return false;
     return true;
   });
   return sortPlaces(hit, "popular");

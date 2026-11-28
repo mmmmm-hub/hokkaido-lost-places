@@ -1,0 +1,42 @@
+{
+  "id": "school-led776b24eb",
+  "name": "平取町立荷負小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "hidaka",
+  "municipality": "平取町",
+  "coordinates": {
+    "lat": 42.5851,
+    "lng": 142.1287,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2011",
+  "summary": "平取町にあった小学校。2011年に閉校、貫気別小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2011",
+      "label": "閉校(貫気別小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

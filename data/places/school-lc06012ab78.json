@@ -1,0 +1,42 @@
+{
+  "id": "school-lc06012ab78",
+  "name": "北海道下湧別高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.1516,
+    "lng": 143.573,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1956",
+  "summary": "湧別町にあった高校。1956年に閉校、北海道湧別高等学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956",
+      "label": "閉校(北海道湧別高等学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

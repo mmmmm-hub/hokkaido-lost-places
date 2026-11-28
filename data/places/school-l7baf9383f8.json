@@ -1,0 +1,42 @@
+{
+  "id": "school-l7baf9383f8",
+  "name": "豊浦町立大和小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "iburi",
+  "municipality": "豊浦町",
+  "coordinates": {
+    "lat": 42.5834,
+    "lng": 140.712,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2012",
+  "summary": "豊浦町にあった小学校。2012年に閉校、豊浦小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012",
+      "label": "閉校(豊浦小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

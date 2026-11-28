@@ -1,0 +1,42 @@
+{
+  "id": "school-l2ba37300b5",
+  "name": "天塩町立振老中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "天塩町",
+  "coordinates": {
+    "lat": 44.8882,
+    "lng": 141.7453,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1972",
+  "summary": "天塩町にあった中学校。1972年に閉校、天塩町立天塩中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1972",
+      "label": "閉校(天塩町立天塩中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

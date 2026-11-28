@@ -1,0 +1,42 @@
+{
+  "id": "school-lf8f331a61f",
+  "name": "栗沢町立上美流渡中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.196,
+    "lng": 141.7754,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1970",
+  "summary": "岩見沢市にあった中学校。1970年に閉校、美流渡中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970",
+      "label": "閉校(美流渡中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

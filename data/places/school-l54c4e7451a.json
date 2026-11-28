@@ -1,0 +1,42 @@
+{
+  "id": "school-l54c4e7451a",
+  "name": "当麻町立北星小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "当麻町",
+  "coordinates": {
+    "lat": 43.8278,
+    "lng": 142.5081,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2003",
+  "summary": "当麻町にあった小学校。2003年に閉校、当麻小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2003",
+      "label": "閉校(当麻小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

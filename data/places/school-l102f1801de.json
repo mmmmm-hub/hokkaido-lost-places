@@ -1,0 +1,42 @@
+{
+  "id": "school-l102f1801de",
+  "name": "上砂川町立上砂川第二中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "上砂川町",
+  "coordinates": {
+    "lat": 43.4828,
+    "lng": 141.9843,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1949",
+  "summary": "上砂川町にあった中学校。1949年に閉校、上砂川中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1949",
+      "label": "閉校(上砂川中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

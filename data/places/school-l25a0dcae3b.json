@@ -1,0 +1,42 @@
+{
+  "id": "school-l25a0dcae3b",
+  "name": "喜茂別町立御園小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "喜茂別町",
+  "coordinates": {
+    "lat": 42.7954,
+    "lng": 140.9345,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1988",
+  "summary": "喜茂別町にあった小学校。1988年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1988",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

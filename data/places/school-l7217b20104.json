@@ -1,0 +1,42 @@
+{
+  "id": "school-l7217b20104",
+  "name": "士別市立温根別中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "士別市",
+  "coordinates": {
+    "lat": 44.1781,
+    "lng": 142.4008,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2015",
+  "summary": "士別市にあった中学校。2015年に閉校、士別市立士別中学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2015",
+      "label": "閉校(士別市立士別中学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

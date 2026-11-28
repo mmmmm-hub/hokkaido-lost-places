@@ -1,0 +1,42 @@
+{
+  "id": "school-la92c725e9b",
+  "name": "初山別村立豊岬中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "初山別村",
+  "coordinates": {
+    "lat": 44.5321,
+    "lng": 141.7663,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1965",
+  "summary": "初山別村にあった中学校。1965年に閉校、初山別中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1965",
+      "label": "閉校(初山別中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

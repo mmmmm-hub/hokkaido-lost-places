@@ -1,0 +1,42 @@
+{
+  "id": "school-l65c3702d2f",
+  "name": "浦臼町立鶴沼小学校於札内分教場",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "浦臼町",
+  "coordinates": {
+    "lat": 43.4304,
+    "lng": 141.8187,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1964",
+  "summary": "浦臼町にあった小学校。1964年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

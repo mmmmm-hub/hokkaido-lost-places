@@ -1,0 +1,42 @@
+{
+  "id": "school-lc190b7dffd",
+  "name": "天塩町立泉源小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "rumoi",
+  "municipality": "天塩町",
+  "coordinates": {
+    "lat": 44.8882,
+    "lng": 141.7453,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1992",
+  "summary": "天塩町にあった小学校。1992年に閉校、啓徳小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1992",
+      "label": "閉校(啓徳小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

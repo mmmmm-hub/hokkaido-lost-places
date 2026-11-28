@@ -1,0 +1,42 @@
+{
+  "id": "school-lac975ee204",
+  "name": "奈井江町立高島小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "奈井江町",
+  "coordinates": {
+    "lat": 43.4255,
+    "lng": 141.8835,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1975",
+  "summary": "奈井江町にあった小学校。1975年に閉校、江南小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1975",
+      "label": "閉校(江南小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

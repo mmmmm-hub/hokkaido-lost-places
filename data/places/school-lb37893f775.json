@@ -1,0 +1,42 @@
+{
+  "id": "school-lb37893f775",
+  "name": "風連町立西風連中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.3559,
+    "lng": 142.4632,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1984",
+  "summary": "名寄市にあった中学校。1984年に閉校、風連中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1984",
+      "label": "閉校(風連中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

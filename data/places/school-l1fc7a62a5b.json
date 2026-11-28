@@ -1,0 +1,42 @@
+{
+  "id": "school-l1fc7a62a5b",
+  "name": "東神楽村立東神楽中学校忠栄分校",
+  "aliases": [],
+  "category": "school",
+  "region": "kamikawa",
+  "municipality": "東神楽町",
+  "coordinates": {
+    "lat": 43.6965,
+    "lng": 142.4513,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1964",
+  "summary": "東神楽町にあった分校。1964年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

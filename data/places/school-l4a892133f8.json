@@ -1,0 +1,42 @@
+{
+  "id": "school-l4a892133f8",
+  "name": "深川市立内園小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "深川市",
+  "coordinates": {
+    "lat": 43.7236,
+    "lng": 142.0538,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1963",
+  "summary": "深川市にあった小学校。1963年に閉校、深川市立納内小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1963",
+      "label": "閉校(深川市立納内小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

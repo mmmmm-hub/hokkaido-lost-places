@@ -1,0 +1,42 @@
+{
+  "id": "school-l5268a1e007",
+  "name": "佐呂間町立幌岩小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "佐呂間町",
+  "coordinates": {
+    "lat": 44.0179,
+    "lng": 143.7748,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1986",
+  "summary": "佐呂間町にあった小学校。1986年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1986",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

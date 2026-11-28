@@ -1,0 +1,42 @@
+{
+  "id": "school-lcf211e6173",
+  "name": "足寄町立上螺湾中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.2448,
+    "lng": 143.554,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1964",
+  "summary": "足寄町にあった中学校。1964年に閉校、螺湾中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1964",
+      "label": "閉校(螺湾中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

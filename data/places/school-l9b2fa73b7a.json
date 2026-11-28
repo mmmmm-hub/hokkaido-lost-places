@@ -1,0 +1,42 @@
+{
+  "id": "school-l9b2fa73b7a",
+  "name": "雄武町立中幌内小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "okhotsk",
+  "municipality": "雄武町",
+  "coordinates": {
+    "lat": 44.5825,
+    "lng": 142.962,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1971",
+  "summary": "雄武町にあった小学校。1971年に閉校、幌内小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1971",
+      "label": "閉校(幌内小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

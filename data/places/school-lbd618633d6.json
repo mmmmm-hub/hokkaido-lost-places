@@ -1,0 +1,42 @@
+{
+  "id": "school-lbd618633d6",
+  "name": "沼田町立共成小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "沼田町",
+  "coordinates": {
+    "lat": 43.8067,
+    "lng": 141.9337,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1974",
+  "summary": "沼田町にあった小学校。1974年に閉校、沼田小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1974",
+      "label": "閉校(沼田小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

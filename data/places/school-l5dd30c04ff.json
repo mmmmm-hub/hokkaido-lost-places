@@ -1,0 +1,42 @@
+{
+  "id": "school-l5dd30c04ff",
+  "name": "北海道滝川北高等学校",
+  "aliases": [],
+  "category": "school",
+  "region": "sorachi",
+  "municipality": "滝川市",
+  "coordinates": {
+    "lat": 43.5578,
+    "lng": 141.9104,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2000",
+  "summary": "滝川市にあった高校。2000年に閉校した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2000",
+      "label": "閉校",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道高等学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道高等学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "高校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

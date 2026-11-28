@@ -1,0 +1,42 @@
+{
+  "id": "school-lbda07b622b",
+  "name": "中頓別町立敏音知小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "中頓別町",
+  "coordinates": {
+    "lat": 44.9698,
+    "lng": 142.2867,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2006",
+  "summary": "中頓別町にあった小学校。2006年に閉校、中頓別小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006",
+      "label": "閉校(中頓別小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

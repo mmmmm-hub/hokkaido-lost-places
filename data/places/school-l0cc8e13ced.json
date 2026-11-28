@@ -1,0 +1,42 @@
+{
+  "id": "school-l0cc8e13ced",
+  "name": "稚内市立東浦小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.4169,
+    "lng": 141.6735,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2010",
+  "summary": "稚内市にあった小学校。2010年に閉校、稚内市立大岬小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2010",
+      "label": "閉校(稚内市立大岬小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

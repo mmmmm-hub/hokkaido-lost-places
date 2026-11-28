@@ -1,0 +1,42 @@
+{
+  "id": "school-ldca41ab3bf",
+  "name": "仁木町立尾根内小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "shiribeshi",
+  "municipality": "仁木町",
+  "coordinates": {
+    "lat": 43.1517,
+    "lng": 140.7661,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1985",
+  "summary": "仁木町にあった小学校。1985年に閉校、仁木町立銀山小学校に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1985",
+      "label": "閉校(仁木町立銀山小学校に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

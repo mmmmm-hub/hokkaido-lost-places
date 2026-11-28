@@ -1,0 +1,42 @@
+{
+  "id": "school-lcac906ef4e",
+  "name": "上士幌町立北門小学校",
+  "aliases": [],
+  "category": "school",
+  "region": "tokachi",
+  "municipality": "上士幌町",
+  "coordinates": {
+    "lat": 43.2326,
+    "lng": 143.2962,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2016",
+  "summary": "上士幌町にあった小学校。2016年に閉校、上士幌小に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016",
+      "label": "閉校(上士幌小に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道小学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道小学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "小学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

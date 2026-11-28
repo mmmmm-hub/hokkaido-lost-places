@@ -1,0 +1,42 @@
+{
+  "id": "school-l63acaf6a9f",
+  "name": "江別市立八幡中学校",
+  "aliases": [],
+  "category": "school",
+  "region": "ishikari",
+  "municipality": "江別市",
+  "coordinates": {
+    "lat": 43.1037,
+    "lng": 141.5362,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1966",
+  "summary": "江別市にあった中学校。1966年に閉校、江北中に統合された。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1966",
+      "label": "閉校(江北中に統合)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中学校の廃校一覧 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中学校の廃校一覧",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "中学校"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}
