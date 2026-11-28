@@ -138,10 +138,13 @@ function sameValue(field: DisputableField, a: string, b: string): boolean {
   return a === b;
 }
 
-function sameEventLabel(a: string, b: string): boolean {
+/** 同じ日付の出来事どうしで、内容が同じとみなすか(「閉山」と「南大夕張炭鉱が閉山」など、片方がもう片方を含めば同じ) */
+export function sameEventLabel(a: string, b: string): boolean {
   const na = normalizeName(a);
   const nb = normalizeName(b);
-  return na === nb || (na.length >= 4 && nb.length >= 4 && (na.includes(nb) || nb.includes(na)));
+  if (na === nb) return true;
+  const [short, long] = na.length <= nb.length ? [na, nb] : [nb, na];
+  return short.length >= 2 && long.includes(short);
 }
 
 /**

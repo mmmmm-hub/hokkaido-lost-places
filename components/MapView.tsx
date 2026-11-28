@@ -14,7 +14,11 @@ import styles from "./MapView.module.css";
 const COLOR_BASE = "#1d4b70";
 const COLOR_ACCENT = "#b3401f";
 
-type Status = "loading" | "ready" | "error";
+/**
+ * loading = 地図の枠ができるまで(全面に表示)
+ * tiles   = 枠はできて、背景の地図画像を読み込み中(小さく表示。ピンはもう押せる)
+ */
+type Status = "loading" | "tiles" | "ready" | "error";
 
 /**
  * 地図。ピンは HTML 要素(ボタン)で置くので、キーボードと読み上げでも選べる。
@@ -88,6 +92,10 @@ export function MapView({
         });
         map.touchZoomRotate.disableRotation();
         if (interactive) map.addControl(new lib.NavigationControl({ showCompass: false }), "top-right");
+        map.once("style.load", () => {
+          if (timer) clearTimeout(timer);
+          setStatus((s) => (s === "loading" ? "tiles" : s));
+        });
         map.on("load", () => {
           if (timer) clearTimeout(timer);
           setStatus("ready");
@@ -96,8 +104,9 @@ export function MapView({
           // ピン以外を押したら選択を外す
           if (!(e.originalEvent.target as HTMLElement).closest("button")) onSelectRef.current?.(null);
         });
+        // 20秒たっても地図の枠すらできなければ、エラーとして一覧へ案内する
         timer = setTimeout(() => {
-          if (!map.loaded()) setStatus((s) => (s === "loading" ? "error" : s));
+          setStatus((s) => (s === "loading" ? "error" : s));
         }, 20000);
         mapRef.current = map;
         setLibReady(true);
@@ -196,6 +205,12 @@ export function MapView({
           <LoaderCircle size={24} className={styles.spin} aria-hidden="true" />
           <span>地図を読み込んでいます</span>
         </div>
+      ) : null}
+      {status === "tiles" ? (
+        <p className={styles.chip} role="status">
+          <LoaderCircle size={14} className={styles.spin} aria-hidden="true" />
+          地図を読み込んでいます
+        </p>
       ) : null}
       {status === "error" ? (
         <div className={styles.overlay} role="alert">

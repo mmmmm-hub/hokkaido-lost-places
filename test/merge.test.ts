@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { IncompleteCandidateError, candidateToPlace, findDuplicates, mergeIntoPlace } from "@/lib/merge";
+import { IncompleteCandidateError, candidateToPlace, findDuplicates, mergeIntoPlace, sameEventLabel } from "@/lib/merge";
 import { makeCandidate, makePlace } from "./helpers";
 
 const existing = makePlace();
@@ -108,6 +108,14 @@ describe("統合", () => {
     expect(place.address).toBe("夕張市本町1丁目");
     expect(report.filledFields).toContain("address");
     expect(report.skipped).toEqual(["opened: 明治33年ごろ"]);
+  });
+
+  it("同じ日付の出来事は、片方がもう片方を含めば同じとみなす", () => {
+    expect(sameEventLabel("閉山", "南大夕張炭鉱が閉山")).toBe(true);
+    expect(sameEventLabel("開業", "テスト線の開通に伴い開業")).toBe(true);
+    expect(sameEventLabel("駅舎を解体", "跡地を公園にする")).toBe(false);
+    // 1文字だけの一致では同じとしない
+    expect(sameEventLabel("火", "朱鞠内大火で駅舎が全焼")).toBe(false);
   });
 
   it("別の名前は別名として残す", () => {
