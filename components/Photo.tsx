@@ -10,7 +10,11 @@ export function Photo({ place, size }: { place: Pick<PlaceSummary, "photo" | "ca
       <span className={cls}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${place.photo.src}`} alt={place.photo.alt} />
-        {size === "large" ? <span className={styles.credit}>{place.photo.credit}</span> : null}
+        {size === "large" ? (
+          <a href={place.photo.url} target="_blank" rel="noopener noreferrer" className={styles.credit}>
+            写真: {place.photo.credit}
+          </a>
+        ) : null}
       </span>
     );
   }

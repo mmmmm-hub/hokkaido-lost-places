@@ -70,6 +70,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/canadian-world.jpg",
+    "alt": "カナディアンワールドの広場と建物",
+    "credit": "Ozizo / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:CanadianWorldPark.jpg"
+  },
   "sources": [
     {
       "id": "s1",

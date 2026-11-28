@@ -54,6 +54,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/mashike-station.jpg",
+    "alt": "増毛駅の駅舎",
+    "credit": "Yasu / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_Mashike_Station.jpg"
+  },
   "sources": [
     {
       "id": "s1",

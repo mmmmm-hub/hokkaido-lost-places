@@ -61,6 +61,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/yubari-station.jpg",
+    "alt": "三角屋根の夕張駅の駅舎",
+    "credit": "Mr-haruka / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Yubari_Station,_Sekisho_Line.jpg"
+  },
   "sources": [
     {
       "id": "s1",

@@ -67,6 +67,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/horonai-mine.jpg",
+    "alt": "草木に覆われた幌内炭鉱の遺構",
+    "credit": "MisterTomA / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokutan-Horonai-mine.JPG"
+  },
   "sources": [
     {
       "id": "s1",

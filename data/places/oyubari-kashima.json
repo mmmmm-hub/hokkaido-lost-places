@@ -79,6 +79,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/oyubari-kashima.jpg",
+    "alt": "草原になった大夕張の跡地",
+    "credit": "Yobito KAYANUMA / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%A4%95%E5%BC%B5_-_panoramio.jpg"
+  },
   "sources": [
     {
       "id": "s1",

@@ -69,6 +69,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/mitsubishi-oyubari-mine.jpg",
+    "alt": "南大夕張の炭鉱の積込施設とディーゼル機関車",
+    "credit": "投稿者名の記載なし / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Minami_ooyubari003.jpg"
+  },
   "sources": [
     {
       "id": "s1",

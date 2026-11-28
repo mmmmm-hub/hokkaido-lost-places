@@ -61,6 +61,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/shumarinai-station.jpg",
+    "alt": "朱鞠内駅の駅舎",
+    "credit": "Cassiopeia sweet / Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Shumarinai-Sta.jpg"
+  },
   "sources": [
     {
       "id": "s1",

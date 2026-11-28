@@ -54,6 +54,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/glueck-kingdom.jpg",
+    "alt": "立入禁止の看板が立つグリュック王国の入口",
+    "credit": "Purplepumpkins / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Guryukku-oukoku-entrance.jpg"
+  },
   "sources": [
     {
       "id": "s1",

@@ -64,6 +64,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/sumitomo-ponbetsu-mine.jpg",
+    "alt": "奔別炭鉱の立坑櫓",
+    "credit": "M-MIX / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sumitomo-Ponbetsu_coal_mine.jpg"
+  },
   "sources": [
     {
       "id": "s1",

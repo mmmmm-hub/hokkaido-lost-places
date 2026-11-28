@@ -47,6 +47,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/ikutora-station.jpg",
+    "alt": "幾寅駅の木造の駅舎",
+    "credit": "Mister0124 / CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:JR_Nemuro-Main-Line_Ikutora_Station_building.jpg"
+  },
   "sources": [
     {
       "id": "s1",

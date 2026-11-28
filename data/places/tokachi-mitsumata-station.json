@@ -54,6 +54,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/tokachi-mitsumata-station.jpg",
+    "alt": "十勝三股の代行バス車庫と国鉄代行バス(1986年)",
+    "credit": "Olegushka / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:TokachiMitsumataStn1_ShihoroLine_19860825.jpg"
+  },
   "sources": [
     {
       "id": "s1",

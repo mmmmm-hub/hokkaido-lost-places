@@ -64,6 +64,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/yubari-kita-high-school.jpg",
+    "alt": "ホステルひまわりになった旧校舎",
+    "credit": "Yasu / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hostel_Himawari.jpg"
+  },
   "sources": [
     {
       "id": "s1",

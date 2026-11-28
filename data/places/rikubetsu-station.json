@@ -63,6 +63,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/rikubetsu-station.jpg",
+    "alt": "陸別駅の駅舎",
+    "credit": "Route275 / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rikubetsu_station.jpg"
+  },
   "sources": [
     {
       "id": "s1",

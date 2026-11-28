@@ -70,6 +70,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/shin-totsukawa-station.jpg",
+    "alt": "アジサイの向こうに停まる新十津川駅の列車",
+    "credit": "ブルーノ・プラス / CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shin-Totsukawa_Station_trains_and_hydrangea.jpg"
+  },
   "sources": [
     {
       "id": "s1",

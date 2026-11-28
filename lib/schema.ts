@@ -73,7 +73,7 @@ export const placeSchema = z.object({
   nowShort: z.string().min(1).max(30).optional(),
   timeline: z.array(timelineEventSchema).min(1),
   /** 当時の写真。使ってよい写真だけ。src は public/ からのパス(/photos/...) */
-  photo: z.object({ src: z.string().startsWith("/photos/"), alt: z.string().min(1), credit: z.string().min(1) }).optional(),
+  photo: z.object({ src: z.string().startsWith("/photos/"), alt: z.string().min(1), credit: z.string().min(1), url: z.url({ protocol: /^https$/ }) }).optional(),
   sources: z.array(sourceSchema).min(1, "出典を1つ以上付けてください"),
   disputes: z.array(disputeSchema).default([]),
   tags: z.array(z.string().min(1)).default([]),

@@ -47,6 +47,12 @@
       ]
     }
   ],
+  "photo": {
+    "src": "/photos/aikoku-station.jpg",
+    "alt": "愛国交通記念館になった愛国駅の駅舎",
+    "credit": "Rsa / CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aikoku_Station-20110824.jpg"
+  },
   "sources": [
     {
       "id": "s1",

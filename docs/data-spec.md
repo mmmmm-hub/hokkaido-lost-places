@@ -30,7 +30,7 @@ JSON は UTF-8、2スペースのインデント、末尾に改行。
 | `currentStatus` | 文字列 | ○ | 今どうなっているか |
 | `nowShort` | 文字列(30字まで) | | 今の状態の一言。地図のカードと要約の「現在:」に使う。`currentStatus` を縮めたもので、新しい事実は足さない。省略すると `currentStatus` の最初の文 |
 | `timeline` | 出来事の配列 | ○ | 年表。1件以上。日付順に並べる |
-| `photo` | `{ src, alt, credit }` | | 当時の写真。掲載してよい写真だけ。ファイルは `public/photos/` に置き、`src` は `/photos/ファイル名`。`credit` は撮影者・提供元・ライセンス |
+| `photo` | `{ src, alt, credit, url }` | | 当時の写真。掲載してよい写真だけ。ファイルは `public/photos/` に置き、`src` は `/photos/ファイル名`。`credit` は撮影者とライセンス、`url` は配布元のページ。JSON の他の内容と違い、写真は MIT ではない |
 | `sources` | 出典の配列 | ○ | 1件以上 |
 | `disputes` | 食い違いの配列 | | 出典によって値が違う項目 |
 | `tags` | 文字列の配列 | | 路線名など、検索に使う言葉 |
