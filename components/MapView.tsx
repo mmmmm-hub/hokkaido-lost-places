@@ -8,13 +8,19 @@ import { useEffect, useRef, useState } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import { HOKKAIDO_VIEW, MAP_TILES } from "@/lib/site";
 import type { PlaceSummary } from "@/lib/view";
-import { shapeSvgString } from "./CategoryMark";
 import styles from "./MapView.module.css";
 
 /**
  * loading = 地図の枠ができるまで(全面に表示)
  * tiles   = 枠はできて、背景の地図画像を読み込み中(小さく表示。ピンはもう押せる)
  */
+/** オレンジのしずく型のピン */
+function pinSvg(selected: boolean): string {
+  const w = selected ? 36 : 26;
+  const h = Math.round((w * 4) / 3);
+  return `<svg width="${w}" height="${h}" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1C5.9 1 1 5.9 1 12c0 8 11 19 11 19s11-11 11-19C23 5.9 18.1 1 12 1z" fill="${selected ? "#c94f00" : "#ee6c0a"}" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="#fff"/></svg>`;
+}
+
 type Status = "loading" | "tiles" | "ready" | "error";
 
 /**
@@ -75,7 +81,13 @@ export function MapView({
           },
           ...(initialZoom && center
             ? { center: [center.lng, center.lat] as [number, number], zoom: initialZoom }
-            : { bounds: HOKKAIDO_VIEW, fitBoundsOptions: { padding: 16 } }),
+            : {
+                bounds: HOKKAIDO_VIEW,
+                // スマホは地図の下端にカードが重なるので、その分をあけて北海道全体を入れる
+                fitBoundsOptions: {
+                  padding: window.matchMedia("(max-width: 899px)").matches ? { top: 4, left: 4, right: 4, bottom: 120 } : 16,
+                },
+              }),
           maxBounds: [
             [136, 39.5],
             [149.5, 47.5],
@@ -166,7 +178,7 @@ export function MapView({
           ev.stopPropagation();
           onSelectRef.current?.(p.id);
         });
-        const marker = new lib.Marker({ element: el, anchor: "center", offset }).setLngLat([p.coordinates.lng, p.coordinates.lat]).addTo(map);
+        const marker = new lib.Marker({ element: el, anchor: "bottom", offset }).setLngLat([p.coordinates.lng, p.coordinates.lat]).addTo(map);
         current.set(p.id, { marker, el });
       });
     }
@@ -180,9 +192,7 @@ export function MapView({
       const p = places.find((x) => x.id === id);
       if (!p) continue;
       const selected = id === selectedId;
-      // 図形の外側に2pxの余白があるので、見える大きさは18px / 24px以上
-      const size = selected ? 30 : 22;
-      el.innerHTML = shapeSvgString(CATEGORIES[p.category].shape, size, CATEGORIES[p.category].color, "#ffffff");
+      el.innerHTML = pinSvg(selected);
       el.dataset.selected = String(selected);
       el.setAttribute("aria-pressed", String(selected));
       el.style.zIndex = selected ? "2" : "1";

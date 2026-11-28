@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, LocateFixed, MapPin, SearchX, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, LocateFixed, Map as MapIcon, Navigation, SearchX, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -8,9 +8,9 @@ import { CATEGORIES, CATEGORY_ORDER, type CategoryId } from "@/lib/categories";
 import { closedDecades, EMPTY_FILTERS, filterPlaces, filtersToQuery, municipalityCounts, parseFilters, sortPlaces, YEAR_MAX, type Filters } from "@/lib/filter";
 import { distanceKm, formatDistance, type LatLng } from "@/lib/geo";
 import { REGIONS, REGION_IDS, type RegionId } from "@/lib/regions";
-import { periodShort, locationText, type PlaceSummary } from "@/lib/view";
+import { yearsText, type PlaceSummary } from "@/lib/view";
 import { CategoryMark } from "./CategoryMark";
-import { EmptyState } from "./EmptyState";
+import { Photo } from "./Photo";
 import { MapView } from "./MapView";
 import { SearchBox } from "./SearchBox";
 import { Sheet } from "./Sheet";
@@ -101,32 +101,25 @@ export function Explorer({ places, yearMin }: { places: PlaceSummary[]; yearMin:
 
   return (
     <div className={styles.explorer}>
-      <div className={styles.bar}>
-        <h1 className="visually-hidden">北海道から姿を消した場所の地図</h1>
-        <div className={styles.searchRow}>
-          <SearchBox
-            places={places}
-            onPlace={(id) => go(EMPTY_FILTERS, id)}
-            onMunicipality={(muni) => go({ ...EMPTY_FILTERS, muni }, null)}
-          />
-          <button type="button" className="btn btn-secondary" onClick={() => setPanel("muni")}>
-            <MapPin size={16} aria-hidden="true" />
-            {filters.muni || "市町村"}
-          </button>
-        </div>
-        <div className={styles.chips}>
-          <button type="button" className="btn btn-secondary" onClick={() => setPanel("filter")}>
-            <SlidersHorizontal size={16} aria-hidden="true" />
-            絞り込み{extra ? `(${extra})` : ""}
-          </button>
-          {CATEGORY_ORDER.map((c) => (
-            <label key={c} className="chip">
-              <input type="checkbox" checked={filters.categories.includes(c)} onChange={() => toggle(c)} />
-              <CategoryMark category={c} size={16} />
-              {CATEGORIES[c].label}
-            </label>
-          ))}
-        </div>
+      <h1 className="visually-hidden">北海道から姿を消した場所の地図</h1>
+      <div className={styles.search}>
+        <SearchBox places={places} onPlace={(id) => go(EMPTY_FILTERS, id)} onMunicipality={(muni) => go({ ...EMPTY_FILTERS, muni }, null)} />
+      </div>
+      <div className={styles.chips}>
+        {CATEGORY_ORDER.map((c) => (
+          <label key={c} className="chip">
+            <input type="checkbox" checked={filters.categories.includes(c)} onChange={() => toggle(c)} />
+            <CategoryMark category={c} size={18} />
+            {CATEGORIES[c].label}
+          </label>
+        ))}
+        <button type="button" className="chip" onClick={() => setPanel("filter")}>
+          <SlidersHorizontal size={16} aria-hidden="true" />
+          絞り込み{extra ? `(${extra})` : ""}
+        </button>
+      </div>
+      <div className={styles.time}>
+        <TimeMachine filters={filters} onChange={setFilters} min={yearMin} max={YEAR_MAX} count={visible.length} total={places.length} />
       </div>
 
       <div className={styles.map}>
@@ -137,49 +130,48 @@ export function Explorer({ places, yearMin }: { places: PlaceSummary[]; yearMin:
           userLocation={here}
           focusKey={here ? "here" : filters.muni || (filters.regions[0] ?? "")}
         />
-        <div className={styles.overMap}>
-          {notice ? (
-            <p className={styles.notice} role="status">
-              {notice}
-            </p>
-          ) : null}
-          <button type="button" className="btn btn-secondary" aria-pressed={here !== null} onClick={locate} disabled={locating}>
-            <LocateFixed size={16} aria-hidden="true" />
-            {locating ? "取得中" : here ? "現在地を解除" : "現在地の近く"}
-          </button>
-        </div>
+        <button
+          type="button"
+          className={styles.locate}
+          aria-pressed={here !== null}
+          aria-label={here ? "現在地を解除" : "現在地を表示"}
+          onClick={locate}
+          disabled={locating}
+        >
+          <LocateFixed size={22} aria-hidden="true" />
+        </button>
+        {notice ? (
+          <p className={styles.notice} role="status">
+            {notice}
+          </p>
+        ) : null}
       </div>
 
       <div className={styles.cards}>
         <h2 className="visually-hidden">表示している場所 {visible.length}件</h2>
         {visible.length === 0 ? (
-          <EmptyState
-            icon={<SearchX size={24} strokeWidth={1.5} />}
-            title="条件に合う場所がありません"
-            action={
-              <button type="button" className="btn btn-secondary" onClick={() => go(EMPTY_FILTERS, null)}>
-                条件をすべて外す
-              </button>
-            }
-          />
+          <div className={styles.none}>
+            <SearchX size={24} aria-hidden="true" />
+            <p>条件に合う場所がありません</p>
+            <button type="button" className="btn btn-secondary" onClick={() => go(EMPTY_FILTERS, null)}>
+              条件をすべて外す
+            </button>
+          </div>
         ) : (
           <ul ref={cardsRef}>
             {visible.map((p) => (
               <li key={p.id} data-id={p.id} className={styles.card} data-selected={p.id === selectedId}>
                 <button type="button" className={styles.cardMain} aria-pressed={p.id === selectedId} onClick={() => select(p.id)}>
-                  <span className={styles.cardCat} style={{ color: CATEGORIES[p.category].color }}>
-                    <CategoryMark category={p.category} size={16} />
-                    {CATEGORIES[p.category].label}
-                    {here ? <span className={styles.dist}>{formatDistance(distanceKm(here, p.coordinates))}</span> : null}
+                  <Photo place={p} size="thumb" />
+                  <span className={styles.cardText}>
+                    <span className={styles.cardName}>{p.name}</span>
+                    <span className={`${styles.cardMeta} t-num`}>({yearsText(p)})</span>
+                    <span className={styles.cardNow}>{p.now}</span>
+                    {here ? <span className={styles.cardMeta}>ここから{formatDistance(distanceKm(here, p.coordinates))}</span> : null}
                   </span>
-                  <span className={styles.cardName}>{p.name}</span>
-                  <span className={`${styles.cardMeta} t-num`}>{periodShort(p)}</span>
-                  <span className={styles.cardMeta}>{locationText(p)}</span>
-                  <span className={styles.cardNow}>今: {p.now}</span>
                 </button>
-                <Link href={`/places/${p.id}`} className={styles.more}>
-                  詳しく見る
-                  <ArrowRight size={16} aria-hidden="true" />
+                <Link href={`/places/${p.id}`} className={styles.more} aria-label={`${p.name}を詳しく見る`}>
+                  <ChevronRight size={22} aria-hidden="true" />
                 </Link>
               </li>
             ))}
@@ -187,8 +179,17 @@ export function Explorer({ places, yearMin }: { places: PlaceSummary[]; yearMin:
         )}
       </div>
 
-      <div className={styles.time}>
-        <TimeMachine filters={filters} onChange={setFilters} min={yearMin} max={YEAR_MAX} count={visible.length} total={places.length} />
+      <div className={styles.entries}>
+        <button type="button" className="btn btn-secondary" onClick={() => setPanel("muni")}>
+          <MapIcon size={18} aria-hidden="true" />
+          <span>{filters.muni || "市町村から探す"}</span>
+          <ChevronRight size={16} aria-hidden="true" />
+        </button>
+        <button type="button" className="btn btn-secondary" aria-pressed={here !== null} onClick={locate} disabled={locating}>
+          <Navigation size={18} aria-hidden="true" />
+          <span>{locating ? "取得中" : here ? "現在地を解除" : "現在地の近く"}</span>
+          <ChevronRight size={16} aria-hidden="true" />
+        </button>
       </div>
 
       <Sheet open={panel === "muni"} title="市町村から探す" onClose={() => setPanel(null)}>

@@ -1,8 +1,11 @@
-import { ArrowLeft, ExternalLink, Flag, Map as MapIcon } from "lucide-react";
+import { ArrowLeft, ChevronRight, ExternalLink, Flag, Link2, Map as MapIcon } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CategoryBadge, CategoryMark } from "@/components/CategoryMark";
+import { CategoryBadge } from "@/components/CategoryMark";
+import { FavoriteButton } from "@/components/FavoriteButton";
+import { Photo } from "@/components/Photo";
+import { PlaceCard } from "@/components/PlaceCard";
 import { MiniMap } from "@/components/MiniMap";
 import { CATEGORIES } from "@/lib/categories";
 import { getPlace, loadPlaces } from "@/lib/data";
@@ -11,7 +14,7 @@ import { nearbyPlaces } from "@/lib/filter";
 import { formatDistance } from "@/lib/geo";
 import type { Place } from "@/lib/schema";
 import { SITE } from "@/lib/site";
-import { FIELD_LABELS, disputeConclusion, disputeValueText, leadText, locationText, nowText, periodText, toSummary } from "@/lib/view";
+import { FIELD_LABELS, disputeConclusion, disputeValueText, leadText, locationText, nowText, periodText, toSummary, yearsText } from "@/lib/view";
 import styles from "./page.module.css";
 
 export function generateStaticParams() {
@@ -52,22 +55,28 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           地図に戻る
         </Link>
 
-        <header className="stack-2">
-          <CategoryBadge category={place.category} />
-          <h1 className="t-page-title">{place.name}</h1>
-          <p className={styles.lead} style={{ borderColor: cat.color }}>
-            {leadText(place)}
-          </p>
-          <div className={styles.facts}>
-            <p className="t-num">{periodText(place)}</p>
-            <p>{locationText(place)}</p>
+        <header className="stack-1">
+          <h1 className={styles.name}>{place.name}</h1>
+          {place.kana ? <p>({place.kana})</p> : null}
+          <div className={styles.chips}>
+            <CategoryBadge category={place.category} />
+            <span className="badge t-num">{yearsText(place)}</span>
+            <span className="badge">現在：{nowText(place)}</span>
           </div>
         </header>
 
-        <div className="stack-2 prose">
-          <p>{place.summary}</p>
-          <p>{place.currentStatus}</p>
-        </div>
+        <Photo place={toSummary(place)} size="large" />
+
+        <section className="stack-1" aria-labelledby="summary-title">
+          <h2 id="summary-title" className="section-heading">
+            概要
+          </h2>
+          <p className={styles.lead}>{leadText(place)}</p>
+          <p className="prose">{place.summary}</p>
+          <p className="prose">{place.currentStatus}</p>
+          <p className="t-muted t-num">{periodText(place)}</p>
+          <p className="t-muted">{locationText(place)}</p>
+        </section>
 
         {place.disputes.length ? (
           <section className="notice notice-dispute" aria-labelledby="dispute-title">
@@ -98,9 +107,13 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
         ) : null}
 
         <section aria-labelledby="timeline-title">
-          <h2 id="timeline-title" className="t-section-title">
+          <h2 id="timeline-title" className="section-heading">
             年表
           </h2>
+          <div className={styles.miniWrap}>
+            <MiniMap place={toSummary(place)} nearby={[]} />
+            <span className={styles.miniLabel}>{place.municipality}</span>
+          </div>
           <ol className={styles.timeline}>
             {place.timeline.map((e, i) => {
               const n = sourceNumber(place, e.sourceIds[0]);
@@ -124,13 +137,14 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
         </section>
 
         <section aria-labelledby="sources-title">
-          <h2 id="sources-title" className="t-section-title">
+          <h2 id="sources-title" className="section-heading">
             出典
           </h2>
           <ol className={styles.sources}>
             {place.sources.map((s, i) => (
               <li key={s.id} id={`source-${s.id}`} className={styles.source}>
                 <a href={s.url} target="_blank" rel="noopener noreferrer" className={styles.sourceLink}>
+                  <Link2 size={18} aria-hidden="true" />
                   {i + 1}. {s.title}
                   <ExternalLink size={14} aria-hidden="true" />
                   <span className="visually-hidden">(別のサイトが開きます)</span>
@@ -153,36 +167,28 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           </a>
         </section>
 
-        <section className="stack-2" aria-labelledby="place-title">
-          <h2 id="place-title" className="t-section-title">
-            場所
-          </h2>
-          <div className={styles.mapBox}>
-            <MiniMap place={toSummary(place)} nearby={nearby.map((n) => toSummary(n.place))} />
-          </div>
-          {place.coordinates.precision === "approximate" ? <p className="t-muted">地図の位置はおおよそです。</p> : null}
+        <div className={styles.actions}>
+          <FavoriteButton id={place.id} />
           <Link href={`/?p=${place.id}`} className="btn btn-secondary">
-            <MapIcon size={16} aria-hidden="true" />
+            <MapIcon size={18} aria-hidden="true" />
             大きな地図で見る
           </Link>
-        </section>
+        </div>
+        {place.coordinates.precision === "approximate" ? <p className="t-muted">地図の位置はおおよそです。</p> : null}
 
-        <section aria-labelledby="near-title">
-          <h2 id="near-title" className="t-section-title">
-            近くの消えた場所
-          </h2>
+        <section className={styles.near} aria-labelledby="near-title">
+          <div className={styles.nearHead}>
+            <h2 id="near-title">近くにある同じような場所</h2>
+            <Link href={`/?p=${place.id}`}>
+              もっと見る
+              <ChevronRight size={16} aria-hidden="true" />
+            </Link>
+          </div>
           {nearby.length ? (
-            <ul className={styles.nearList}>
+            <ul className="stack-1">
               {nearby.map(({ place: n, distanceKm }) => (
                 <li key={n.id}>
-                  <Link href={`/places/${n.id}`} className={styles.near}>
-                    <CategoryMark category={n.category} size={18} />
-                    <span>
-                      <span className={styles.nearName}>{n.name}</span>
-                      <span className="t-muted">今: {nowText(n)}</span>
-                    </span>
-                    <span className="t-muted t-num">{formatDistance(distanceKm)}</span>
-                  </Link>
+                  <PlaceCard place={toSummary(n)} kana note={`ここから${formatDistance(distanceKm)}`} />
                 </li>
               ))}
             </ul>

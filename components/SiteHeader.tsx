@@ -1,60 +1,54 @@
 "use client";
 
+import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+import { Logo } from "./Logo";
+import { NAV, isActive } from "./nav";
 import styles from "./SiteHeader.module.css";
-
-const NAV = [
-  { href: "/", label: "地図" },
-  { href: "/places", label: "一覧" },
-  { href: "/about", label: "このサイトについて", short: "概要" },
-];
-
-/** ロゴ: 地図の上の「点線の輪郭」。消えたものの跡を表す線画 */
-function LogoMark() {
-  return (
-    <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5">
-      <rect x="1.5" y="1.5" width="25" height="25" rx="2" />
-      <path d="M1.5 9.5h25M1.5 18.5h25M9.5 1.5v25M18.5 1.5v25" strokeOpacity="0.35" strokeWidth="1" />
-      <circle cx="14" cy="14" r="5" strokeDasharray="2.2 2" strokeWidth="1.8" />
-    </svg>
-  );
-}
 
 export function SiteHeader() {
   const pathname = usePathname();
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
+  const [open, setOpen] = useState(false);
+  useEffect(() => setOpen(false), [pathname]);
   return (
-    <header className={`${styles.header} ${pathname === "/" ? styles.wide : ""}`}>
+    <header className={styles.header}>
       <div className={styles.inner}>
         <Link href="/" className={styles.brand}>
-          <span className={styles.mark}>
-            <LogoMark />
+          <span className={styles.logo}>
+            <Logo />
           </span>
           <span className={styles.name}>
-            <span className={styles.pre}>北海道</span>
+            北海道
+            <br />
             消えた場所アーカイブ
           </span>
         </Link>
         <nav aria-label="サイト内" className={styles.nav}>
-          <ul>
-            {NAV.map((n) => (
-              <li key={n.href}>
-                <Link href={n.href} className={styles.link} aria-current={isActive(n.href) ? "page" : undefined}>
-                  {n.short ? (
-                    <>
-                      <span className={styles.long}>{n.label}</span>
-                      <span className={styles.short}>{n.short}</span>
-                    </>
-                  ) : (
-                    n.label
-                  )}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {NAV.map((n) => (
+            <Link key={n.href} href={n.href} className={styles.link} aria-current={isActive(pathname, n.href) ? "page" : undefined}>
+              {n.label}
+            </Link>
+          ))}
         </nav>
+        <button type="button" className={styles.menuBtn} aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen((v) => !v)}>
+          {open ? <X size={30} aria-hidden="true" /> : <Menu size={30} aria-hidden="true" />}
+          <span className="visually-hidden">{open ? "メニューを閉じる" : "メニュー"}</span>
+        </button>
       </div>
+      {open ? (
+        <ul id="site-menu" className={styles.menu}>
+          {NAV.map((n) => (
+            <li key={n.href}>
+              <Link href={n.href}>{n.label}</Link>
+            </li>
+          ))}
+          <li>
+            <Link href="/about#contribute">誤りの報告・情報の追加</Link>
+          </li>
+        </ul>
+      ) : null}
     </header>
   );
 }

@@ -1,36 +1,45 @@
-/* スマホ: 検索 → 地図 → 横に流すカード → 年のつまみ。PC: 地図の右にカードの列 */
+/* スマホ: 検索 → チップ → 年のつまみ → 地図(下端にカード) → 2つの入口 → タブ。PC: 地図の右にカードの列 */
 .explorer {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(320px, 1fr) auto auto;
+  grid-template-rows: auto auto auto minmax(320px, 1fr) auto;
+  grid-template-areas: "search" "chips" "time" "map" "entries";
+  height: calc(100dvh - var(--header-h) - var(--tab-h));
+  min-height: 640px;
   line-height: 1.5;
-  grid-template-areas: "bar" "map" "cards" "time";
-  height: calc(100dvh - var(--header-h));
-  min-height: 740px;
 }
 
-.bar {
-  grid-area: bar;
-  padding: var(--s-1) var(--s-2);
-  border-bottom: 1px solid var(--c-line);
-  min-width: 0;
-}
-
-.searchRow {
+.search {
+  grid-area: search;
   display: flex;
-  gap: var(--s-1);
+  min-width: 0;
+  padding: var(--s-1) var(--s-2) 0;
+}
+
+.search :global(.input) {
+  height: 48px;
+  border-color: var(--c-line);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
 }
 
 .chips {
+  grid-area: chips;
   display: flex;
   gap: var(--s-1);
-  margin-top: var(--s-1);
-  padding: 2px 0;
+  min-width: 0;
+  padding: var(--s-1) var(--s-2);
   overflow-x: auto;
+  scrollbar-width: none;
 }
 
 .chips > * {
   flex: none;
+}
+
+.time {
+  grid-area: time;
+  min-width: 0;
 }
 
 .map {
@@ -39,83 +48,94 @@
   min-height: 320px;
 }
 
-.overMap {
+.locate {
   position: absolute;
-  left: var(--s-1);
-  bottom: var(--s-4);
+  top: 112px;
+  right: 10px;
   z-index: 6;
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--s-1);
-  max-width: calc(100% - 16px);
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--c-line);
+  border-radius: 50%;
+  background: var(--c-surface);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.locate[aria-pressed="true"] {
+  color: var(--c-orange);
 }
 
 .notice {
-  padding: 4px var(--s-1);
-  border: 1px solid var(--c-line-strong);
+  position: absolute;
+  top: var(--s-1);
+  left: var(--s-1);
+  right: 64px;
+  z-index: 6;
+  padding: var(--s-1) 12px;
   border-radius: var(--radius);
   background: var(--c-surface);
+  box-shadow: var(--shadow);
   font-size: var(--fs-sm);
 }
 
+/* カードは地図の下端に重ねる */
 .cards {
-  grid-area: cards;
+  grid-area: map;
+  align-self: end;
+  position: relative;
+  z-index: 5;
   min-width: 0;
-  border-top: 1px solid var(--c-line);
-  background: var(--c-surface-sub);
+  margin-bottom: 24px;
 }
 
 .cards ul {
   display: flex;
   gap: var(--s-1);
-  padding: var(--s-1) var(--s-2);
+  padding: 4px var(--s-1);
   overflow-x: auto;
   scroll-snap-type: x proximity;
+  scrollbar-width: none;
 }
 
 .card {
   display: flex;
-  flex-direction: column;
-  flex: 0 0 272px;
-  border: 2px solid var(--c-line);
+  flex: 0 0 88%;
+  max-width: 360px;
+  border: 2px solid transparent;
   border-radius: var(--radius);
   background: var(--c-surface);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.16);
   scroll-snap-align: center;
 }
 
 .card[data-selected="true"] {
-  border-color: var(--c-base);
-  background: var(--c-base-tint);
+  border-color: var(--c-orange);
 }
 
 .cardMain {
   display: flex;
-  flex-direction: column;
   flex: 1;
-  padding: var(--s-1) 12px 0;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: var(--s-1);
   border: 0;
   background: transparent;
   text-align: left;
   cursor: pointer;
-  line-height: 1.5;
 }
 
-.cardCat {
+.cardText {
   display: flex;
-  align-items: center;
-  gap: 4px;
-  font-size: var(--fs-sm);
-  font-weight: 700;
-}
-
-.dist {
-  margin-left: auto;
-  color: var(--c-text);
+  flex-direction: column;
+  min-width: 0;
 }
 
 .cardName {
-  font-size: var(--fs-md);
   font-weight: 700;
   word-break: auto-phrase;
 }
@@ -128,23 +148,43 @@
 .cardNow {
   font-size: var(--fs-sm);
   text-wrap: pretty;
-  word-break: auto-phrase;
 }
 
 .more {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 4px;
-  min-height: var(--control-h);
-  padding: 0 12px;
-  font-size: var(--fs-sm);
-  font-weight: 700;
+  justify-content: center;
+  width: 44px;
+  flex: none;
+  color: var(--c-text);
 }
 
-.time {
-  grid-area: time;
+.none {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-1);
+  margin: 0 var(--s-2);
+  padding: var(--s-2);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  box-shadow: var(--shadow);
+}
+
+.entries {
+  grid-area: entries;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-2);
+  padding: 12px var(--s-2);
+  background: var(--c-surface-sub);
+}
+
+.entries :global(.btn) {
   min-width: 0;
+  min-height: 48px;
+  padding: 0 var(--s-1);
+  justify-content: space-between;
 }
 
 .muniList {
@@ -159,48 +199,48 @@
 }
 
 .muni[aria-pressed="true"] {
-  background: var(--c-base);
+  background: var(--c-orange);
   color: #ffffff;
 }
 
 @media (min-width: 900px) {
   .explorer {
-    grid-template-columns: minmax(0, 1fr) 340px;
-    grid-template-rows: auto minmax(320px, 1fr) auto;
-    grid-template-areas: "bar bar" "map cards" "time time";
+    grid-template-columns: minmax(0, 1fr) 380px;
+    grid-template-rows: auto auto minmax(320px, 1fr) auto;
+    grid-template-areas: "search time" "chips time" "map cards" "map entries";
+    height: calc(100dvh - var(--header-h));
     min-height: 620px;
   }
-
-  .bar {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: var(--s-1) var(--s-3);
-    padding: var(--s-1) var(--s-3);
+  .search {
+    max-width: 560px;
+    padding: 12px var(--s-3) 0;
   }
-
-  .searchRow {
-    flex: 0 1 440px;
-    min-width: 320px;
-  }
-
   .chips {
-    flex-wrap: wrap;
-    margin-top: 0;
+    padding: var(--s-1) var(--s-3) 12px;
   }
-
+  .time {
+    align-self: center;
+    padding-top: var(--s-1);
+  }
   .cards {
+    grid-area: cards;
+    align-self: stretch;
+    min-height: 0;
+    margin: 0;
     overflow-y: auto;
-    border-top: 0;
     border-left: 1px solid var(--c-line);
+    background: var(--c-surface-sub);
   }
-
   .cards ul {
     flex-direction: column;
     overflow: visible;
+    padding: var(--s-2);
   }
-
   .card {
     flex: none;
+    max-width: none;
+  }
+  .entries {
+    border-left: 1px solid var(--c-line);
   }
 }

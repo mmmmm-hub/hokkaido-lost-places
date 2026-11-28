@@ -20,6 +20,7 @@ export interface PlaceSummary {
   closed: string | null;
   summary: string;
   now: string;
+  photo?: Place["photo"];
   tags: string[];
   hasDispute: boolean;
 }
@@ -38,6 +39,7 @@ export function toSummary(p: Place): PlaceSummary {
     closed: p.closed,
     summary: p.summary,
     now: nowText(p),
+    ...(p.photo ? { photo: p.photo } : {}),
     tags: p.tags,
     hasDispute: p.disputes.length > 0,
   };
@@ -104,4 +106,10 @@ export function disputeConclusion(p: Pick<Place, "category" | "disputes">): stri
       return `${label}は${first}として表示(${others.join("、")}とする出典もある)`;
     })
     .join("。");
+}
+
+/** カードやチップの短い期間「1929年〜1987年」 */
+export function yearsText(p: Pick<Place, "opened" | "closed">): string {
+  const y = (v: string | null) => (v ? `${v.slice(0, 4)}年` : "不明");
+  return `${y(p.opened)}〜${y(p.closed)}`;
 }

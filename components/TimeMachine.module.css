@@ -1,53 +1,136 @@
 .root {
-  padding: var(--s-1) var(--s-2) var(--s-2);
-  border-top: 2px solid var(--c-base);
+  padding: 0 var(--s-2);
   background: var(--c-surface);
 }
 
-.label {
+.row {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: 4px;
-  min-height: 40px;
-  font-size: var(--fs-md);
-  line-height: var(--lh-tight);
+  align-items: flex-end;
+  gap: 12px;
 }
 
-.year {
-  font-size: var(--fs-2xl);
-  color: var(--c-base-strong);
-}
-
-.hint {
-  display: none;
-  margin-left: var(--s-1);
+.end {
   font-size: var(--fs-sm);
-  color: var(--c-text-muted);
+  line-height: 44px;
 }
 
-.controls {
-  display: flex;
-  align-items: center;
-  gap: var(--s-1);
+.track {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding-top: 24px;
 }
 
-.controls .play {
-  width: var(--control-h);
-  padding: 0;
+/* つまみ(24px)の中心に合わせる */
+.bubble {
+  position: absolute;
+  top: 0;
+  left: calc(12px + (100% - 24px) * var(--ratio));
+  transform: translateX(-50%);
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--c-orange);
+  color: #fff;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+/* 左端の丸(始まりの年) */
+.track::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 32px;
+  width: 24px;
+  height: 24px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--c-orange);
+  box-shadow: 0 1px 5px rgb(0 0 0 / 0.3);
+  pointer-events: none;
 }
 
 .range {
-  flex: 1;
-  min-width: 0;
-  height: var(--control-h);
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 40px;
   margin: 0;
-  accent-color: var(--c-base);
+  background: transparent;
   cursor: pointer;
 }
 
-@media (min-width: 600px) {
-  .hint {
-    display: inline;
-  }
+.range::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(to right, var(--c-orange) calc(var(--ratio) * 100%), #dddddd 0);
+}
+
+.range::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  margin-top: -7px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--c-orange);
+  box-shadow: 0 1px 5px rgb(0 0 0 / 0.3);
+}
+
+.range::-moz-range-track {
+  height: 10px;
+  border-radius: 5px;
+  background: #dddddd;
+}
+
+.range::-moz-range-progress {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--c-orange);
+}
+
+.range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--c-orange);
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  margin: 0 -8px;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.foot strong {
+  color: var(--c-base);
+  font-size: var(--fs-lg);
+}
+
+.small {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--c-base);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.small:disabled {
+  visibility: hidden;
 }

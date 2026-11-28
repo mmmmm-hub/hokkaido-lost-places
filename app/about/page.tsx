@@ -18,7 +18,7 @@ export default function AboutPage() {
           <h2 id="what" className="t-section-title">
             記録している場所
           </h2>
-          <p>北海道で閉鎖・廃止・消滅した場所を、次の5つに分けて記録しています。地図では、色と図形の形でカテゴリを見分けます。</p>
+          <p>北海道で閉鎖・廃止・消滅した場所を、次の5つに分けて記録しています。カテゴリはアイコンで見分けます。</p>
           <ul className={styles.cats}>
             {CATEGORY_ORDER.map((c) => (
               <li key={c}>

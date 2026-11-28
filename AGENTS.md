@@ -106,15 +106,16 @@ npm run build      # 17件の詳細ページを含めて静的に生成される
 - `lib/files.ts` `lib/data.ts` `lib/queue.ts` は Node の fs を使う。ブラウザ側のコード(`"use client"` のファイル)から import しない
 - 新しい関数には Vitest のテストを書く。テストの名前は日本語で、何を保証するかを書く
 - コメントと画面の文言は日本語。画面の文言は短く、です・ます調
-- 画面の色は `app/globals.css` の変数(`--c-*`)だけを使う。操作は紺、出典の食い違いは朱、カテゴリは `lib/categories.ts` の色
-- 余白は `--s-*`(8px の倍数)だけを使う。角丸は 4px まで、影は使わない
-- アイコンは lucide-react。絵文字は使わない。カテゴリは色・図形(`components/CategoryMark.tsx`)・文字の3つで示し、色だけに頼らない
+- 画面の色は `app/globals.css` の変数(`--c-*`)だけを使う。白とオレンジ1色。塗りは `--c-orange`、白地の文字は `--c-base`
+- 余白は `--s-*`(8px の倍数)を使う。角丸はカード12px・チップは丸型、影は `--shadow` だけ
+- アイコンは lucide-react。絵文字は使わない。カテゴリはアイコン(`components/CategoryMark.tsx`)と文字で示す
 - ボタン・バッジ・カード・入力欄は `globals.css` の共通クラス(`.btn` `.badge` `.card` `.input` `.select` `.chip`)を使う。CSS Modules から共通クラスを指すときは `:global(.btn)` と書く
 - JSON は2スペース・末尾改行(`lib/files.ts` の `writeJson`)
 - MapLibre を更新したら、地図が実際に描かれるか(背景の地図とピン)をブラウザで確かめる。6 では worker を `public/vendor/` から読む(`scripts/copy-map-worker.mjs` と `components/MapView.tsx` の `setWorkerUrl`)
 
 ## やってはいけないこと
 
+- **掲載の許可やライセンスを確かめていない写真を入れない。**
 - **出典のない記録を `data/places/` に入れない。** 年表の出来事にも必ず出典 id を付ける
 - **LLM が作った候補を、人の確認なしに `data/places/` に移さない。** エージェントが承認するときも、出典の原文で各項目を確かめてから行い、PR に確かめた内容を書く
 - **出典の文章をそのまま写さない。** summary と currentStatus は自分の言葉で要約する(著作権のため)

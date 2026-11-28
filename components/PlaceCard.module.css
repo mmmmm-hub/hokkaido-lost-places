@@ -1,0 +1,40 @@
+.card {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) 20px;
+  align-items: center;
+  gap: 12px;
+  padding: var(--s-1);
+  border: 1px solid var(--c-line);
+  border-radius: 12px;
+  background: var(--c-surface);
+  box-shadow: var(--shadow);
+  color: var(--c-text);
+  text-decoration: none;
+  line-height: 1.5;
+}
+
+.card:hover {
+  color: var(--c-text);
+  border-color: var(--c-orange);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.name {
+  font-weight: 700;
+  word-break: auto-phrase;
+}
+
+.sub {
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}
+
+.now {
+  font-size: var(--fs-sm);
+  text-wrap: pretty;
+}

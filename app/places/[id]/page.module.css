@@ -1,7 +1,7 @@
 .article {
   display: flex;
   flex-direction: column;
-  gap: var(--s-4);
+  gap: var(--s-3);
   max-width: 42em;
   margin: 0 auto;
 }
@@ -12,20 +12,24 @@
   gap: 4px;
   align-self: flex-start;
   min-height: var(--control-h);
-  margin-bottom: calc(var(--s-3) * -1);
+  margin: calc(var(--s-2) * -1) 0 calc(var(--s-3) * -1);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.name {
+  font-size: 28px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
 }
 
 .lead {
-  padding-left: var(--s-2);
-  border-left: 6px solid;
-  font-size: var(--fs-lg);
   font-weight: 700;
   word-break: auto-phrase;
-}
-
-.facts {
-  font-size: var(--fs-sm);
-  color: var(--c-text-muted);
 }
 
 .noticeTitle {
@@ -46,54 +50,100 @@
   font-weight: 700;
 }
 
+/* 年表の右上に置く小さな地図 */
+.miniWrap {
+  position: relative;
+  float: right;
+  width: 120px;
+  height: 112px;
+  margin: var(--s-2) 0 var(--s-1) var(--s-1);
+  overflow: hidden;
+  border: 1px solid var(--c-line);
+  border-radius: 8px;
+}
+
+.miniWrap > div {
+  min-height: 0;
+}
+
+.miniWrap :global(.maplibregl-ctrl-top-right) {
+  display: none;
+}
+
+.miniWrap :global(.maplibregl-ctrl-attrib) {
+  font-size: 9px;
+}
+
+.miniLabel {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  z-index: 3;
+  padding: 0 4px;
+  background: rgb(255 255 255 / 0.9);
+  font-size: 12px;
+}
+
 .timeline {
-  margin: var(--s-2) 0 0 6px;
-  border-left: 2px solid var(--c-line);
+  margin-top: var(--s-2);
 }
 
 .event {
   position: relative;
-  padding: 0 0 var(--s-2) var(--s-3);
+  padding: 0 0 var(--s-1) var(--s-3);
 }
 
 .event::before {
   content: "";
   position: absolute;
-  left: -8px;
-  top: 14px;
-  width: 14px;
-  height: 14px;
-  border: 2px solid var(--c-base);
+  z-index: 1;
+  left: 0;
+  top: 7px;
+  width: 15px;
+  height: 15px;
+  border: 3px solid var(--c-orange);
   border-radius: 50%;
   background: var(--c-surface);
 }
 
+.event:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 20px;
+  bottom: -9px;
+  width: 3px;
+  background: var(--c-orange);
+}
+
 .event[data-milestone="true"]::before {
-  background: var(--c-base);
+  background: var(--c-orange);
 }
 
 .date {
   display: flex;
   align-items: center;
-  gap: var(--s-2);
+  gap: var(--s-1);
   font-weight: 700;
+  line-height: 1.5;
 }
 
 .ref {
   display: inline-flex;
   align-items: center;
-  min-height: var(--control-h);
+  min-height: 32px;
   font-size: var(--fs-sm);
   font-weight: 400;
 }
 
 .sources {
-  margin: var(--s-1) 0 var(--s-2);
+  margin: var(--s-1) 0;
 }
 
 .source {
-  padding-bottom: var(--s-2);
+  padding-bottom: var(--s-1);
   scroll-margin-top: 80px;
+  line-height: 1.5;
 }
 
 .source:target {
@@ -103,36 +153,43 @@
 .sourceLink {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: var(--s-1);
   min-height: var(--control-h);
+  color: #1a62c4;
 }
 
-.mapBox {
-  height: 320px;
-  border: 1px solid var(--c-line);
+.sourceLink svg {
+  flex: none;
 }
 
-.nearList {
-  margin-top: var(--s-1);
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
 }
 
 .near {
-  display: grid;
-  grid-template-columns: 18px 1fr auto;
+  padding-top: var(--s-2);
+  border-top: 1px solid var(--c-line);
+}
+
+.nearHead {
+  display: flex;
   align-items: center;
-  gap: var(--s-2);
-  padding: var(--s-2) 0;
-  border-bottom: 1px solid var(--c-line);
-  color: var(--c-text);
-  text-decoration: none;
+  justify-content: space-between;
+  gap: var(--s-1);
+  margin-bottom: var(--s-1);
 }
 
-.nearName {
-  display: block;
+.nearHead h2 {
+  font-size: var(--fs-md);
+}
+
+.nearHead a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-h);
+  font-size: var(--fs-sm);
   font-weight: 700;
-  color: var(--c-base);
-}
-
-.nearName + span {
-  display: block;
+  text-decoration: none;
 }
