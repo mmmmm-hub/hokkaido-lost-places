@@ -54,6 +54,15 @@ const SOURCES: Array<{ category: string; as: CategoryId; depth: number; noun?: s
   { category: "北海道の郵便局 (廃止)", as: "facility", depth: 1, noun: "郵便局" },
   { category: "日本の廃墟", as: "facility", depth: 1 },
   { category: "日本の廃橋", as: "facility", depth: 1, noun: "橋" },
+  { category: "北海道の遊園地 (閉園)", as: "facility", depth: 1, noun: "遊園地" },
+  { category: "北海道の医療機関 (廃止)", as: "facility", depth: 1, noun: "病院" },
+  { category: "かつて存在した北海道のスキー場", as: "facility", depth: 1, noun: "スキー場" },
+  { category: "かつて存在した北海道のショッピングセンター", as: "facility", depth: 1, noun: "ショッピングセンター" },
+  { category: "かつて存在した北海道のスーパーマーケット", as: "facility", depth: 1, noun: "スーパー" },
+  { category: "かつて存在した日本の映画館", as: "facility", depth: 2, noun: "映画館" },
+  { category: "かつて存在した日本のホテル", as: "facility", depth: 2, noun: "ホテル" },
+  { category: "北海道の学校 (廃止)", as: "school", depth: 2 },
+  { category: "北海道の廃止された町・字", as: "settlement", depth: 1, noun: "集落" },
 ];
 const OPEN_KEYS: Record<CategoryId, string[]> = {
   railway: ["開業"],
@@ -192,11 +201,11 @@ async function main() {
   const usedIds = new Set(existing.map((p) => p.id));
   const knownUrls = new Set(existing.flatMap((p) => p.sources.map((s) => decodeURIComponent(s.url))));
 
-  const queue: Array<{ title: string; as: CategoryId; noun?: string; wd?: WdFacts }> = [];
+  const queue: Array<{ title: string; as: CategoryId; noun?: string; wd?: WdFacts; mixed?: boolean }> = [];
   const seen = new Set<string>();
   for (const s of SOURCES) {
     for (const t of await members(s.category, s.depth)) {
-      if (!seen.has(t)) queue.push({ title: t, as: s.as, noun: s.noun });
+      if (!seen.has(t)) queue.push({ title: t, as: s.as, noun: s.noun, mixed: !/廃|閉|かつて|旧制/.test(s.category) });
       seen.add(t);
     }
   }
@@ -273,7 +282,9 @@ async function main() {
       const fromLead = leadClose
         ? [leadClose[1], leadClose[2]?.padStart(2, "0"), leadClose[2] && leadClose[3]?.padStart(2, "0")].filter(Boolean).join("-")
         : null;
-      const boxClosed = dateField(box, CLOSE_KEYS[as]) ?? fromLead;
+      // 今も開いているものがまざるカテゴリ(「北海道の博物館」など)では、冒頭の文の年を閉鎖と読まない。
+      // 開館の年を閉館と読み違えることが多かった
+      const boxClosed = dateField(box, CLOSE_KEYS[as]) ?? (item?.mixed ? null : fromLead);
       // 情報欄にないときだけウィキデータの値を使い、出典にウィキデータを足す
       const fromWd = !boxClosed && Boolean(wd?.end);
       const opened = fromWd ? (wd?.start ?? null) : dateField(box, OPEN_KEYS[as]);

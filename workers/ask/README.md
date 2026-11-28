@@ -1,6 +1,6 @@
 # 言葉でさがす の AI 中継
 
-APIキーがなくても、サイトの「言葉でさがす」は言葉の一致で動きます。Gemini を使うときだけ、この Worker を置きます。
+APIキーがなくても、地図の検索窓の「「◯◯」でさがす」は言葉の一致で動きます。Gemini を使うときだけ、この Worker を置きます。
 
 1. `cd workers/ask`
 2. `npx wrangler deploy`

@@ -1,0 +1,47 @@
+{
+  "id": "facility-q11259842",
+  "name": "いなせランド総合遊園地",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "弟子屈町",
+  "coordinates": {
+    "lat": 43.60194,
+    "lng": 144.35389,
+    "precision": "approximate"
+  },
+  "opened": "1970-11",
+  "closed": "2001-07-31",
+  "summary": "弟子屈町にあった遊園地。1970年に開設し、2001年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1970-11",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-07-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "いなせランド総合遊園地 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/いなせランド総合遊園地",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

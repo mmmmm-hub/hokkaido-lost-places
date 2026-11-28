@@ -1,0 +1,53 @@
+{
+  "id": "facility-q11402548",
+  "name": "北海道中央労災病院",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.215,
+    "lng": 141.78694,
+    "precision": "approximate"
+  },
+  "opened": "1955",
+  "closed": "2026-03-31",
+  "summary": "岩見沢市にあった病院。1955年に開設し、2026年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1955",
+      "label": "開設",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hokkaido_Chuo_Rousai_Hospital.jpg/960px-Hokkaido_Chuo_Rousai_Hospital.jpg",
+    "alt": "北海道中央労災病院の写真",
+    "credit": "Ozizo / CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Chuo_Rousai_Hospital.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北海道中央労災病院 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北海道中央労災病院",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

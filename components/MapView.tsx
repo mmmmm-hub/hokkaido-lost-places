@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { HOKKAIDO_VIEW, MAP_TILES } from "@/lib/site";
 import type { PlaceSummary } from "@/lib/view";
+import { lineKey } from "@/lib/rails";
 import styles from "./MapView.module.css";
 
 /** オレンジのしずく型のピン(地図に画像として登録する。2倍の大きさで描いて高精細にする) */
@@ -45,6 +46,8 @@ export function MapView({
   userLocation,
   focusKey,
   onViewChange,
+  line,
+  onMunicipality,
 }: {
   places: PlaceSummary[];
   selectedId: string | null;
@@ -58,6 +61,10 @@ export function MapView({
   focusKey?: string;
   /** 地図を動かし終えたときに、映っている範囲 [西, 南, 東, 北] を知らせる */
   onViewChange?: (bounds: [number, number, number, number]) => void;
+  /** 廃線跡を引き、この路線を太く目立たせる。undefined なら廃線跡を引かない */
+  line?: string;
+  /** 場所が市町村までしか分からない記録を、市町村の輪で示す。押すとその市町村を選ぶ */
+  onMunicipality?: (name: string) => void;
 }) {
   const userRef = useRef<Marker | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -66,6 +73,8 @@ export function MapView({
   const [styleReady, setStyleReady] = useState(false);
   const onViewRef = useRef(onViewChange);
   onViewRef.current = onViewChange;
+  const onMuniRef = useRef(onMunicipality);
+  onMuniRef.current = onMunicipality;
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const [status, setStatus] = useState<Status>("loading");
@@ -130,6 +139,56 @@ export function MapView({
           const [pin, pinSel] = await Promise.all([loadImage(pinSvg(false)), loadImage(pinSvg(true))]);
           map.addImage("pin", pin, { pixelRatio: 2 });
           map.addImage("pin-selected", pinSel, { pixelRatio: 2 });
+          if (line !== undefined) {
+            // 廃線跡(OpenStreetMap の railway=abandoned など)。ピンの下に細く引く
+            map.addSource("rails", {
+              type: "geojson",
+              data: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/data/rails.geojson`,
+              attribution: '廃線跡 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>',
+            });
+            map.addLayer({
+              id: "rails",
+              type: "line",
+              source: "rails",
+              layout: { "line-cap": "round", "line-join": "round" },
+              paint: {
+                "line-color": "#8a6d55",
+                "line-width": ["interpolate", ["linear"], ["zoom"], 6, 1, 12, 2.5],
+                "line-dasharray": [2, 1.5],
+                "line-opacity": 0.75,
+              },
+            });
+            map.addLayer({
+              id: "rails-selected",
+              type: "line",
+              source: "rails",
+              filter: ["==", ["get", "line"], "__none__"],
+              layout: { "line-cap": "round", "line-join": "round" },
+              paint: { "line-color": "#ee6c0a", "line-width": ["interpolate", ["linear"], ["zoom"], 6, 3, 12, 5] },
+            });
+          }
+          // 場所が市町村までしか分からない記録(ピンは立てず、市町村の代表点に輪を出す)
+          map.addSource("munis", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+          map.addLayer({
+            id: "munis",
+            type: "circle",
+            source: "munis",
+            minzoom: 7,
+            paint: {
+              "circle-color": "#ffffff",
+              "circle-opacity": 0.85,
+              "circle-radius": ["interpolate", ["linear"], ["get", "count"], 1, 7, 30, 13, 100, 18],
+              "circle-stroke-width": 2,
+              "circle-stroke-color": "#ee6c0a",
+              "circle-stroke-opacity": 0.7,
+            },
+          });
+          map.on("click", "munis", (e) => {
+            const name = e.features?.[0]?.properties?.name;
+            if (typeof name === "string") onMuniRef.current?.(name);
+          });
+          map.on("mouseenter", "munis", () => (map.getCanvas().style.cursor = "pointer"));
+          map.on("mouseleave", "munis", () => (map.getCanvas().style.cursor = ""));
           map.addSource("places", {
             type: "geojson",
             data: { type: "FeatureCollection", features: [] },
@@ -217,7 +276,7 @@ export function MapView({
         });
         map.on("click", (e) => {
           // ピンとまとめた丸以外を押したら選択を外す
-          const hit = map.getLayer("pins") ? map.queryRenderedFeatures(e.point, { layers: ["pins", "clusters"] }) : [];
+          const hit = map.getLayer("pins") ? map.queryRenderedFeatures(e.point, { layers: ["pins", "clusters", "munis"] }) : [];
           if (!hit.length) onSelectRef.current?.(null);
         });
         // 20秒たっても地図の枠すらできなければ、エラーとして一覧へ案内する
@@ -258,6 +317,30 @@ export function MapView({
     });
   }, [places, styleReady]);
 
+  // 市町村までしか分からない記録の輪
+  useEffect(() => {
+    const src = mapRef.current?.getSource("munis") as import("maplibre-gl").GeoJSONSource | undefined;
+    if (!src) return;
+    const byMuni = new Map<string, { lat: number; lng: number; count: number }>();
+    if (onMunicipality) {
+      for (const p of places) {
+        if (p.coordinates.precision !== "municipality") continue;
+        const m = byMuni.get(p.municipality);
+        if (m) m.count++;
+        else byMuni.set(p.municipality, { lat: p.coordinates.lat, lng: p.coordinates.lng, count: 1 });
+      }
+    }
+    src.setData({
+      type: "FeatureCollection",
+      features: [...byMuni].map(([name, m]) => ({
+        type: "Feature",
+        properties: { name, count: m.count },
+        geometry: { type: "Point", coordinates: [m.lng, m.lat] },
+      })),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [places, styleReady]);
+
   // 選んだ場所を目立たせ、その場所へ移動する
   useEffect(() => {
     const map = mapRef.current;
@@ -272,6 +355,13 @@ export function MapView({
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedId, styleReady]);
+
+  // 選んだ路線の廃線跡を目立たせる
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !styleReady || !map.getLayer("rails-selected")) return;
+    map.setFilter("rails-selected", ["==", ["get", "line"], line ? lineKey(line) : "__none__"]);
+  }, [line, styleReady]);
 
   // 現在地の印
   useEffect(() => {
@@ -332,6 +422,26 @@ export function MapView({
             </Link>
           </div>
         </div>
+      ) : null}
+      {status !== "error" && (onMunicipality || line !== undefined) ? (
+        <ul className={styles.legend} aria-label="地図の印">
+          {line !== undefined ? (
+            <li>
+              <svg width="18" height="8" aria-hidden="true">
+                <line x1="1" y1="4" x2="17" y2="4" stroke="#8a6d55" strokeWidth="2" strokeDasharray="4 3" />
+              </svg>
+              廃線跡
+            </li>
+          ) : null}
+          {onMunicipality ? (
+            <li>
+              <svg width="12" height="12" aria-hidden="true">
+                <circle cx="6" cy="6" r="4.5" fill="#fff" stroke="#ee6c0a" strokeWidth="1.5" />
+              </svg>
+              場所が町までの記録
+            </li>
+          ) : null}
+        </ul>
       ) : null}
     </div>
   );

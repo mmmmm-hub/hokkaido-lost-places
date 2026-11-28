@@ -1,0 +1,20 @@
+name = "hokkaido-lost-places-comments"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# コメントを受け付けるサイト(カンマ区切り)
+ALLOWED_ORIGINS = "https://mmmmm-hub.github.io"
+# "pre" にすると、管理者が見るまで出さない
+MODERATION = "post"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hlp-comments"
+database_id = "ここに wrangler d1 create の結果の id を入れる"
+
+# 1つの接続元につき1分3回まで
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1002"
+simple = { limit = 3, period = 60 }

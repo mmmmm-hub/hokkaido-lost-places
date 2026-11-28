@@ -22,6 +22,10 @@
 
 地図の画像は、国土地理院の[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)(淡色地図)を使っています。画面に「地理院タイル」と表示しています。地理院タイルの利用は、国土地理院の利用規約に従います。
 
+## 廃線跡の線
+
+地図に引いている廃線跡の線(`public/data/rails.geojson`)は [OpenStreetMap](https://www.openstreetmap.org/copyright) のデータから作りました。© OpenStreetMap contributors。このファイルは MIT ではなく、[ODbL](https://opendatacommons.org/licenses/odbl/) に従います。地図の右下にも表示しています。
+
 ## 自動で取り込んだ記録
 
 `review` が `auto` の記録は、ウィキペディアの記事の情報欄とウィキデータから自動で作ったもので、人による確認の前です。詳細ページにその旨を表示しています。

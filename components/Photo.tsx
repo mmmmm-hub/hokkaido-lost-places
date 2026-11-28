@@ -1,8 +1,8 @@
 import type { PlaceSummary } from "@/lib/view";
-import { CategoryMark } from "./CategoryMark";
+import { Illustration } from "./Illustration";
 import styles from "./Photo.module.css";
 
-/** 場所の写真。写真がない記録は、カテゴリのアイコンと「写真なし」を出す(別の写真で代用しない) */
+/** 場所の写真。写真がない記録は、カテゴリの線画を出す(別の場所の写真で代用しない) */
 export function Photo({ place, size }: { place: Pick<PlaceSummary, "photo" | "category">; size: "thumb" | "large" }) {
   const cls = `${styles.photo} ${size === "large" ? styles.large : styles.thumb}`;
   if (place.photo) {
@@ -22,8 +22,7 @@ export function Photo({ place, size }: { place: Pick<PlaceSummary, "photo" | "ca
   }
   return (
     <span className={`${cls} ${styles.none}`}>
-      <CategoryMark category={place.category} size={size === "large" ? 48 : 28} />
-      <span>写真なし</span>
+      <Illustration category={place.category} className={styles.drawing} />
     </span>
   );
 }

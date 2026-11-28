@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CategoryBadge } from "@/components/CategoryMark";
+import { Comments } from "@/components/Comments";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { Photo } from "@/components/Photo";
 import { PlaceCard } from "@/components/PlaceCard";
 import { MiniMap } from "@/components/MiniMap";
 import { CATEGORIES } from "@/lib/categories";
-import { getPlace, loadPlaces } from "@/lib/data";
+import { getMergeIndex, getPlace, loadPlaces } from "@/lib/data";
 import { formatJa } from "@/lib/dates";
 import { nearbyPlaces } from "@/lib/filter";
 import { formatDistance } from "@/lib/geo";
@@ -44,6 +45,9 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
   if (!place) notFound();
 
   const nearby = nearbyPlaces(place, loadPlaces(), 4, 60);
+  const merges = getMergeIndex();
+  const mergedTo = merges.to.get(place.id);
+  const mergedFromList = merges.from.get(place.id) ?? [];
   const cat = CATEGORIES[place.category];
   const report = reportUrl(place);
 
@@ -65,7 +69,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
             <CategoryBadge category={place.category} />
             <span className="badge t-num">{yearsText(place)}</span>
             {place.category === "railway" && place.tags[0] ? (
-              <Link href={`/lines#line-${place.tags[0]}`} className="badge">
+              <Link href={`/?line=${encodeURIComponent(place.tags[0])}`} className="badge">
                 {place.tags[0]}
               </Link>
             ) : null}
@@ -187,6 +191,30 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
 
         {place.coordinates.precision === "approximate" ? <p className="t-muted">地図の位置はおおよそです。</p> : null}
 
+        {mergedTo || mergedFromList.length ? (
+          <section className="stack-1" aria-labelledby="merge-title">
+            <h2 id="merge-title" className="section-heading">
+              統合のながれ
+            </h2>
+            {mergedFromList.length ? (
+              <p>
+                この学校に統合された学校:{" "}
+                {mergedFromList.map((m, i) => (
+                  <span key={m.id}>
+                    {i ? "、" : ""}
+                    <Link href={`/places/${m.id}`}>{m.name}</Link>
+                  </span>
+                ))}
+              </p>
+            ) : null}
+            {mergedTo ? (
+              <p>
+                統合先: {mergedTo.target ? <Link href={`/places/${mergedTo.target.id}`}>{mergedTo.target.name}</Link> : mergedTo.name}
+              </p>
+            ) : null}
+          </section>
+        ) : null}
+
         <section className={styles.near} aria-labelledby="near-title">
           <div className={styles.nearHead}>
             <h2 id="near-title">近くの場所</h2>
@@ -211,6 +239,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
             <p className="t-muted">60km 以内に、ほかの記録はまだありません。</p>
           )}
         </section>
+        <Comments thread={place.id} title="思い出・今のようす" />
       </article>
     </div>
   );

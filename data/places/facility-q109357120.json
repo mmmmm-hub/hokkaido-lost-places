@@ -1,0 +1,46 @@
+{
+  "id": "facility-q109357120",
+  "name": "オタモイ遊園地",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.22967,
+    "lng": 140.95792,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1952",
+  "summary": "小樽市にあった遊園地。1952年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1952",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E3%82%AA%E3%82%BF%E3%83%A2%E3%82%A4%EF%BC%88Otamoi_coast%EF%BC%89_-_panoramio.jpg/960px-%E3%82%AA%E3%82%BF%E3%83%A2%E3%82%A4%EF%BC%88Otamoi_coast%EF%BC%89_-_panoramio.jpg",
+    "alt": "オタモイ遊園地の写真",
+    "credit": "pakku / CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%BF%E3%83%A2%E3%82%A4%EF%BC%88Otamoi_coast%EF%BC%89_-_panoramio.jpg"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "オタモイ遊園地 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/オタモイ遊園地",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

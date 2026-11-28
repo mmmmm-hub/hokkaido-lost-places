@@ -39,8 +39,8 @@
   align-items: center;
   justify-content: center;
   gap: 4px;
-  background: #f3f1ee;
-  color: #77716b;
+  background: #faf7f3;
+  color: #b9a998;
   font-size: 12px;
   line-height: 1.3;
 }
@@ -49,4 +49,10 @@
 .large.none {
   aspect-ratio: auto;
   height: 128px;
+}
+
+.drawing {
+  width: 80%;
+  max-width: 220px;
+  height: auto;
 }

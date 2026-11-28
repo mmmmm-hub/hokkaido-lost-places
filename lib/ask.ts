@@ -35,6 +35,7 @@ export function readIntent(q: string, places: PlaceSummary[]): Intent {
   const year = /(19|20)\d\d/.exec(text);
   const showa = /昭和(\d{2})年代/.exec(text);
   const decade = year ? decadeOf(Number(year[0])) : showa ? decadeOf(1925 + Number(showa[1])) : null;
+  // 地名・路線名など、種類や年代以外の言葉が残っていれば、それも検索語にする
   const keyword = places.flatMap((p) => p.tags).find((t) => text.includes(t)) ?? null;
   return { categories, region, municipality, decade, keyword };
 }
@@ -84,4 +85,24 @@ export function sanitizeIntent(raw: unknown): Intent | null {
     decade: typeof r.decade === "number" && r.decade >= 1860 && r.decade <= 2100 ? decadeOf(r.decade) : null,
     keyword: str(r.keyword),
   };
+}
+
+/** AI の中継(NEXT_PUBLIC_ASK_API)があれば使い、なければ言葉の一致で読む */
+export async function askIntent(question: string, places: PlaceSummary[]): Promise<Intent> {
+  const api = process.env.NEXT_PUBLIC_ASK_API ?? "";
+  if (api) {
+    try {
+      const res = await fetch(api, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ q: question.slice(0, 100) }),
+        signal: AbortSignal.timeout(10_000),
+      });
+      const intent = res.ok ? sanitizeIntent(await res.json()) : null;
+      if (intent && !isEmptyIntent(intent)) return intent;
+    } catch {
+      // AI が使えないときは言葉の一致で読む
+    }
+  }
+  return readIntent(question, places);
 }

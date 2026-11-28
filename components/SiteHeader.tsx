@@ -44,12 +44,11 @@ export function SiteHeader() {
               <Link href={n.href}>{n.label}</Link>
             </li>
           ))}
-          <li>
-            <Link href="/lines">路線から見る</Link>
-          </li>
-          <li>
-            <Link href="/ask">言葉でさがす</Link>
-          </li>
+          {process.env.NEXT_PUBLIC_COMMENTS_API ? (
+            <li>
+              <Link href="/board">掲示板</Link>
+            </li>
+          ) : null}
           <li>
             <Link href="/about#contribute">誤りの報告・情報の追加</Link>
           </li>

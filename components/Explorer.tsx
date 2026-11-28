@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, TrainTrack, SearchX, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, Shuffle, TrainTrack, SearchX, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -12,6 +12,7 @@ import { yearsText, type PlaceSummary } from "@/lib/view";
 import { CategoryMark } from "./CategoryMark";
 import { Photo } from "./Photo";
 import { MapView } from "./MapView";
+import { askIntent, describeIntent, isEmptyIntent } from "@/lib/ask";
 import { MunicipalityPicker } from "./MunicipalityPicker";
 import { SearchBox } from "./SearchBox";
 import { Sheet } from "./Sheet";
@@ -123,17 +124,50 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
     <div className={styles.explorer}>
       <h1 className="visually-hidden">北海道から姿を消した場所の地図</h1>
       <div className={styles.search}>
-        <SearchBox places={places} onPlace={(id) => go(EMPTY_FILTERS, id)} onMunicipality={(muni) => go({ ...EMPTY_FILTERS, muni }, null)} />
+        <SearchBox
+          places={places}
+          current={filters.line || filters.muni || filters.q}
+          onPlace={(id) => go(EMPTY_FILTERS, id)}
+          onMunicipality={(muni) => go({ ...EMPTY_FILTERS, muni }, null)}
+          onClear={() => {
+            setNotice(null);
+            go(EMPTY_FILTERS, null);
+          }}
+          onLine={(line) => {
+            setNotice(null);
+            go({ ...EMPTY_FILTERS, line }, null);
+          }}
+          onQuery={async (text) => {
+            const intent = await askIntent(text, places);
+            if (isEmptyIntent(intent)) {
+              go({ ...EMPTY_FILTERS, q: text }, null);
+              setNotice(null);
+              return;
+            }
+            go(
+              {
+                ...EMPTY_FILTERS,
+                categories: intent.categories,
+                regions: intent.region ? [intent.region] : [],
+                muni: intent.municipality ?? "",
+                closedDecade: intent.decade,
+                q: intent.keyword ?? "",
+              },
+              null,
+            );
+            setNotice(`「${describeIntent(intent)}」で絞り込みました`);
+          }}
+        />
       </div>
       <div className={styles.chips}>
-        <Link href="/lines" className="chip">
-          <TrainTrack size={18} aria-hidden="true" />
-          路線
-        </Link>
-        <Link href="/ask" className="chip">
-          <MessageCircle size={18} aria-hidden="true" />
-          言葉でさがす
-        </Link>
+        <button
+          type="button"
+          className="chip"
+          onClick={() => router.push(`/places/${places[Math.floor(Math.random() * places.length)].id}`)}
+        >
+          <Shuffle size={16} aria-hidden="true" />
+          ランダム
+        </button>
         {CATEGORY_ORDER.map((c) => (
           <label key={c} className="chip">
             <input type="checkbox" checked={filters.categories.includes(c)} onChange={() => toggle(c)} />
@@ -157,7 +191,18 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
           selectedId={selectedId}
           onSelect={select}
           userLocation={here}
-          focusKey={here ? "here" : filters.muni || (filters.regions[0] ?? "")}
+          focusKey={here ? "here" : filters.muni || filters.line || filters.q || (filters.regions[0] ?? "")}
+          onMunicipality={(muni) => {
+            setListOpen(true);
+            go({ ...filters, muni }, null);
+          }}
+          line={
+            filters.line ||
+            (() => {
+              const sel = selectedId ? places.find((p) => p.id === selectedId) : undefined;
+              return sel?.category === "railway" ? (sel.tags[0] ?? "") : "";
+            })()
+          }
         />
         <button
           type="button"

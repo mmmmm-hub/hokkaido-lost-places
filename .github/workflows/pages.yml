@@ -35,6 +35,7 @@ jobs:
           STATIC_EXPORT: "1"
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
           NEXT_PUBLIC_ASK_API: ${{ vars.ASK_API }}
+          NEXT_PUBLIC_COMMENTS_API: ${{ vars.COMMENTS_API }}
           NEXT_PUBLIC_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
       - uses: actions/upload-pages-artifact@v3
         with:
