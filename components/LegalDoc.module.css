@@ -1,0 +1,40 @@
+.doc {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.head {
+  margin-bottom: var(--s-1);
+  font-size: var(--fs-md);
+}
+
+/* 項の番号。1項だけの条には番号を付けない */
+.clauses {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  padding-left: 1.6em;
+  list-style: decimal;
+}
+
+.clauses[data-single="true"] {
+  padding-left: 0;
+  list-style: none;
+}
+
+.items {
+  margin-top: 4px;
+  list-style: none;
+}
+
+.items li {
+  display: grid;
+  grid-template-columns: 2.4em 1fr;
+}
+
+.date {
+  font-size: var(--fs-sm);
+  color: var(--c-text-muted);
+}

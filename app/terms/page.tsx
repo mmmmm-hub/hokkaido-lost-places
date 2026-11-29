@@ -1,66 +1,101 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import styles from "../about/page.module.css";
+import { LegalDoc } from "@/components/LegalDoc";
 
 export const metadata: Metadata = { title: "利用規約" };
 
 export default function TermsPage() {
   return (
-    <div className="container page">
-      <div className={styles.body}>
-        <h1 className="t-page-title">利用規約</h1>
-        <section className="section stack-2">
-          <h2 className="t-section-title">この規約について</h2>
-          <p>「北海道 消えた場所アーカイブ」(以下「当サイト」)を利用する方は、この規約に同意したものとします。当サイトは個人が運営する非公式のサイトで、自治体や事業者とは関係がありません。</p>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">記録の内容</h2>
-          <p>記録は公開されている資料をもとにまとめたものです。自動で取り込んで、まだ人が確かめていない記録も多く含みます。正確さ、新しさ、完全さは保証しません。大事なことに使うときは、出典の原文や公式の記録を確かめてください。</p>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">現地を訪ねるとき</h2>
-          <p>跡地の多くは私有地や立入禁止の場所です。建物が崩れかけている場所や、ヒグマの出る場所もあります。当サイトは立ち入りを勧めません。所有者や自治体の案内に従ってください。</p>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">著作権とライセンス</h2>
-          <p>プログラムと記録のデータは、特に書いてあるものを除いて MIT ライセンスで公開しています。次のものはそれぞれの条件に従います。</p>
-          <ul className={styles.bullets}>
-            <li>写真: 各写真に表示している撮影者とライセンス</li>
-            <li>廃線跡の線と OpenStreetMap を出典にした記録: © OpenStreetMap contributors(ODbL)</li>
-            <li>地図の画像: 国土地理院の地理院タイル</li>
-            <li>出典の資料: それぞれの著作者</li>
-          </ul>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">禁止すること</h2>
-          <ul className={styles.bullets}>
-            <li>当サイトや利用している配信元に、過度な負荷をかけること</li>
-            <li>法令や公序良俗に反する目的で使うこと</li>
-            <li>投稿できる欄がある場合に、個人の情報、悪口や差別、宣伝、事実でないことを書くこと</li>
-          </ul>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">投稿の削除</h2>
-          <p>投稿できる欄がある場合、運営者は規約に反すると判断した投稿を、知らせずに非表示または削除できます。</p>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">免責</h2>
-          <p>当サイトの利用や、利用できなかったことで生じた損害について、運営者は責任を負いません。ただし、運営者に故意または重大な過失がある場合を除きます。リンク先の内容についても責任を負いません。</p>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">掲載内容の訂正・削除</h2>
-          <p>誤りや、掲載をやめてほしい内容があるときは、<Link href="/contact">お問い合わせ</Link>から知らせてください。確認のうえ、直すか削除します。</p>
-        </section>
-        <section className="section stack-2">
-          <h2 className="t-section-title">規約の変更</h2>
-          <p>この規約は変更することがあります。変更後の内容は、このページに載せた時点から適用します。</p>
-          <p>制定日: 2026年11月29日</p>
-        </section>
-
-        <p className={styles.back}>
-          <Link href="/">地図に戻る</Link>
-        </p>
-      </div>
-    </div>
+    <LegalDoc
+      title="利用規約"
+      preamble="この利用規約(以下「本規約」)は、「北海道 消えた場所アーカイブ」(以下「当サイト」)の利用条件を定めるものです。"
+      articles={[
+        {
+          title: "適用",
+          clauses: [
+            "本規約は、当サイトを利用するすべての方(以下「利用者」)と、当サイトの運営者(以下「運営者」)との間の、当サイトの利用に関する一切の関係に適用します。",
+            "利用者は、当サイトを利用した時点で、本規約に同意したものとみなします。",
+            <>
+              <Link href="/privacy">プライバシーポリシー</Link>および<Link href="/disclaimer">免責事項</Link>は、本規約の一部を構成します。
+            </>,
+          ],
+        },
+        {
+          title: "当サイトの内容",
+          clauses: [
+            "当サイトは、北海道で閉鎖、廃止または消滅した場所の記録を、公開されている資料をもとにまとめて掲載するものです。",
+            "当サイトは個人が運営する非公式のサイトであり、自治体、事業者その他の団体とは関係がありません。",
+            "当サイトは無料で利用できます。通信にかかる費用は利用者の負担とします。",
+          ],
+        },
+        {
+          title: "知的財産権とライセンス",
+          clauses: [
+            "当サイトのプログラムおよび記録のデータは、次項に定めるものを除き、MIT ライセンスで公開します。",
+            {
+              text: "次の各号に掲げるものは、それぞれに定める条件に従います。",
+              list: [
+                "写真は、各写真に表示する撮影者が定めたライセンス",
+                "廃線跡の線および OpenStreetMap を出典とする記録は、Open Database License(© OpenStreetMap contributors)",
+                "地図の画像は、国土地理院コンテンツ利用規約",
+                "出典として挙げる資料は、それぞれの著作者の定める条件",
+              ],
+            },
+          ],
+        },
+        {
+          title: "禁止事項",
+          clauses: [
+            {
+              text: "利用者は、当サイトの利用にあたり、次の各号の行為をしてはなりません。",
+              list: [
+                "法令または公序良俗に違反する行為",
+                "当サイトまたは当サイトが利用する配信元のサーバーに、過度な負荷をかける行為",
+                "当サイトの運営を妨害する行為",
+                "第三者の権利(著作権、肖像権、プライバシーその他の権利)を侵害する行為",
+                "掲載している場所の私有地や立入禁止区域に、許可なく立ち入ることを呼びかける行為",
+                "前各号のほか、運営者が不適切と合理的に判断する行為",
+              ],
+            },
+          ],
+        },
+        {
+          title: "投稿",
+          clauses: [
+            "本条は、当サイトにコメント欄、掲示板その他の投稿欄を設ける場合に適用します。",
+            {
+              text: "利用者は、次の各号の内容を投稿してはなりません。",
+              list: ["個人を特定できる情報", "誹謗中傷または差別にあたる表現", "広告または宣伝", "事実と異なると知りながら書く内容", "他人の著作物の無断転載"],
+            },
+            "投稿の著作権は投稿者に帰属します。投稿者は運営者に対し、投稿を当サイトで掲載、複製し、必要な範囲で要約や編集をすることを、無償で許諾します。",
+            "運営者は、投稿が本規約に反すると判断した場合、事前に通知することなく、非表示または削除できます。",
+          ],
+        },
+        {
+          title: "訂正と削除の申し出",
+          clauses: [
+            <>
+              掲載内容に誤りがある場合や、権利を侵害されていると考える場合は、<Link href="/contact">お問い合わせ</Link>から申し出てください。
+            </>,
+            "運営者は、申し出の内容を確認し、必要と認めたときは訂正または削除をします。",
+          ],
+        },
+        {
+          title: "当サイトの変更と終了",
+          clauses: ["運営者は、利用者に事前に通知することなく、当サイトの内容を変更し、または提供を中断もしくは終了できます。"],
+        },
+        {
+          title: "本規約の変更",
+          clauses: [
+            "運営者は、法令の改正や当サイトの内容の変更など必要があるときは、民法第548条の4の定めに従い、本規約を変更できます。",
+            "変更する場合は、変更後の内容と効力が生じる時期を、当サイトに掲載して周知します。",
+          ],
+        },
+        {
+          title: "準拠法と管轄裁判所",
+          clauses: ["本規約は日本法に準拠します。", "当サイトに関する紛争は、運営者の住所地を管轄する裁判所を、第一審の専属的合意管轄裁判所とします。"],
+        },
+      ]}
+    />
   );
 }

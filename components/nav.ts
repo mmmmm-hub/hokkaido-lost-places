@@ -18,6 +18,7 @@ export const TABS = [
 export const LEGAL = [
   { href: "/terms", label: "利用規約" },
   { href: "/privacy", label: "プライバシーポリシー" },
+  { href: "/disclaimer", label: "免責事項" },
   { href: "/contact", label: "お問い合わせ" },
 ] as const;
 

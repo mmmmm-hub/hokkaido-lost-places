@@ -62,7 +62,7 @@ export default function AboutPage() {
           </h2>
           <p>mmmmm-hub(個人)が運営しています。自治体や事業者とは関係のない、非公式のサイトです。</p>
           <p>
-            <Link href="/terms">利用規約</Link>・<Link href="/privacy">プライバシーポリシー</Link>・<Link href="/contact">お問い合わせ</Link>
+            <Link href="/terms">利用規約</Link>・<Link href="/privacy">プライバシーポリシー</Link>・<Link href="/disclaimer">免責事項</Link>・<Link href="/contact">お問い合わせ</Link>
           </p>
         </section>
 
