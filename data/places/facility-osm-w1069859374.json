@@ -1,0 +1,43 @@
+{
+  "id": "facility-osm-w1069859374",
+  "name": "地域活性化交流センター",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "伊達市",
+  "coordinates": {
+    "lat": 42.67235,
+    "lng": 141.08071,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": "2021-09-30",
+  "summary": "伊達市にあった公共施設。2021年に閉じた。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [
+    {
+      "date": "2021-09-30",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "地域活性化交流センター - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1069859374",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "公共施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

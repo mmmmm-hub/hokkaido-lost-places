@@ -1,0 +1,42 @@
+{
+  "id": "facility-w66dea9da56",
+  "name": "ホーマック厚別東店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2013-04-07",
+  "summary": "札幌市にあったホームセンター。2013年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2013-04-07",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCMホーマック - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCMホーマック",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "town-w303e154732",
+  "name": "阿寒町",
+  "aliases": [],
+  "category": "town",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 43.1126,
+    "lng": 144.1236,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2005-10-11",
+  "summary": "現在の釧路市にあった町。2005年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は釧路市の一部。",
+  "timeline": [
+    {
+      "date": "2005-10-11",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "阿寒町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/阿寒町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

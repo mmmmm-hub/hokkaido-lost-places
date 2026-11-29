@@ -120,7 +120,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
 
         <section aria-labelledby="timeline-title">
           <h2 id="timeline-title" className="section-heading">
-            年表
+            {place.timeline.length ? "年表" : "場所"}
           </h2>
           {place.coordinates.precision === "municipality" ? (
             <p className="t-muted">場所は{place.municipality}までしか分かっていません。ご存じの方は教えてください。</p>
@@ -130,7 +130,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
               <span className={styles.miniLabel}>{place.municipality}</span>
             </div>
           )}
-          <ol className={styles.timeline}>
+          <ol className={styles.timeline} hidden={!place.timeline.length}>
             {place.timeline.map((e, i) => {
               const n = sourceNumber(place, e.sourceIds[0]);
               return (

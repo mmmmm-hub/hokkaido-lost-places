@@ -1,0 +1,42 @@
+{
+  "id": "facility-w3fc9f7bc72",
+  "name": "ホーマック東光店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.7714,
+    "lng": 142.3653,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2008-08-24",
+  "summary": "旭川市にあったホームセンター。2008年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008-08-24",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCMホーマック - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCMホーマック",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

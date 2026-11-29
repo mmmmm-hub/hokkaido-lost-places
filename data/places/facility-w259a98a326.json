@@ -1,0 +1,42 @@
+{
+  "id": "facility-w259a98a326",
+  "name": "キャッツアイビッグ東苗穂店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2006-05-22",
+  "summary": "札幌市にあったドラッグストア。2006年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006-05-22",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北東商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北東商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ドラッグストア"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "facility-w71e4d24822",
+  "name": "エーコープしんとく店",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "新得町",
+  "coordinates": {
+    "lat": 43.0795,
+    "lng": 142.839,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2020-10-24",
+  "summary": "新得町にあったスーパーマーケット。2020年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2020-10-24",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホクレン商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホクレン商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

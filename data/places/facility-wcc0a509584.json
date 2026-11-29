@@ -1,0 +1,49 @@
+{
+  "id": "facility-wcc0a509584",
+  "name": "長崎屋釧路店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.99006,
+    "lng": 144.37831,
+    "precision": "approximate"
+  },
+  "opened": "1976-04-04",
+  "closed": "2002-02-11",
+  "summary": "釧路市にあった総合スーパー。1976年に開店し、2002年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1976-04-04",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2002-02-11",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

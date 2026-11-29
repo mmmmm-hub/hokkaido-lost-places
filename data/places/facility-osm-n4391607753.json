@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-n4391607753",
+  "name": "からまつの湯",
+  "aliases": [],
+  "category": "facility",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.58794,
+    "lng": 144.7143,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "中標津町にあった温浴施設。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "からまつの湯（閉鎖） - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/4391607753",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "温浴施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

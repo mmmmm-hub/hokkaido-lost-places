@@ -84,7 +84,6 @@
   position: relative;
   z-index: 5;
   min-width: 0;
-  margin-bottom: 28px;
   pointer-events: none;
 }
 
@@ -233,21 +232,48 @@
   display: none;
 }
 
+/* 地図の下端につく取っ手。下のタブと地図の境目に置き、地図の印と重ねない */
 .listToggle {
-  display: block;
-  margin: 0 auto var(--s-1);
-  min-height: 40px;
-  padding: 0 var(--s-2);
-  border: 1px solid var(--c-line);
-  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  border-top: 1px solid var(--c-line);
+  border-radius: 16px 16px 0 0;
   background: var(--c-surface);
-  box-shadow: var(--shadow);
+  box-shadow: 0 -2px 8px rgb(0 0 0 / 0.1);
   font-size: var(--fs-sm);
   cursor: pointer;
 }
 
 .listToggle strong {
   color: var(--c-base);
+}
+
+.legal {
+  display: none;
+}
+
+@media (max-width: 899px) {
+  .map :global(.maplibregl-ctrl-bottom-right) {
+    bottom: 48px;
+  }
+  .map ul[aria-label="地図の印"] {
+    bottom: 56px;
+  }
+}
+
+@media (min-width: 900px) {
+  .legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding: 0 var(--s-2) var(--s-2);
+    font-size: var(--fs-xs);
+  }
 }
 
 @media (min-width: 900px) {

@@ -1,0 +1,42 @@
+{
+  "id": "facility-wc3f1136ebd",
+  "name": "ホクレンショップ副港店",
+  "aliases": [],
+  "category": "facility",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.4169,
+    "lng": 141.6735,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2008-09",
+  "summary": "稚内市にあったスーパーマーケット。2008年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008-09",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホクレン商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホクレン商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -22,7 +22,8 @@ const CATEGORY_WORDS: Record<CategoryId, string[]> = {
   mine: ["炭鉱", "炭坑", "鉱山", "金山", "ヤマ"],
   school: ["学校", "校舎", "廃校", "高校"],
   facility: ["施設", "テーマパーク", "遊園地", "記念館"],
-  settlement: ["集落", "村", "町が消", "ダム"],
+  settlement: ["集落", "ダム"],
+  town: ["旧市町村", "合併", "村", "町が消"],
 };
 
 /** AI がなくても動く読み取り(言葉の一致) */

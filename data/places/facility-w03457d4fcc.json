@@ -1,0 +1,42 @@
+{
+  "id": "facility-w03457d4fcc",
+  "name": "ホーマックメッセ店",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.8029,
+    "lng": 143.8947,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2008-08-10",
+  "summary": "北見市にあったホームセンター。2008年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008-08-10",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCMホーマック - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCMホーマック",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

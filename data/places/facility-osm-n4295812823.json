@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-n4295812823",
+  "name": "石炭の歴史村",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.07281,
+    "lng": 141.99398,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "夕張市にあったテーマパーク。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "石炭の歴史村 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/4295812823",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "テーマパーク"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

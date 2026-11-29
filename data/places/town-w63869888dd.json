@@ -1,0 +1,42 @@
+{
+  "id": "town-w63869888dd",
+  "name": "銭亀沢村",
+  "aliases": [],
+  "category": "town",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.762,
+    "lng": 140.83006,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1966-12-01",
+  "summary": "現在の函館市にあった村。1966年の編入で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は函館市の一部。",
+  "timeline": [
+    {
+      "date": "1966-12-01",
+      "label": "編入により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "銭亀沢村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/銭亀沢村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "town-w6bf778007a",
+  "name": "白滝村",
+  "aliases": [],
+  "category": "town",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 43.88658,
+    "lng": 143.19267,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2005-10-01",
+  "summary": "現在の遠軽町にあった村。2005年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は遠軽町の一部。",
+  "timeline": [
+    {
+      "date": "2005-10-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "白滝村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/白滝村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

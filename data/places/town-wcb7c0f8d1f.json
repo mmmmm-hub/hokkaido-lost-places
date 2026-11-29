@@ -1,0 +1,42 @@
+{
+  "id": "town-wcb7c0f8d1f",
+  "name": "一已村",
+  "aliases": [],
+  "category": "town",
+  "region": "sorachi",
+  "municipality": "深川市",
+  "coordinates": {
+    "lat": 43.72658,
+    "lng": 142.04939,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1963-05-01",
+  "summary": "現在の深川市にあった村。1963年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は深川市の一部。",
+  "timeline": [
+    {
+      "date": "1963-05-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "一已村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/一已村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-wb9971fefea",
+  "name": "ニチイ恵庭店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "恵庭市",
+  "coordinates": {
+    "lat": 42.88071,
+    "lng": 141.57153,
+    "precision": "approximate"
+  },
+  "opened": "1977-11",
+  "closed": "1995-12",
+  "summary": "恵庭市にあった総合スーパー。1977年に開店し、1995年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1977-11",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1995-12",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したマイカルの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したマイカルの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

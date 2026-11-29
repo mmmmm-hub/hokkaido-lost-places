@@ -1,0 +1,49 @@
+{
+  "id": "town-w9a2a1a6d8b",
+  "name": "大沢村",
+  "aliases": [],
+  "category": "town",
+  "region": "oshima",
+  "municipality": "松前町",
+  "coordinates": {
+    "lat": 41.416,
+    "lng": 140.16964,
+    "precision": "approximate"
+  },
+  "opened": "1923-04-01",
+  "closed": "1954-07-01",
+  "summary": "現在の松前町にあった村。1923年に発足し、1954年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は松前町の一部。",
+  "timeline": [
+    {
+      "date": "1923-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1954-07-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大沢村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大沢村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

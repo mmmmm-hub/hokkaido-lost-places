@@ -1,0 +1,42 @@
+{
+  "id": "facility-wa4625c1d27",
+  "name": "まいばすけっと八軒3条東4丁目店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2016-08-23",
+  "summary": "札幌市にあったスーパーマーケット。2016年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016-08-23",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "イオン北海道 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/イオン北海道",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

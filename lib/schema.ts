@@ -71,7 +71,8 @@ export const placeSchema = z.object({
   currentStatus: z.string().min(1),
   /** 今の状態を一言(カードと要約の「今は…」に使う)。currentStatus を縮めたもので、新しい事実は足さない */
   nowShort: z.string().min(1).max(30).optional(),
-  timeline: z.array(timelineEventSchema).min(1),
+  // 開設も閉鎖も日付が分からない記録(OpenStreetMap 由来など)は空でよい
+  timeline: z.array(timelineEventSchema),
   /** 当時の写真。使ってよい写真だけ。src は public/ からのパス(/photos/...) */
   photo: z.object({ src: z.string().regex(/^(\/photos\/|https:\/\/(upload|thumb)\.wikimedia\.org\/)/), alt: z.string().min(1), credit: z.string().min(1), url: z.url({ protocol: /^https$/ }) }).optional(),
   sources: z.array(sourceSchema).min(1, "出典を1つ以上付けてください"),

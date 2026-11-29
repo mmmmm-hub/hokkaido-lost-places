@@ -1,0 +1,42 @@
+{
+  "id": "town-w7494f2055c",
+  "name": "北村",
+  "aliases": [],
+  "category": "town",
+  "region": "sorachi",
+  "municipality": "岩見沢市",
+  "coordinates": {
+    "lat": 43.26222,
+    "lng": 141.69594,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-26",
+  "summary": "現在の岩見沢市にあった村。2006年の編入で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は岩見沢市の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-26",
+      "label": "編入により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

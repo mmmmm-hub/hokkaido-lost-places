@@ -1,0 +1,49 @@
+{
+  "id": "facility-wd9188eaf4b",
+  "name": "日高ケンタッキーファーム",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "日高町",
+  "coordinates": {
+    "lat": 42.4803,
+    "lng": 142.0743,
+    "precision": "municipality"
+  },
+  "opened": "1978",
+  "closed": "2008-12-31",
+  "summary": "日高町にあった観光牧場。1978年に開業し、2008年に閉園した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1978",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2008-12-31",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "日高ケンタッキーファーム - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日高ケンタッキーファーム",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "観光牧場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

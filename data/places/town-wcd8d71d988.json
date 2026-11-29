@@ -1,0 +1,42 @@
+{
+  "id": "town-wcd8d71d988",
+  "name": "歌登町",
+  "aliases": [],
+  "category": "town",
+  "region": "soya",
+  "municipality": "枝幸町",
+  "coordinates": {
+    "lat": 44.84167,
+    "lng": 142.48031,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-20",
+  "summary": "現在の枝幸町にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は枝幸町の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-20",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "歌登町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/歌登町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "town-w9a069cafd7",
+  "name": "北檜山町",
+  "aliases": [],
+  "category": "town",
+  "region": "hiyama",
+  "municipality": "せたな町",
+  "coordinates": {
+    "lat": 42.41714,
+    "lng": 139.883,
+    "precision": "approximate"
+  },
+  "opened": "1955-04-01",
+  "closed": "2005-09-01",
+  "summary": "現在のせたな町にあった町。1955年に発足し、2005年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在はせたな町の一部。",
+  "timeline": [
+    {
+      "date": "1955-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2005-09-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北檜山町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北檜山町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

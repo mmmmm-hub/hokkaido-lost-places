@@ -1,0 +1,42 @@
+{
+  "id": "facility-w51c37d1dd0",
+  "name": "ダイイチアスパ店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.7714,
+    "lng": 142.3653,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2005-03-15",
+  "summary": "旭川市にあったスーパーマーケット。2005年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2005-03-15",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ダイイチ (帯広市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ダイイチ (帯広市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w838e3f30bb",
+  "name": "サッポロファクトリーサティ住まいと暮らしの館",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.06433,
+    "lng": 141.35532,
+    "precision": "approximate"
+  },
+  "opened": "1993-04-09",
+  "closed": "1999-02",
+  "summary": "札幌市にあった総合スーパー。1993年に開店し、1999年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1993-04-09",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1999-02",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したマイカルの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したマイカルの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

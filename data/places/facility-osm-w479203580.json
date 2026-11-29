@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w479203580",
+  "name": "太陽鉱業羽幌炭鉱石炭ホッパー",
+  "aliases": [],
+  "category": "facility",
+  "region": "rumoi",
+  "municipality": "羽幌町",
+  "coordinates": {
+    "lat": 44.34215,
+    "lng": 141.86545,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "羽幌町にあった炭鉱施設。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "太陽鉱業羽幌炭鉱石炭ホッパー - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/479203580",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "炭鉱施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

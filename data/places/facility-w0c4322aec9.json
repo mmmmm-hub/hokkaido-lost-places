@@ -1,0 +1,49 @@
+{
+  "id": "facility-w0c4322aec9",
+  "name": "サツドラ函館五稜郭店",
+  "aliases": [],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7687,
+    "lng": 140.7289,
+    "precision": "municipality"
+  },
+  "opened": "2017-03-22",
+  "closed": "2021-06-30",
+  "summary": "函館市にあったドラッグストア。2017年に開店し、2021年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2017-03-22",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2021-06-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サッポロドラッグストアー - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/サッポロドラッグストアー",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ドラッグストア"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "town-w1bdd1c9618",
+  "name": "上磯町",
+  "aliases": [],
+  "category": "town",
+  "region": "oshima",
+  "municipality": "北斗市",
+  "coordinates": {
+    "lat": 41.8242,
+    "lng": 140.6531,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-02-01",
+  "summary": "現在の北斗市にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は北斗市の一部。",
+  "timeline": [
+    {
+      "date": "2006-02-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上磯町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上磯町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

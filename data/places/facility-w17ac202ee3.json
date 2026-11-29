@@ -1,0 +1,42 @@
+{
+  "id": "facility-w17ac202ee3",
+  "name": "コジマ澄川店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.01862,
+    "lng": 141.36494,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2007-10-28",
+  "summary": "札幌市にあった家電量販店。2007年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2007-10-28",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "コジマ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/コジマ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "家電量販店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

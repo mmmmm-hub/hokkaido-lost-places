@@ -1,0 +1,42 @@
+{
+  "id": "facility-w6484cc3ff2",
+  "name": "長崎屋倶知安店",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "倶知安町",
+  "coordinates": {
+    "lat": 42.9002,
+    "lng": 140.75136,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2002-02-11",
+  "summary": "倶知安町にあった総合スーパー。2002年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2002-02-11",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

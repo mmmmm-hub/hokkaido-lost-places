@@ -1,0 +1,42 @@
+{
+  "id": "facility-w4554534a9c",
+  "name": "ジョイセリオのっぽろ店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "江別市",
+  "coordinates": {
+    "lat": 43.1037,
+    "lng": 141.5362,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2009-04-30",
+  "summary": "江別市にあったスーパーマーケット。2009年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2009-04-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ジョイ (スーパーマーケット) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ジョイ (スーパーマーケット)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

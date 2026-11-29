@@ -26,6 +26,10 @@
 
 地図に引いている廃線跡の線(`public/data/rails.geojson`)は [OpenStreetMap](https://www.openstreetmap.org/copyright) のデータから作りました。© OpenStreetMap contributors。このファイルは MIT ではなく、[ODbL](https://opendatacommons.org/licenses/odbl/) に従います。地図の右下にも表示しています。
 
+## OpenStreetMap から取り込んだ記録
+
+出典が OpenStreetMap の記録(`facility-osm-*` と、学校の位置の一部)は © OpenStreetMap contributors で、[ODbL](https://opendatacommons.org/licenses/odbl/) に従います。
+
 ## 自動で取り込んだ記録
 
 `review` が `auto` の記録は、ウィキペディアの記事の情報欄とウィキデータから自動で作ったもので、人による確認の前です。詳細ページにその旨を表示しています。

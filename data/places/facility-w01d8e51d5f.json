@@ -1,0 +1,49 @@
+{
+  "id": "facility-w01d8e51d5f",
+  "name": "長崎屋ラパーク篠路店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.09078,
+    "lng": 141.34097,
+    "precision": "approximate"
+  },
+  "opened": "1991-03-29",
+  "closed": "2001-01",
+  "summary": "札幌市にあった総合スーパー。1991年に開店し、2001年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1991-03-29",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-01",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

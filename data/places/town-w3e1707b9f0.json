@@ -1,0 +1,42 @@
+{
+  "id": "town-w3e1707b9f0",
+  "name": "早来町",
+  "aliases": [],
+  "category": "town",
+  "region": "iburi",
+  "municipality": "安平町",
+  "coordinates": {
+    "lat": 42.76281,
+    "lng": 141.81806,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-27",
+  "summary": "現在の安平町にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は安平町の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-27",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "早来町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/早来町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "town-w4777ffeb55",
+  "name": "根室町",
+  "aliases": [],
+  "category": "town",
+  "region": "nemuro",
+  "municipality": "根室市",
+  "coordinates": {
+    "lat": 43.33003,
+    "lng": 145.58292,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1957-08-01",
+  "summary": "現在の根室市にあった町。1957年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は根室市の一部。",
+  "timeline": [
+    {
+      "date": "1957-08-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "根室町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/根室町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

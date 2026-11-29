@@ -1,0 +1,42 @@
+{
+  "id": "facility-w69426db379",
+  "name": "マックスバリュ室蘭東店",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "室蘭市",
+  "coordinates": {
+    "lat": 42.3152,
+    "lng": 140.9738,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2024-08-31",
+  "summary": "室蘭市にあったスーパーマーケット。2024年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2024-08-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "イオン北海道 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/イオン北海道",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

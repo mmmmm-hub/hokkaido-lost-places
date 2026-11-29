@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w193446543",
+  "name": "温泉ゆころ",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "倶知安町",
+  "coordinates": {
+    "lat": 42.85658,
+    "lng": 140.70881,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "倶知安町にあった温泉施設。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "温泉ゆころ - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/193446543",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "温泉施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

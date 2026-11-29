@@ -1,0 +1,49 @@
+{
+  "id": "facility-wd62b5ee5a2",
+  "name": "イトーヨーカドー北見店",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.79756,
+    "lng": 143.86914,
+    "precision": "approximate"
+  },
+  "opened": "1985-03-05",
+  "closed": "2024-08-18",
+  "summary": "北見市にあった総合スーパー。1985年に開店し、2024年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1985-03-05",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2024-08-18",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したイトーヨーカ堂の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したイトーヨーカ堂の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

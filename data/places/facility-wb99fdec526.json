@@ -1,0 +1,49 @@
+{
+  "id": "facility-wb99fdec526",
+  "name": "長崎屋小樽奥沢店",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.17818,
+    "lng": 141.0014,
+    "precision": "approximate"
+  },
+  "opened": "1982-03-05",
+  "closed": "2002-02-11",
+  "summary": "小樽市にあった総合スーパー。1982年に開店し、2002年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1982-03-05",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2002-02-11",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

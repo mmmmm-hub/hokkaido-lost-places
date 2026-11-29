@@ -1,0 +1,42 @@
+{
+  "id": "town-wa8f5d93983",
+  "name": "江部乙町",
+  "aliases": [],
+  "category": "town",
+  "region": "sorachi",
+  "municipality": "滝川市",
+  "coordinates": {
+    "lat": 43.6256,
+    "lng": 141.9403,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1971-04-01",
+  "summary": "現在の滝川市にあった町。1971年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は滝川市の一部。",
+  "timeline": [
+    {
+      "date": "1971-04-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "江部乙町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/江部乙町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

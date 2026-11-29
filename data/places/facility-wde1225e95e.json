@@ -1,0 +1,42 @@
+{
+  "id": "facility-wde1225e95e",
+  "name": "DCM新生台店",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6539,
+    "lng": 141.61572,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2025-02-28",
+  "summary": "苫小牧市にあったホームセンター。2025年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2025-02-28",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCM (企業) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCM (企業)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

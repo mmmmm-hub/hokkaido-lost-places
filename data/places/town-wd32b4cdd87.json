@@ -1,0 +1,42 @@
+{
+  "id": "town-wd32b4cdd87",
+  "name": "沓形町",
+  "aliases": [],
+  "category": "town",
+  "region": "soya",
+  "municipality": "利尻町",
+  "coordinates": {
+    "lat": 45.18706,
+    "lng": 141.13961,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1956-09-15",
+  "summary": "現在の利尻町にあった町。1956年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は利尻町の一部。",
+  "timeline": [
+    {
+      "date": "1956-09-15",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "沓形町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/沓形町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w164f394b5d",
+  "name": "ダイエー浦河店",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "浦河町",
+  "coordinates": {
+    "lat": 42.16568,
+    "lng": 142.77226,
+    "precision": "approximate"
+  },
+  "opened": "1995-11-16",
+  "closed": "1999-05",
+  "summary": "浦河町にあった総合スーパー。1995年に開店し、1999年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1995-11-16",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1999-05",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した北海道地区・東北地区のダイエーの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した北海道地区・東北地区のダイエーの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

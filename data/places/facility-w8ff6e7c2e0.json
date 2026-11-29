@@ -1,0 +1,42 @@
+{
+  "id": "facility-w8ff6e7c2e0",
+  "name": "ビッグハウス美幌店",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "美幌町",
+  "coordinates": {
+    "lat": 43.8242,
+    "lng": 144.1075,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2013-11",
+  "summary": "美幌町にあったスーパーマーケット。2013年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2013-11",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "道北ラルズ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/道北ラルズ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

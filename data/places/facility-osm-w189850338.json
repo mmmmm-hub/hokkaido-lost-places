@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w189850338",
+  "name": "三笠の杜病院",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "三笠市",
+  "coordinates": {
+    "lat": 43.26309,
+    "lng": 141.95319,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "三笠市にあった病院。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "三笠の杜病院 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/189850338",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "病院"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-wcdbb9d9f1a",
+  "name": "ラッキー西野1号店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "opened": "1969-12",
+  "closed": "2016-03-18",
+  "summary": "札幌市にあったスーパーマーケット。1969年に開店し、2016年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1969-12",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-03-18",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北雄ラッキー - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北雄ラッキー",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

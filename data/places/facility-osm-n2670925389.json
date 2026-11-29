@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-n2670925389",
+  "name": "サンホテル",
+  "aliases": [],
+  "category": "facility",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.41595,
+    "lng": 141.67652,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "稚内市にあったホテル。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サンホテル（閉業） - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/2670925389",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

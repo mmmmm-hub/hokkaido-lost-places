@@ -1,0 +1,42 @@
+{
+  "id": "town-wd026fb4206",
+  "name": "上湧別町",
+  "aliases": [],
+  "category": "town",
+  "region": "okhotsk",
+  "municipality": "湧別町",
+  "coordinates": {
+    "lat": 44.15144,
+    "lng": 143.57289,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2009-10-05",
+  "summary": "現在の湧別町にあった町。2009年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は湧別町の一部。",
+  "timeline": [
+    {
+      "date": "2009-10-05",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上湧別町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上湧別町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "facility-wc922f37e6c",
+  "name": "エーコープ音江店",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "深川市",
+  "coordinates": {
+    "lat": 43.7236,
+    "lng": 142.0538,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2009-03",
+  "summary": "深川市にあったスーパーマーケット。2009年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2009-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホクレン商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホクレン商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

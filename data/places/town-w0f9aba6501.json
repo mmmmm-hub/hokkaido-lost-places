@@ -1,0 +1,49 @@
+{
+  "id": "town-w0f9aba6501",
+  "name": "落部村",
+  "aliases": [],
+  "category": "town",
+  "region": "oshima",
+  "municipality": "八雲町",
+  "coordinates": {
+    "lat": 42.18625,
+    "lng": 140.42281,
+    "precision": "approximate"
+  },
+  "opened": "1915-04-01",
+  "closed": "1957-04-01",
+  "summary": "現在の八雲町にあった村。1915年に発足し、1957年の編入で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は八雲町の一部。",
+  "timeline": [
+    {
+      "date": "1915-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1957-04-01",
+      "label": "編入により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "落部村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/落部村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

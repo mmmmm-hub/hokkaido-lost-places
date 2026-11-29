@@ -1,0 +1,49 @@
+{
+  "id": "facility-w74df7376a8",
+  "name": "長崎屋留萌店",
+  "aliases": [],
+  "category": "facility",
+  "region": "rumoi",
+  "municipality": "留萌市",
+  "coordinates": {
+    "lat": 43.93735,
+    "lng": 141.64973,
+    "precision": "approximate"
+  },
+  "opened": "1981-06-24",
+  "closed": "2001-01",
+  "summary": "留萌市にあった総合スーパー。1981年に開店し、2001年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1981-06-24",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-01",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

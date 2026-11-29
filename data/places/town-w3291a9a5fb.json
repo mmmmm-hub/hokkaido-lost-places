@@ -1,0 +1,42 @@
+{
+  "id": "town-w3291a9a5fb",
+  "name": "洞爺村",
+  "aliases": [],
+  "category": "town",
+  "region": "iburi",
+  "municipality": "洞爺湖町",
+  "coordinates": {
+    "lat": 42.64728,
+    "lng": 140.83436,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-27",
+  "summary": "現在の洞爺湖町にあった村。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は洞爺湖町の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-27",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "洞爺村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/洞爺村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

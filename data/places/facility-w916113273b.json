@@ -1,0 +1,42 @@
+{
+  "id": "facility-w916113273b",
+  "name": "コジマNEW手稲店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.10794,
+    "lng": 141.26527,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2012-06-24",
+  "summary": "札幌市にあった家電量販店。2012年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012-06-24",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "コジマ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/コジマ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "家電量販店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

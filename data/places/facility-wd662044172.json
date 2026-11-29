@@ -1,0 +1,42 @@
+{
+  "id": "facility-wd662044172",
+  "name": "エーコープ北竜店",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "北竜町",
+  "coordinates": {
+    "lat": 43.7314,
+    "lng": 141.8792,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2017-11",
+  "summary": "北竜町にあったスーパーマーケット。2017年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2017-11",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホクレン商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホクレン商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

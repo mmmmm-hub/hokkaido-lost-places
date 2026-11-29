@@ -1,0 +1,42 @@
+{
+  "id": "town-w4aedded6df",
+  "name": "山部町",
+  "aliases": [],
+  "category": "town",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.24592,
+    "lng": 142.38403,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1966-05-01",
+  "summary": "現在の富良野市にあった町。1966年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は富良野市の一部。",
+  "timeline": [
+    {
+      "date": "1966-05-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "山部町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/山部町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

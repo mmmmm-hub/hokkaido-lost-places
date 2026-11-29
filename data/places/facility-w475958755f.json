@@ -1,0 +1,49 @@
+{
+  "id": "facility-w475958755f",
+  "name": "長崎屋名寄店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "名寄市",
+  "coordinates": {
+    "lat": 44.34547,
+    "lng": 142.46414,
+    "precision": "approximate"
+  },
+  "opened": "1980-10",
+  "closed": "2001-01",
+  "summary": "名寄市にあった総合スーパー。1980年に開店し、2001年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980-10",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-01",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

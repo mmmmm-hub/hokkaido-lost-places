@@ -1,0 +1,42 @@
+{
+  "id": "facility-w67bbe9b51c",
+  "name": "函館東宝",
+  "aliases": [],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.77048,
+    "lng": 140.73328,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2010-08-31",
+  "summary": "函館市にあった映画館。2010年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2010-08-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "函館東宝 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/函館東宝",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "映画館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

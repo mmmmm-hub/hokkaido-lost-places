@@ -3,7 +3,7 @@
  * 画面ではカテゴリをアイコン(components/CategoryMark.tsx)と文字で示す(docs/decisions/0003-design-colors.md)。
  * ここを変えたら docs/data-spec.md の表も同じコミットで直すこと。
  */
-export const CATEGORY_IDS = ["school", "railway", "mine", "facility", "settlement"] as const;
+export const CATEGORY_IDS = ["school", "railway", "mine", "facility", "settlement", "town"] as const;
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
 export interface CategoryInfo {
@@ -53,10 +53,17 @@ export const CATEGORIES: Record<CategoryId, CategoryInfo> = {
     closedVerb: "無人化",
     duplicateRadiusKm: 5,
   },
+  town: {
+    id: "town",
+    label: "旧市町村",
+    openedVerb: "成立",
+    closedVerb: "廃止",
+    duplicateRadiusKm: 1,
+  },
 };
 
 /** 画面に並べる順 */
-export const CATEGORY_ORDER: CategoryId[] = ["school", "railway", "mine", "facility", "settlement"];
+export const CATEGORY_ORDER: CategoryId[] = ["school", "railway", "mine", "facility", "settlement", "town"];
 
 export function isCategoryId(value: string): value is CategoryId {
   return (CATEGORY_IDS as readonly string[]).includes(value);

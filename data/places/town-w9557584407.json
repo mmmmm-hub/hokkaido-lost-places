@@ -1,0 +1,42 @@
+{
+  "id": "town-w9557584407",
+  "name": "西足寄町",
+  "aliases": [],
+  "category": "town",
+  "region": "tokachi",
+  "municipality": "足寄町",
+  "coordinates": {
+    "lat": 43.24478,
+    "lng": 143.55394,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-04-01",
+  "summary": "現在の足寄町にあった町。1955年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は足寄町の一部。",
+  "timeline": [
+    {
+      "date": "1955-04-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "西足寄町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/西足寄町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

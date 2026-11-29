@@ -1,0 +1,51 @@
+{
+  "id": "facility-w7695e6eac8",
+  "name": "ラルズ 大麻銀座店",
+  "aliases": [
+    "大麻銀座店"
+  ],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "江別市",
+  "coordinates": {
+    "lat": 43.1037,
+    "lng": 141.5362,
+    "precision": "municipality"
+  },
+  "opened": "2008-02",
+  "closed": "2010-09",
+  "summary": "江別市にあったスーパーマーケット。2008年に開店し、2010年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008-02",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2010-09",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ラルズ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ラルズ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

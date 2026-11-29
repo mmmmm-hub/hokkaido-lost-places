@@ -1,0 +1,49 @@
+{
+  "id": "facility-w578e65f60c",
+  "name": "イトーヨーカドー恵庭店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "恵庭市",
+  "coordinates": {
+    "lat": 42.90125,
+    "lng": 141.57529,
+    "precision": "approximate"
+  },
+  "opened": "1982-03-05",
+  "closed": "2019-09-29",
+  "summary": "恵庭市にあった総合スーパー。1982年に開店し、2019年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1982-03-05",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2019-09-29",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したイトーヨーカ堂の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したイトーヨーカ堂の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

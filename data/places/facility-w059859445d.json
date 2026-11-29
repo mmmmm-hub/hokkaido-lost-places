@@ -1,0 +1,49 @@
+{
+  "id": "facility-w059859445d",
+  "name": "イトーヨーカドー千歳店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "千歳市",
+  "coordinates": {
+    "lat": 42.85389,
+    "lng": 141.62746,
+    "precision": "approximate"
+  },
+  "opened": "2000-11-01",
+  "closed": "2009-02-28",
+  "summary": "千歳市にあった総合スーパー。2000年に開店し、2009年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2000-11-01",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2009-02-28",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したイトーヨーカ堂の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したイトーヨーカ堂の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

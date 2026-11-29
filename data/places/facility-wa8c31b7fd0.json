@@ -1,0 +1,42 @@
+{
+  "id": "facility-wa8c31b7fd0",
+  "name": "知床ゴルフクラブなかしべつコース",
+  "aliases": [],
+  "category": "facility",
+  "region": "nemuro",
+  "municipality": "中標津町",
+  "coordinates": {
+    "lat": 43.55521,
+    "lng": 144.97139,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2017-05",
+  "summary": "中標津町にあったゴルフ場。2017年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2017-05",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "知床ゴルフクラブなかしべつコース - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/知床ゴルフクラブなかしべつコース",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ゴルフ場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

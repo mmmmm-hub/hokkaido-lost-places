@@ -1,0 +1,49 @@
+{
+  "id": "town-w2a9ce87aaa",
+  "name": "神居村",
+  "aliases": [],
+  "category": "town",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.76108,
+    "lng": 142.33553,
+    "precision": "approximate"
+  },
+  "opened": "1909-04-01",
+  "closed": "1955-04-01",
+  "summary": "現在の旭川市にあった村。1909年に発足し、1955年の編入で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は旭川市の一部。",
+  "timeline": [
+    {
+      "date": "1909-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1955-04-01",
+      "label": "編入により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "神居村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/神居村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "town-wc65cf1bde3",
+  "name": "東瀬棚町",
+  "aliases": [],
+  "category": "town",
+  "region": "hiyama",
+  "municipality": "せたな町",
+  "coordinates": {
+    "lat": 42.41714,
+    "lng": 139.883,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-04-01",
+  "summary": "現在のせたな町にあった町。1955年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在はせたな町の一部。",
+  "timeline": [
+    {
+      "date": "1955-04-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東瀬棚町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東瀬棚町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

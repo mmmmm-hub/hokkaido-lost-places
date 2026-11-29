@@ -1,0 +1,42 @@
+{
+  "id": "facility-wdbf3af3604",
+  "name": "DCM砂川北店",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "砂川市",
+  "coordinates": {
+    "lat": 43.53934,
+    "lng": 141.9154,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2023-04-23",
+  "summary": "砂川市にあったホームセンター。2023年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2023-04-23",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCM (企業) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCM (企業)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

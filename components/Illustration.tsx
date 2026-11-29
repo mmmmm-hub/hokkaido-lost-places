@@ -20,6 +20,8 @@ const DRAWINGS: Record<CategoryId, string> = {
   // 小さな家が3つ
   settlement:
     "M6 62h108M14 62V42l14-10 14 10v20M24 62v-8h8v8M48 62V36l16-12 16 12v26M58 62v-10h10v10M86 62V46l12-8 12 8v16",
+  // 役場の建物
+  town: "M6 62h108M28 62V30h64v32M22 30l38-18 38 18M38 38v10M52 38v10M68 38v10M82 38v10M54 62v-8h12v8",
 };
 
 export function Illustration({ category, className }: { category: CategoryId; className?: string }) {

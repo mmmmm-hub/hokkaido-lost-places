@@ -1,0 +1,42 @@
+{
+  "id": "facility-w58e02f1bc4",
+  "name": "ヤマダデンキ テックランド紋別店",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.36579,
+    "lng": 143.343,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2013-11-04",
+  "summary": "紋別市にあった家電量販店。2013年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2013-11-04",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ヤマダデンキ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ヤマダデンキ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "家電量販店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

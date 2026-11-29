@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w771797498",
+  "name": "新十津川町大和体育館",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "新十津川町",
+  "coordinates": {
+    "lat": 43.5915,
+    "lng": 141.87036,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "新十津川町にあった体育館。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "新十津川町大和体育館 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/771797498",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "体育館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

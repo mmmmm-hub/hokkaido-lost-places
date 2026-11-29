@@ -1,0 +1,49 @@
+{
+  "id": "facility-w75179d1578",
+  "name": "ニチイ栗山店",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "栗山町",
+  "coordinates": {
+    "lat": 43.05809,
+    "lng": 141.78366,
+    "precision": "approximate"
+  },
+  "opened": "1977-11",
+  "closed": "1998-03",
+  "summary": "栗山町にあった総合スーパー。1977年に開店し、1998年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1977-11",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1998-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したマイカルの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したマイカルの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

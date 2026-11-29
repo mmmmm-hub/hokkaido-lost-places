@@ -34,6 +34,7 @@ app/                    画面(App Router)
   places/page.tsx       一覧
   places/[id]/page.tsx  詳細(年表・出典・近くの場所)
   about/page.tsx        このサイトについて
+  terms/ privacy/ contact/  利用規約・プライバシーポリシー・お問い合わせ。外部サービスや保存する情報を変えたら privacy も直す
   admin/queue/          登録候補の確認画面(開発時だけ。本番は proxy.ts で 404)
   globals.css           デザインの決まり(色・余白・部品)
 components/             画面の部品

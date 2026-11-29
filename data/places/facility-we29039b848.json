@@ -1,0 +1,42 @@
+{
+  "id": "facility-we29039b848",
+  "name": "ラルズマート豊岡店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.7714,
+    "lng": 142.3653,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2024-05-13",
+  "summary": "旭川市にあったスーパーマーケット。2024年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2024-05-13",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "道北アークス - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/道北アークス",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

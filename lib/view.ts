@@ -57,6 +57,7 @@ export function periodText(p: Pick<Place, "opened" | "closed">): string {
 /** 「1929年 – 1987年(58年間)」 一覧向けの短い形 */
 export function periodShort(p: Pick<Place, "opened" | "closed">): string {
   const y = (v: string | null) => (v ? `${v.slice(0, 4)}年` : "不明");
+  if (!p.opened && !p.closed) return "年は不明";
   const span = spanYears(p.opened, p.closed);
   return `${y(p.opened)} – ${y(p.closed)}${span !== null ? `(${span}年間)` : ""}`;
 }
@@ -113,5 +114,6 @@ export function disputeConclusion(p: Pick<Place, "category" | "disputes">): stri
 /** カードやチップの短い期間「1929年〜1987年」 */
 export function yearsText(p: Pick<Place, "opened" | "closed">): string {
   const y = (v: string | null) => (v ? `${v.slice(0, 4)}年` : "不明");
+  if (!p.opened && !p.closed) return "年は不明";
   return `${y(p.opened)}〜${y(p.closed)}`;
 }

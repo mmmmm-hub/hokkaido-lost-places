@@ -1,0 +1,49 @@
+{
+  "id": "facility-wb8b8d98911",
+  "name": "イトーヨーカドー函館店",
+  "aliases": [],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.81376,
+    "lng": 140.75854,
+    "precision": "approximate"
+  },
+  "opened": "1980-09-03",
+  "closed": "2022-07-03",
+  "summary": "函館市にあった総合スーパー。1980年に開店し、2022年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980-09-03",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2022-07-03",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したイトーヨーカ堂の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したイトーヨーカ堂の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

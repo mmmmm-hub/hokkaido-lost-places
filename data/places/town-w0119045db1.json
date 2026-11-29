@@ -1,0 +1,42 @@
+{
+  "id": "town-w0119045db1",
+  "name": "生田原町",
+  "aliases": [],
+  "category": "town",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 43.92322,
+    "lng": 143.53186,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2005-10-01",
+  "summary": "現在の遠軽町にあった町。2005年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は遠軽町の一部。",
+  "timeline": [
+    {
+      "date": "2005-10-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "生田原町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/生田原町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

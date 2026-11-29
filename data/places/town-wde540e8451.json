@@ -1,0 +1,42 @@
+{
+  "id": "town-wde540e8451",
+  "name": "前田村",
+  "aliases": [],
+  "category": "town",
+  "region": "shiribeshi",
+  "municipality": "共和町",
+  "coordinates": {
+    "lat": 42.98042,
+    "lng": 140.61117,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-04-01",
+  "summary": "現在の共和町にあった村。1955年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は共和町の一部。",
+  "timeline": [
+    {
+      "date": "1955-04-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "前田村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/前田村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "facility-waac0887d61",
+  "name": "ホーマック柳町店",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6341,
+    "lng": 141.6055,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2015-06-28",
+  "summary": "苫小牧市にあったホームセンター。2015年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2015-06-28",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCMホーマック - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCMホーマック",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

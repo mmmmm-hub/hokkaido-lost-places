@@ -1,0 +1,49 @@
+{
+  "id": "facility-w8e74562dbc",
+  "name": "ダイエー旭川店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.75923,
+    "lng": 142.39345,
+    "precision": "approximate"
+  },
+  "opened": "1984-01-02",
+  "closed": "2005-09-30",
+  "summary": "旭川市にあった総合スーパー。1984年に開店し、2005年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1984-01-02",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2005-09-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した北海道地区・東北地区のダイエーの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した北海道地区・東北地区のダイエーの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

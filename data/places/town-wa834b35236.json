@@ -1,0 +1,49 @@
+{
+  "id": "town-wa834b35236",
+  "name": "昆布森村",
+  "aliases": [],
+  "category": "town",
+  "region": "kushiro",
+  "municipality": "釧路町",
+  "coordinates": {
+    "lat": 42.95417,
+    "lng": 144.53153,
+    "precision": "approximate"
+  },
+  "opened": "1919-04-01",
+  "closed": "1955-01-01",
+  "summary": "現在の釧路町にあった村。1919年に発足し、1955年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は釧路町の一部。",
+  "timeline": [
+    {
+      "date": "1919-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1955-01-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "昆布森村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/昆布森村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

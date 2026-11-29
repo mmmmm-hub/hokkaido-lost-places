@@ -1,0 +1,49 @@
+{
+  "id": "facility-wa017380c59",
+  "name": "ダイエー手稲店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.11896,
+    "lng": 141.25772,
+    "precision": "approximate"
+  },
+  "opened": "1987-12-03",
+  "closed": "2000-10-31",
+  "summary": "札幌市にあった総合スーパー。1987年に開店し、2000年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1987-12-03",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2000-10-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した北海道地区・東北地区のダイエーの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した北海道地区・東北地区のダイエーの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

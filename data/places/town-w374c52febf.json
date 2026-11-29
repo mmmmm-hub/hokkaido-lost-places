@@ -1,0 +1,42 @@
+{
+  "id": "town-w374c52febf",
+  "name": "美国町",
+  "aliases": [],
+  "category": "town",
+  "region": "shiribeshi",
+  "municipality": "積丹町",
+  "coordinates": {
+    "lat": 43.29872,
+    "lng": 140.598,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1956-09-30",
+  "summary": "現在の積丹町にあった町。1956年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は積丹町の一部。",
+  "timeline": [
+    {
+      "date": "1956-09-30",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "美国町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/美国町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

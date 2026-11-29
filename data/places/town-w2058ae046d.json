@@ -1,0 +1,42 @@
+{
+  "id": "town-w2058ae046d",
+  "name": "朝日町",
+  "aliases": [],
+  "category": "town",
+  "region": "kamikawa",
+  "municipality": "士別市",
+  "coordinates": {
+    "lat": 44.1167,
+    "lng": 142.5974,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2005-09-01",
+  "summary": "現在の士別市にあった町。2005年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は士別市の一部。",
+  "timeline": [
+    {
+      "date": "2005-09-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "朝日町 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/朝日町_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "town-w26280258a8",
+  "name": "鵡川町",
+  "aliases": [],
+  "category": "town",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.57475,
+    "lng": 141.92675,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-27",
+  "summary": "現在のむかわ町にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在はむかわ町の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-27",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "鵡川町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/鵡川町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

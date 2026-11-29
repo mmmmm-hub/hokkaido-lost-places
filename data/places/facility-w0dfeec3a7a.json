@@ -1,0 +1,49 @@
+{
+  "id": "facility-w0dfeec3a7a",
+  "name": "長崎屋音更店",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "音更町",
+  "coordinates": {
+    "lat": 42.9543,
+    "lng": 143.20659,
+    "precision": "approximate"
+  },
+  "opened": "1979-09-27",
+  "closed": "1998-05",
+  "summary": "音更町にあった総合スーパー。1979年に開店し、1998年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1979-09-27",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1998-05",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した長崎屋の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した長崎屋の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

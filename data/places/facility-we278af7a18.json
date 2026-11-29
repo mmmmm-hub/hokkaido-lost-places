@@ -1,0 +1,49 @@
+{
+  "id": "facility-we278af7a18",
+  "name": "真駒内スキー場",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.92023,
+    "lng": 141.32164,
+    "precision": "approximate"
+  },
+  "opened": "1980",
+  "closed": "2007",
+  "summary": "札幌市にあったスキー場。1980年に開業し、2007年に閉鎖した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1980",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2007",
+      "label": "閉鎖",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "真駒内スキー場 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/真駒内スキー場",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スキー場"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

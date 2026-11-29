@@ -1,0 +1,42 @@
+{
+  "id": "facility-w3d324b9144",
+  "name": "ヤマダデンキ テックランド静内店",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "新ひだか町",
+  "coordinates": {
+    "lat": 42.34189,
+    "lng": 142.36209,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2013-11-04",
+  "summary": "新ひだか町にあった家電量販店。2013年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2013-11-04",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ヤマダデンキ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ヤマダデンキ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "家電量販店"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

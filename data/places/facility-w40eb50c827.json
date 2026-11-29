@@ -1,0 +1,42 @@
+{
+  "id": "facility-w40eb50c827",
+  "name": "エーコープなかふらの店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "中富良野町",
+  "coordinates": {
+    "lat": 43.4055,
+    "lng": 142.425,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2016-02-12",
+  "summary": "中富良野町にあったスーパーマーケット。2016年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016-02-12",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホクレン商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホクレン商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "facility-wce3f88fab7",
+  "name": "旭川東宝",
+  "aliases": [],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.77125,
+    "lng": 142.34909,
+    "precision": "approximate"
+  },
+  "opened": "1956-12-28",
+  "closed": "2010-08-31",
+  "summary": "旭川市にあった映画館。1956年に開業し、2010年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-12-28",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2010-08-31",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旭川東宝 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/旭川東宝",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "映画館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "facility-wa49c046553",
+  "name": "ホーマック滝川東店",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "滝川市",
+  "coordinates": {
+    "lat": 43.5578,
+    "lng": 141.9104,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2007-09-30",
+  "summary": "滝川市にあったホームセンター。2007年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2007-09-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCMホーマック - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCMホーマック",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

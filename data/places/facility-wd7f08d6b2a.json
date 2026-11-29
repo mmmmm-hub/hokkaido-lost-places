@@ -1,0 +1,49 @@
+{
+  "id": "facility-wd7f08d6b2a",
+  "name": "イトーヨーカドー江別店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "江別市",
+  "coordinates": {
+    "lat": 43.09533,
+    "lng": 141.52515,
+    "precision": "approximate"
+  },
+  "opened": "1978-11-30",
+  "closed": "2007-01-21",
+  "summary": "江別市にあった総合スーパー。1978年に開店し、2007年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1978-11-30",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2007-01-21",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したイトーヨーカ堂の店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したイトーヨーカ堂の店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

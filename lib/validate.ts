@@ -69,6 +69,7 @@ export function validatePlaces(records: RawRecord[], today: string): { places: P
         if (!sourceIds.has(id)) err(f, `${where} が存在しない出典 "${id}" を指しています`);
       }
     };
+    if (!p.timeline.length && (p.opened || p.closed)) err(f, "日付があるのに年表がありません");
     p.timeline.forEach((e, i) => checkRefs(e.sourceIds, `timeline[${i}]`));
     p.disputes.forEach((d, i) => d.values.forEach((v, j) => checkRefs(v.sourceIds, `disputes[${i}].values[${j}]`)));
     // note のある出典(「位置と名前の出典」など)は、年表から参照されなくてもよい

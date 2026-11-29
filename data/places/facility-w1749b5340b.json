@@ -1,0 +1,42 @@
+{
+  "id": "facility-w1749b5340b",
+  "name": "ジョイ倶知安店",
+  "aliases": [],
+  "category": "facility",
+  "region": "shiribeshi",
+  "municipality": "倶知安町",
+  "coordinates": {
+    "lat": 42.9015,
+    "lng": 140.759,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2012-08-31",
+  "summary": "倶知安町にあったスーパーマーケット。2012年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2012-08-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ジョイ (スーパーマーケット) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ジョイ (スーパーマーケット)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

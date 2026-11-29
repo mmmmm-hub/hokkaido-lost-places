@@ -1,0 +1,42 @@
+{
+  "id": "town-w32923939ae",
+  "name": "円山町",
+  "aliases": [],
+  "category": "town",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.9872,
+    "lng": 141.3328,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1941-04-01",
+  "summary": "現在の札幌市にあった町。1941年の編入で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は札幌市の一部。",
+  "timeline": [
+    {
+      "date": "1941-04-01",
+      "label": "編入により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "円山町 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/円山町_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

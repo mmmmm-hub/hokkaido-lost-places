@@ -1,0 +1,49 @@
+{
+  "id": "facility-wd21e4533df",
+  "name": "帯広キネマ館",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.92196,
+    "lng": 143.20213,
+    "precision": "approximate"
+  },
+  "opened": "1919",
+  "closed": "2003",
+  "summary": "帯広市にあった映画館。1919年に開業し、2003年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1919",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2003",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "帯広キネマ館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/帯広キネマ館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "映画館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "facility-w810e4dbc85",
+  "name": "ナリタブライアン記念館",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "新冠町",
+  "coordinates": {
+    "lat": 42.40391,
+    "lng": 142.35382,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2008-09",
+  "summary": "新冠町にあった記念館。2008年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008-09",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ナリタブライアン記念館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ナリタブライアン記念館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "記念館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

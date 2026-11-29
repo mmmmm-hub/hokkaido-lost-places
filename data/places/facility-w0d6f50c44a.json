@@ -1,0 +1,44 @@
+{
+  "id": "facility-w0d6f50c44a",
+  "name": "道北ラルズ 美瑛店",
+  "aliases": [
+    "美瑛店"
+  ],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "美瑛町",
+  "coordinates": {
+    "lat": 43.5883,
+    "lng": 142.467,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2001-10",
+  "summary": "美瑛町にあったスーパーマーケット。2001年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2001-10",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "道北ラルズ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/道北ラルズ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

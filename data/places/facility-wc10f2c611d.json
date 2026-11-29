@@ -1,0 +1,44 @@
+{
+  "id": "facility-wc10f2c611d",
+  "name": "道北ラルズ 神楽岡店",
+  "aliases": [
+    "神楽岡店"
+  ],
+  "category": "facility",
+  "region": "kamikawa",
+  "municipality": "旭川市",
+  "coordinates": {
+    "lat": 43.7714,
+    "lng": 142.3653,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2000-08",
+  "summary": "旭川市にあったスーパーマーケット。2000年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2000-08",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "道北ラルズ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/道北ラルズ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

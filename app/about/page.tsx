@@ -18,7 +18,7 @@ export default function AboutPage() {
           <h2 id="what" className="t-section-title">
             記録している場所
           </h2>
-          <p>北海道で閉鎖・廃止・消滅した場所を、次の5つに分けて記録しています。カテゴリはアイコンで見分けます。</p>
+          <p>北海道で閉鎖・廃止・消滅した場所を、次の種類に分けて記録しています。カテゴリはアイコンで見分けます。</p>
           <ul className={styles.cats}>
             {CATEGORY_ORDER.map((c) => (
               <li key={c}>
@@ -37,7 +37,7 @@ export default function AboutPage() {
             記録の作り方
           </h2>
           <p>
-            Web 上の資料から、名前・場所・期間などを AI(大規模言語モデル)で取り出して「登録の候補」にします。そのまま公開はせず、人が原文と照らし合わせて確かめてから記録に加えます。
+            記録の多くは、ウィキペディア、ウィキデータ、OpenStreetMap などの公開データから、名前・場所・日付をプログラムで取り込んでいます。まだ人が確かめていない記録には、詳細ページにそう表示しています。説明の文は決まった形で作り、資料の文章は写していません。
           </p>
           <p>
             同じ場所が複数の資料に出てくるときは1件にまとめ、資料はすべて出典として残します。資料によって年や場所が違うときは、どちらかに決めつけず、両方の値と出典を並べて表示します。
@@ -54,6 +54,16 @@ export default function AboutPage() {
             <li>跡地の多くは私有地や立入禁止の場所です。訪ねるときは、所有者や自治体の案内に従ってください。</li>
             <li>地図には国土地理院の地理院タイル(淡色地図)を使っています。</li>
           </ul>
+        </section>
+
+        <section className="section stack-2" aria-labelledby="operator">
+          <h2 id="operator" className="t-section-title">
+            運営者
+          </h2>
+          <p>mmmmm-hub(個人)が運営しています。自治体や事業者とは関係のない、非公式のサイトです。</p>
+          <p>
+            <Link href="/terms">利用規約</Link>・<Link href="/privacy">プライバシーポリシー</Link>・<Link href="/contact">お問い合わせ</Link>
+          </p>
         </section>
 
         <section id="contribute" className="section stack-2" aria-labelledby="contribute-title">

@@ -1,0 +1,49 @@
+{
+  "id": "facility-w2d3cad4756",
+  "name": "サツドラ阿寒湖温泉店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9849,
+    "lng": 144.3818,
+    "precision": "municipality"
+  },
+  "opened": "2016-07-26",
+  "closed": "2020-07-31",
+  "summary": "釧路市にあったドラッグストア。2016年に開店し、2020年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016-07-26",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2020-07-31",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "サッポロドラッグストアー - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/サッポロドラッグストアー",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ドラッグストア"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

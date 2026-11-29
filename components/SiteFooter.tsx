@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { LEGAL } from "./nav";
 import { SITE } from "@/lib/site";
 import styles from "./SiteFooter.module.css";
 
@@ -16,7 +17,7 @@ export function SiteFooter() {
           <div className="stack-1">
             <p className={styles.name}>{SITE.name}</p>
             <p className="t-muted">
-              記録は出典の内容をもとに、有志が確認してまとめたものです。現地の多くは私有地や立入禁止の場所です。訪ねるときは所有者や自治体の案内に従ってください。
+              記録は出典の内容をもとにまとめたものです。自動で取り込み、まだ人が確かめていないものもあります。現地の多くは私有地や立入禁止の場所です。訪ねるときは所有者や自治体の案内に従ってください。
             </p>
           </div>
           <ul className={styles.links}>
@@ -29,6 +30,11 @@ export function SiteFooter() {
             <li>
               <Link href="/about#contribute">情報の追加・誤りの報告</Link>
             </li>
+            {LEGAL.map((n) => (
+              <li key={n.href}>
+                <Link href={n.href}>{n.label}</Link>
+              </li>
+            ))}
           </ul>
         </div>
         <p className={styles.legal}>

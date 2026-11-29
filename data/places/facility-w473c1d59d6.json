@@ -1,0 +1,42 @@
+{
+  "id": "facility-w473c1d59d6",
+  "name": "キャッツアイ苫小牧店",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6341,
+    "lng": 141.6055,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2014-04-20",
+  "summary": "苫小牧市にあったドラッグストア。2014年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2014-04-20",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北東商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北東商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ドラッグストア"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

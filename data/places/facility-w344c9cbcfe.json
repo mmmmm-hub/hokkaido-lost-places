@@ -1,0 +1,42 @@
+{
+  "id": "facility-w344c9cbcfe",
+  "name": "コープさっぽろ赤川店",
+  "aliases": [],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.7687,
+    "lng": 140.7289,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2019-09-30",
+  "summary": "函館市にあったスーパーマーケット。2019年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2019-09-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "生活協同組合コープさっぽろ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/生活協同組合コープさっぽろ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

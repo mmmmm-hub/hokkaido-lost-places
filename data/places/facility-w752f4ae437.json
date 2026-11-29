@@ -1,0 +1,49 @@
+{
+  "id": "facility-w752f4ae437",
+  "name": "北見中劇",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.80548,
+    "lng": 143.89264,
+    "precision": "approximate"
+  },
+  "opened": "1956-08-10",
+  "closed": "2001-02-25",
+  "summary": "北見市にあった映画館。1956年に開業し、2001年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1956-08-10",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-02-25",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見中劇 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北見中劇",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "映画館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

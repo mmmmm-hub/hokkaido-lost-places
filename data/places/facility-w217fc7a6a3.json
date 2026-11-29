@@ -1,0 +1,42 @@
+{
+  "id": "facility-w217fc7a6a3",
+  "name": "ホテルエイペックス洞爺",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "洞爺湖町",
+  "coordinates": {
+    "lat": 42.5511,
+    "lng": 140.7643,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1998",
+  "summary": "洞爺湖町にあったホテル。1998年に廃業した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1998",
+      "label": "廃業",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホテルエイペックス洞爺 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ホテルエイペックス洞爺",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

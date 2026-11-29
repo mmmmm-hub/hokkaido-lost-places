@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w839908138",
+  "name": "女性センター みらい",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "新ひだか町",
+  "coordinates": {
+    "lat": 42.33513,
+    "lng": 142.36978,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "新ひだか町にあった公共施設。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "女性センター みらい - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/839908138",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "公共施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

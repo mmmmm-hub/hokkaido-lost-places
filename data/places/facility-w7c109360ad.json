@@ -1,0 +1,42 @@
+{
+  "id": "facility-w7c109360ad",
+  "name": "ラルズマート網走店",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.0201,
+    "lng": 144.2684,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2009-02",
+  "summary": "網走市にあったスーパーマーケット。2009年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2009-02",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "道東アークス - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/道東アークス",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

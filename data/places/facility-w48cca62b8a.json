@@ -1,0 +1,42 @@
+{
+  "id": "facility-w48cca62b8a",
+  "name": "ちざきバラ園",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.0621,
+    "lng": 141.3544,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2009",
+  "summary": "札幌市にあったバラ園。2009年に閉園した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2009",
+      "label": "閉園",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ちざきバラ園 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ちざきバラ園",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "バラ園"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "town-w64112f1a7e",
+  "name": "東山村",
+  "aliases": [],
+  "category": "town",
+  "region": "kamikawa",
+  "municipality": "富良野市",
+  "coordinates": {
+    "lat": 43.21533,
+    "lng": 142.44281,
+    "precision": "approximate"
+  },
+  "opened": "1940-04-01",
+  "closed": "1956-09-30",
+  "summary": "現在の富良野市にあった村。1940年に発足し、1956年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は富良野市の一部。",
+  "timeline": [
+    {
+      "date": "1940-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1956-09-30",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東山村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東山村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

@@ -18,7 +18,6 @@
   align-items: center;
   justify-content: center;
   gap: 2px;
-  border-bottom: 3px solid transparent;
   color: #6b6b6b;
   font-size: 12px;
   line-height: 1.3;
@@ -28,8 +27,20 @@
 
 .tab[aria-current="page"] {
   color: var(--c-base);
-  border-bottom-color: var(--c-orange);
   font-weight: 700;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 28px;
+  border-radius: 999px;
+}
+
+.tab[aria-current="page"] .icon {
+  background: color-mix(in srgb, var(--c-orange) 16%, transparent);
 }
 
 @media (min-width: 900px) {

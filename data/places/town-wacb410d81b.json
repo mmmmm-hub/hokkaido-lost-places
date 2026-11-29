@@ -1,0 +1,42 @@
+{
+  "id": "town-wacb410d81b",
+  "name": "丸瀬布町",
+  "aliases": [],
+  "category": "town",
+  "region": "okhotsk",
+  "municipality": "遠軽町",
+  "coordinates": {
+    "lat": 44.00478,
+    "lng": 143.33708,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2005-10-01",
+  "summary": "現在の遠軽町にあった町。2005年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は遠軽町の一部。",
+  "timeline": [
+    {
+      "date": "2005-10-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "丸瀬布町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/丸瀬布町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

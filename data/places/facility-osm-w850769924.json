@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w850769924",
+  "name": "ゆうばりホテルシューパロ",
+  "aliases": [],
+  "category": "facility",
+  "region": "sorachi",
+  "municipality": "夕張市",
+  "coordinates": {
+    "lat": 43.05948,
+    "lng": 141.97711,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "夕張市にあったホテル。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ゆうばりホテルシューパロ - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/850769924",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

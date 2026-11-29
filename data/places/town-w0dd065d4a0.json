@@ -1,0 +1,42 @@
+{
+  "id": "town-w0dd065d4a0",
+  "name": "穂別町",
+  "aliases": [],
+  "category": "town",
+  "region": "iburi",
+  "municipality": "むかわ町",
+  "coordinates": {
+    "lat": 42.76122,
+    "lng": 142.13375,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-27",
+  "summary": "現在のむかわ町にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在はむかわ町の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-27",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "穂別町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/穂別町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

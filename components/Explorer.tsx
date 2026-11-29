@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, LocateFixed, Map as MapIcon, MessageCircle, Shuffle, TrainTrack, SearchX, SlidersHorizontal } from "lucide-react";
+import { ChevronDown, ChevronRight, ChevronUp, LocateFixed, Map as MapIcon, MessageCircle, Shuffle, TrainTrack, SearchX, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -16,6 +16,7 @@ import { askIntent, describeIntent, isEmptyIntent } from "@/lib/ask";
 import { MunicipalityPicker } from "./MunicipalityPicker";
 import { SearchBox } from "./SearchBox";
 import { Sheet } from "./Sheet";
+import { LEGAL } from "./nav";
 import styles from "./Explorer.module.css";
 
 type Panel = "muni" | "filter" | null;
@@ -28,7 +29,9 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
   // 年の絞り込みは画面から外したので、古い URL の year は無視する
   const filters = useMemo(() => ({ ...parseFilters(params), year: null }), [params]);
   const selectedId = params.get("p");
-  const [panel, setPanel] = useState<Panel>(null);
+  const [opened, setPanel] = useState<Panel>(null);
+  // 下のタブ「市町村」から来たとき
+  const panel: Panel = params.get("panel") === "muni" ? "muni" : opened;
   const [here, setHere] = useState<LatLng | null>(null);
   const [locating, setLocating] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
@@ -214,6 +217,18 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
         >
           <LocateFixed size={22} aria-hidden="true" />
         </button>
+        {filters.muni && !notice && visible.length ? (
+          <p className={styles.notice} role="status">
+            <strong>
+              {filters.muni}から消えた場所 {visible.length}件
+            </strong>
+            <br />
+            {CATEGORY_ORDER.map((c) => [c, visible.filter((p) => p.category === c).length] as const)
+              .filter(([, n]) => n > 0)
+              .map(([c, n]) => `${CATEGORIES[c].label} ${n}`)
+              .join("・")}
+          </p>
+        ) : null}
         {notice ? (
           <p className={styles.notice} role="status">
             {notice}
@@ -225,10 +240,16 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
       <div className={styles.cards} data-open={listOpen}>
         <button type="button" className={styles.listToggle} aria-expanded={listOpen} onClick={() => setListOpen((v) => !v)}>
           {listOpen ? (
-            "一覧を閉じる"
+            <>
+              <ChevronDown size={18} aria-hidden="true" />
+              一覧を閉じる
+            </>
           ) : (
             <>
-              この範囲の <strong className="t-num">{inViewTotal}</strong>件を見る
+              <ChevronUp size={18} aria-hidden="true" />
+              <span>
+                この範囲の <strong className="t-num">{inViewTotal}</strong>件を見る
+              </span>
             </>
           )}
         </button>
@@ -268,9 +289,26 @@ export function Explorer({ places }: { places: PlaceSummary[] }) {
             ))}
           </ul>
         )}
+        {/* 地図の画面にはフッターがないので、PC では一覧の下に置く */}
+        <p className={styles.legal}>
+          <Link href="/about">このサイトについて</Link>
+          {LEGAL.map((n) => (
+            <Link key={n.href} href={n.href}>
+              {n.label}
+            </Link>
+          ))}
+        </p>
       </div>
 
-      <Sheet open={panel === "muni"} title="市町村から探す" onClose={() => setPanel(null)}>
+      <Sheet
+        open={panel === "muni"}
+        title="市町村から探す"
+        onClose={() => {
+          setPanel(null);
+          // 町を選んで URL が変わったあとに呼ばれても、選んだ町を消さない
+          if (new URLSearchParams(window.location.search).has("panel")) go(filters, selectedId);
+        }}
+      >
         <MunicipalityPicker
           places={places}
           selected={filters.muni}

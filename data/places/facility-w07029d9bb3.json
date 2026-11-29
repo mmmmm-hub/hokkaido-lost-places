@@ -1,0 +1,49 @@
+{
+  "id": "facility-w07029d9bb3",
+  "name": "函館市民体育館",
+  "aliases": [],
+  "category": "facility",
+  "region": "oshima",
+  "municipality": "函館市",
+  "coordinates": {
+    "lat": 41.78169,
+    "lng": 140.78319,
+    "precision": "approximate"
+  },
+  "opened": "1975-02-21",
+  "closed": "2015-01-12",
+  "summary": "函館市にあった体育館。1975年に開業し、2015年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1975-02-21",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2015-01-12",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "函館市民体育館 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/函館市民体育館",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "体育館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

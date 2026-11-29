@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w476968944",
+  "name": "ビジネス旅館寳荘",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.78826,
+    "lng": 143.86673,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "北見市にあった旅館。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ビジネス旅館寳荘 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/476968944",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "旅館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

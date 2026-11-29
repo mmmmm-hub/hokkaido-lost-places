@@ -1,0 +1,42 @@
+{
+  "id": "town-wea7a475d10",
+  "name": "上渚滑村",
+  "aliases": [],
+  "category": "town",
+  "region": "okhotsk",
+  "municipality": "紋別市",
+  "coordinates": {
+    "lat": 44.24275,
+    "lng": 143.26247,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1954-07-01",
+  "summary": "現在の紋別市にあった村。1954年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は紋別市の一部。",
+  "timeline": [
+    {
+      "date": "1954-07-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "上渚滑村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/上渚滑村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

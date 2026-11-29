@@ -1,0 +1,44 @@
+{
+  "id": "facility-w8c519d775e",
+  "name": "ラルズ 釧路店",
+  "aliases": [
+    "釧路店"
+  ],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.9849,
+    "lng": 144.3818,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "1994-01",
+  "summary": "釧路市にあったスーパーマーケット。1994年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1994-01",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ラルズ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ラルズ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

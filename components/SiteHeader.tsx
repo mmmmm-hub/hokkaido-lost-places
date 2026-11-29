@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Logo } from "./Logo";
-import { NAV, isActive } from "./nav";
+import { LEGAL, NAV, isActive } from "./nav";
 import styles from "./SiteHeader.module.css";
 
 export function SiteHeader() {
@@ -52,6 +52,11 @@ export function SiteHeader() {
           <li>
             <Link href="/about#contribute">誤りの報告・情報の追加</Link>
           </li>
+          {LEGAL.map((n) => (
+            <li key={n.href}>
+              <Link href={n.href}>{n.label}</Link>
+            </li>
+          ))}
         </ul>
       ) : null}
     </header>

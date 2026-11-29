@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w536632318",
+  "name": "旧太平洋炭礦青雲台体育館",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "釧路市",
+  "coordinates": {
+    "lat": 42.96985,
+    "lng": 144.42549,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "釧路市にあった体育館。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "旧太平洋炭礦青雲台体育館 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/536632318",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "体育館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

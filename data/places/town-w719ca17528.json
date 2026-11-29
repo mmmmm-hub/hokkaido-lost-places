@@ -1,0 +1,49 @@
+{
+  "id": "town-w719ca17528",
+  "name": "吉岡村",
+  "aliases": [],
+  "category": "town",
+  "region": "oshima",
+  "municipality": "福島町",
+  "coordinates": {
+    "lat": 41.44406,
+    "lng": 140.23656,
+    "precision": "approximate"
+  },
+  "opened": "1906-04-01",
+  "closed": "1955-01-01",
+  "summary": "現在の福島町にあった村。1906年に発足し、1955年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は福島町の一部。",
+  "timeline": [
+    {
+      "date": "1906-04-01",
+      "label": "発足",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1955-01-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "吉岡村 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/吉岡村_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

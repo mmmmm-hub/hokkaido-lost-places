@@ -18,7 +18,7 @@ describe("リポジトリのデータ", () => {
 
   it("サンプルには全カテゴリと、両論併記の例がある", () => {
     const { places } = validatePlaces(readJsonDir(placesDir(dataDir), "places"), today);
-    expect(new Set(places.map((p) => p.category))).toEqual(new Set(["school", "railway", "mine", "facility", "settlement"]));
+    expect(new Set(places.map((p) => p.category))).toEqual(new Set(["school", "railway", "mine", "facility", "settlement", "town"]));
     expect(places.some((p) => p.disputes.length > 0)).toBe(true);
   });
 

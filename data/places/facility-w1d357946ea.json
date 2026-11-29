@@ -1,0 +1,42 @@
+{
+  "id": "facility-w1d357946ea",
+  "name": "札幌ロイヤルホテル",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.05343,
+    "lng": 141.35948,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2008-07-01",
+  "summary": "札幌市にあったホテル。2008年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2008-07-01",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "札幌ロイヤルホテル - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/札幌ロイヤルホテル",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

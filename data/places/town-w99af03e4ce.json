@@ -1,0 +1,42 @@
+{
+  "id": "town-w99af03e4ce",
+  "name": "大野町",
+  "aliases": [],
+  "category": "town",
+  "region": "oshima",
+  "municipality": "北斗市",
+  "coordinates": {
+    "lat": 41.88347,
+    "lng": 140.64375,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-02-01",
+  "summary": "現在の北斗市にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は北斗市の一部。",
+  "timeline": [
+    {
+      "date": "2006-02-01",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大野町 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/大野町_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

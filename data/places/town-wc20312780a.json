@@ -1,0 +1,42 @@
+{
+  "id": "town-wc20312780a",
+  "name": "黒松内村",
+  "aliases": [],
+  "category": "town",
+  "region": "shiribeshi",
+  "municipality": "黒松内町",
+  "coordinates": {
+    "lat": 42.66778,
+    "lng": 140.30775,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1955-01-15",
+  "summary": "現在の黒松内町にあった村。1955年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は黒松内町の一部。",
+  "timeline": [
+    {
+      "date": "1955-01-15",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "黒松内村 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/黒松内村",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "村"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

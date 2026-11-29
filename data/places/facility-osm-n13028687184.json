@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-n13028687184",
+  "name": "三石町老人福祉センター 三石温泉",
+  "aliases": [],
+  "category": "facility",
+  "region": "hidaka",
+  "municipality": "新ひだか町",
+  "coordinates": {
+    "lat": 42.21324,
+    "lng": 142.64247,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "新ひだか町にあった温泉施設。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "三石町老人福祉センター 三石温泉 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/13028687184",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "温泉施設"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

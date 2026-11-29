@@ -70,6 +70,7 @@ const OPEN_KEYS: Record<CategoryId, string[]> = {
   school: ["開校", "設立", "創立", "設置"],
   facility: ["開園", "開業", "開館", "開設", "開店", "開場", "竣工", "供用開始", "設立"],
   settlement: ["成立", "設置"],
+  town: [],
 };
 const CLOSE_KEYS: Record<CategoryId, string[]> = {
   railway: ["廃止"],
@@ -77,6 +78,7 @@ const CLOSE_KEYS: Record<CategoryId, string[]> = {
   school: ["閉校", "廃校", "廃止", "閉学"],
   facility: ["閉園", "閉館", "閉鎖", "廃止", "閉店", "閉場", "営業終了", "解体", "供用終了"],
   settlement: ["廃村", "消滅", "無人"],
+  town: [],
 };
 /** 冒頭の文から閉鎖の年を読むときの言葉 */
 const LEAD_CLOSE: Record<CategoryId, string> = {
@@ -85,6 +87,7 @@ const LEAD_CLOSE: Record<CategoryId, string> = {
   school: "閉校|廃校",
   facility: "閉園|閉館|閉店|閉鎖|営業を終了|廃止|解体",
   settlement: "無人|廃村|水没",
+  town: "",
 };
 const FREE = /^(CC0|Public domain|PD|CC BY(-SA)? \d|CC-BY(-SA)?-\d|Attribution)/i;
 

@@ -1,0 +1,42 @@
+{
+  "id": "facility-wd3171898ce",
+  "name": "ホーマック帯広南店",
+  "aliases": [],
+  "category": "facility",
+  "region": "tokachi",
+  "municipality": "帯広市",
+  "coordinates": {
+    "lat": 42.9242,
+    "lng": 143.1962,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2004-08-22",
+  "summary": "帯広市にあったホームセンター。2004年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2004-08-22",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "DCMホーマック - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/DCMホーマック",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホームセンター"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

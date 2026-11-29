@@ -1,0 +1,42 @@
+{
+  "id": "town-w9b43811455",
+  "name": "高島町",
+  "aliases": [],
+  "category": "town",
+  "region": "shiribeshi",
+  "municipality": "小樽市",
+  "coordinates": {
+    "lat": 43.22064,
+    "lng": 141.00664,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "1940-04-01",
+  "summary": "現在の小樽市にあった町。1940年の編入で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は小樽市の一部。",
+  "timeline": [
+    {
+      "date": "1940-04-01",
+      "label": "編入により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "高島町 (北海道) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/高島町_(北海道)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

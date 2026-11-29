@@ -1,0 +1,49 @@
+{
+  "id": "facility-wdb5ecd23d6",
+  "name": "ダイエー藤野店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 42.9365,
+    "lng": 141.29509,
+    "precision": "approximate"
+  },
+  "opened": "1973-11",
+  "closed": "1996-02",
+  "summary": "札幌市にあった総合スーパー。1973年に開店し、1996年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1973-11",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1996-02",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した北海道地区・東北地区のダイエーの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した北海道地区・東北地区のダイエーの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

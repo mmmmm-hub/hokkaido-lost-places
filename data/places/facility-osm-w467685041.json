@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w467685041",
+  "name": "北見中央病院",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.7983,
+    "lng": 143.87843,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "北見市にあった病院。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北見中央病院 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/467685041",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "病院"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

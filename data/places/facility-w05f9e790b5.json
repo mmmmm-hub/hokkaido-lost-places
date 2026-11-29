@@ -1,0 +1,49 @@
+{
+  "id": "facility-w05f9e790b5",
+  "name": "ダイエー清田店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.00385,
+    "lng": 141.43571,
+    "precision": "approximate"
+  },
+  "opened": "1982-05-27",
+  "closed": "2001-03-11",
+  "summary": "札幌市にあった総合スーパー。1982年に開店し、2001年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1982-05-27",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2001-03-11",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在した北海道地区・東北地区のダイエーの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在した北海道地区・東北地区のダイエーの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

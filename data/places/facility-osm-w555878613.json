@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-w555878613",
+  "name": "大黒湯",
+  "aliases": [],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.63033,
+    "lng": 141.5961,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "苫小牧市にあった銭湯。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "大黒湯 - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/555878613",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "銭湯"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

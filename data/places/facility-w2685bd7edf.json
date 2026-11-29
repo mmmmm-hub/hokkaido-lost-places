@@ -1,0 +1,51 @@
+{
+  "id": "facility-w2685bd7edf",
+  "name": "東光ストア 南郷13丁目店",
+  "aliases": [
+    "南郷13丁目店"
+  ],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.03527,
+    "lng": 141.42102,
+    "precision": "approximate"
+  },
+  "opened": "1997-12",
+  "closed": "2025-02-28",
+  "summary": "札幌市にあったスーパーマーケット。1997年に開店し、2025年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1997-12",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2025-02-28",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "東光ストア - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/東光ストア",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

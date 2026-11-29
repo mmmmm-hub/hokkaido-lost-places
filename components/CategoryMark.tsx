@@ -1,4 +1,4 @@
-import { Building2, GraduationCap, House, Pickaxe, TrainFront, type LucideIcon } from "lucide-react";
+import { Building2, GraduationCap, House, Pickaxe, TrainFront, type LucideIcon, Landmark } from "lucide-react";
 import { CATEGORIES, type CategoryId } from "@/lib/categories";
 
 const ICONS: Record<CategoryId, LucideIcon> = {
@@ -7,6 +7,7 @@ const ICONS: Record<CategoryId, LucideIcon> = {
   mine: Pickaxe,
   facility: Building2,
   settlement: House,
+  town: Landmark,
 };
 
 /** カテゴリのアイコン。チップ・バッジ・代わりの絵で同じものを使う */

@@ -1,0 +1,42 @@
+{
+  "id": "town-w1b14aac4b5",
+  "name": "静内町",
+  "aliases": [],
+  "category": "town",
+  "region": "hidaka",
+  "municipality": "新ひだか町",
+  "coordinates": {
+    "lat": 42.34128,
+    "lng": 142.36858,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-31",
+  "summary": "現在の新ひだか町にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は新ひだか町の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-31",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "静内町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/静内町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

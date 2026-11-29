@@ -1,0 +1,49 @@
+{
+  "id": "facility-w0e91a1bfe6",
+  "name": "ジョイセリオおおまがり店",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "北広島市",
+  "coordinates": {
+    "lat": 42.9855,
+    "lng": 141.5628,
+    "precision": "municipality"
+  },
+  "opened": "1995",
+  "closed": "2016-08-23",
+  "summary": "北広島市にあったスーパーマーケット。1995年に開店し、2016年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1995",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2016-08-23",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ジョイ (スーパーマーケット) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ジョイ (スーパーマーケット)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

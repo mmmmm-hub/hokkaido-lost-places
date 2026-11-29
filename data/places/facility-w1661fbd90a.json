@@ -1,0 +1,49 @@
+{
+  "id": "facility-w1661fbd90a",
+  "name": "蠍座",
+  "aliases": [],
+  "category": "facility",
+  "region": "ishikari",
+  "municipality": "札幌市",
+  "coordinates": {
+    "lat": 43.07172,
+    "lng": 141.35007,
+    "precision": "approximate"
+  },
+  "opened": "1996-06-11",
+  "closed": "2014-12-30",
+  "summary": "札幌市にあった映画館。1996年に開業し、2014年に閉館した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1996-06-11",
+      "label": "開業",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2014-12-30",
+      "label": "閉館",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "蠍座 (札幌市) - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/蠍座_(札幌市)",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "映画館"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

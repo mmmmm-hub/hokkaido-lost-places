@@ -1,0 +1,51 @@
+{
+  "id": "facility-wbfd7f156ee",
+  "name": "ラルズ 苫小牧駅前店",
+  "aliases": [
+    "苫小牧駅前店"
+  ],
+  "category": "facility",
+  "region": "iburi",
+  "municipality": "苫小牧市",
+  "coordinates": {
+    "lat": 42.6341,
+    "lng": 141.6055,
+    "precision": "municipality"
+  },
+  "opened": "2006-02-24",
+  "closed": "2013-04-30",
+  "summary": "苫小牧市にあったスーパーマーケット。2006年に開店し、2013年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2006-02-24",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2013-04-30",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ラルズ - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/ラルズ",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "スーパーマーケット"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

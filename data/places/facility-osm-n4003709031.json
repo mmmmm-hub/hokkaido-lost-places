@@ -1,0 +1,35 @@
+{
+  "id": "facility-osm-n4003709031",
+  "name": "ホテルしんばし",
+  "aliases": [],
+  "category": "facility",
+  "region": "okhotsk",
+  "municipality": "網走市",
+  "coordinates": {
+    "lat": 44.02086,
+    "lng": 144.25458,
+    "precision": "exact"
+  },
+  "opened": null,
+  "closed": null,
+  "summary": "網走市にあったホテル。閉じた年は分かっていません。",
+  "currentStatus": "OpenStreetMap では使われていない施設とされています。今のようすは確認していません。",
+  "timeline": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ホテルしんばし - OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/4003709031",
+      "publisher": "OpenStreetMap",
+      "accessed": "2026-11-28",
+      "note": "名称と位置"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ホテル"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

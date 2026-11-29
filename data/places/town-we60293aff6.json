@@ -1,0 +1,42 @@
+{
+  "id": "town-we60293aff6",
+  "name": "端野町",
+  "aliases": [],
+  "category": "town",
+  "region": "okhotsk",
+  "municipality": "北見市",
+  "coordinates": {
+    "lat": 43.86092,
+    "lng": 143.94697,
+    "precision": "approximate"
+  },
+  "opened": null,
+  "closed": "2006-03-05",
+  "summary": "現在の北見市にあった町。2006年の合併で、自治体としての名前がなくなった。",
+  "currentStatus": "現在は北見市の一部。",
+  "timeline": [
+    {
+      "date": "2006-03-05",
+      "label": "合併により廃止",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "端野町 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/端野町",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "町"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

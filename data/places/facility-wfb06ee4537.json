@@ -1,0 +1,49 @@
+{
+  "id": "facility-wfb06ee4537",
+  "name": "ホクホー標茶店",
+  "aliases": [],
+  "category": "facility",
+  "region": "kushiro",
+  "municipality": "標茶町",
+  "coordinates": {
+    "lat": 43.29987,
+    "lng": 144.60815,
+    "precision": "approximate"
+  },
+  "opened": "1983-04",
+  "closed": "1988-04",
+  "summary": "標茶町にあった総合スーパー。1983年に開店し、1988年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "1983-04",
+      "label": "開店",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "1988-04",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "過去に存在したマイカルの店舗 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/過去に存在したマイカルの店舗",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "総合スーパー"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}

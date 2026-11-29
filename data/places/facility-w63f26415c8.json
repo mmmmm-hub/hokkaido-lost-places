@@ -1,0 +1,42 @@
+{
+  "id": "facility-w63f26415c8",
+  "name": "キャッツアイ稚内店",
+  "aliases": [],
+  "category": "facility",
+  "region": "soya",
+  "municipality": "稚内市",
+  "coordinates": {
+    "lat": 45.4169,
+    "lng": 141.6735,
+    "precision": "municipality"
+  },
+  "opened": null,
+  "closed": "2016",
+  "summary": "稚内市にあったドラッグストア。2016年に閉店した。",
+  "currentStatus": "今のようすは、まだ確認していません。",
+  "timeline": [
+    {
+      "date": "2016",
+      "label": "閉店",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "北東商事 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/北東商事",
+      "publisher": "ウィキペディア日本語版",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "disputes": [],
+  "tags": [
+    "ドラッグストア"
+  ],
+  "review": "auto",
+  "createdAt": "2026-11-28",
+  "updatedAt": "2026-11-28"
+}
